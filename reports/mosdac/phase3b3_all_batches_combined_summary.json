@@ -1,0 +1,109 @@
+{
+  "generated_at_utc": "2026-11-26 19:22:33 UTC",
+  "phase": "3B.3_COMPLETE_B1_B2_B3_RECONCILIATION",
+  "phase3b3_acquired_and_cropped": {
+    "total_eligible_observations": 43,
+    "successful_crops": 43,
+    "failed_crops": 0,
+    "unique_cyclone_systems": 30,
+    "batch_counts": {
+      "BATCH_3": 16,
+      "BATCH_1": 15,
+      "BATCH_2": 12
+    },
+    "observation_count_by_class": {
+      "D": 9,
+      "DD": 7,
+      "CS": 7,
+      "SCS": 7,
+      "VSCS": 8,
+      "ESCS+": 5
+    },
+    "independent_cyclone_count_by_class": {
+      "D": 9,
+      "DD": 7,
+      "CS": 7,
+      "SCS": 6,
+      "VSCS": 6,
+      "ESCS+": 3
+    },
+    "basin_distribution_observations": {
+      "BOB": 31,
+      "AS": 12
+    },
+    "basin_distribution_independent_cyclones": {
+      "AS": 8,
+      "BOB": 22
+    },
+    "satellite_platform_distribution": {
+      "INSAT-3D": 34,
+      "INSAT-3DR": 9
+    },
+    "observation_year_distribution": {
+      "2016": 3,
+      "2018": 6,
+      "2019": 11,
+      "2020": 4,
+      "2021": 3,
+      "2022": 4,
+      "2023": 3,
+      "2024": 5,
+      "2025": 4
+    },
+    "crop_dimensions_native_px": {
+      "height_min": 557,
+      "height_max": 608,
+      "width_min": 556,
+      "width_max": 557
+    },
+    "geographic_coverage_deg": {
+      "lat_min": -6.28311,
+      "lat_max": 33.6704,
+      "lon_min": 46.41294,
+      "lon_max": 109.19307
+    },
+    "valid_pixel_statistics": {
+      "overall_min_pct": 100.0,
+      "overall_mean_pct": 100.0,
+      "overall_max_pct": 100.0,
+      "tir1_mean_pct": 100.0,
+      "tir2_mean_pct": 100.0,
+      "wv_mean_pct": 100.0
+    },
+    "temporal_offset_minutes_distribution": {
+      "-15.0": 9,
+      "-1.0": 1,
+      "0.0": 32,
+      "30.0": 1
+    },
+    "excluded_unresolved_from_45_plan": [
+      "ACAD_10 (bt_row_5643, 2020_01 AMPHAN VSCS \u2014 AMBIGUOUS_CANDIDATE \u00b130m)",
+      "ACAD_31 (bt_row_4642, 2016_07 UNKNOWN D \u2014 AMBIGUOUS_CANDIDATE \u00b130m)"
+    ]
+  },
+  "storage_and_budget": {
+    "additional_raw_bytes_used": 3581048824,
+    "additional_raw_gb_used": 3.581,
+    "remaining_5gb_budget_bytes": 1418951176,
+    "remaining_5gb_budget_gb": 1.419,
+    "remaining_5gb_budget_gib": 1.3215
+  },
+  "separate_prior_pilot_reconciliation": {
+    "original_pilot": {
+      "hdf5_files": 8,
+      "unique_imd_observations": 8,
+      "unique_cyclones": 2,
+      "status": "Preserved separately; not counted toward 5 GB new acquisition budget"
+    },
+    "phase3b1_controlled_pilot": {
+      "hdf5_granules": 12,
+      "unique_imd_observations": 8,
+      "unique_cyclones": 8,
+      "policy_c_paired_insat3dr_note": "Includes 4 INSAT-3DR targets with both -15 min (BRACKETS_TARGET_TIME) and +15 min (POST_TARGET) granules; +15 min paired granules are kept solely for temporal sensitivity and NEVER double-counted as independent IMD-labelled samples."
+    },
+    "combined_primary_ml_targets_if_joined_later": {
+      "total_unique_primary_imd_observations": 59,
+      "note": "8 original pilot + 8 Phase 3B.1 primary (-15m/0m) + 43 Phase 3B.3 (B1+B2+B3) = 59 primary labelled observations."
+    }
+  }
+}

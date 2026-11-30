@@ -1,0 +1,113 @@
+{
+  "generated_at_utc": "2026-11-27 16:32:24 UTC",
+  "scikit_learn_version": "1.9.1",
+  "random_state": 42,
+  "feature_count": 37,
+  "feature_columns": [
+    "tir1_mean_k",
+    "tir1_std_k",
+    "tir1_min_k",
+    "tir1_q10_k",
+    "tir1_median_k",
+    "tir1_q90_k",
+    "tir1_max_k",
+    "tir2_mean_k",
+    "tir2_std_k",
+    "tir2_min_k",
+    "tir2_q10_k",
+    "tir2_median_k",
+    "tir2_q90_k",
+    "tir2_max_k",
+    "wv_mean_k",
+    "wv_std_k",
+    "wv_min_k",
+    "wv_q10_k",
+    "wv_median_k",
+    "wv_q90_k",
+    "wv_max_k",
+    "tir1_core_r2_mean_k",
+    "tir1_core_r2_min_k",
+    "tir1_core_r2_std_k",
+    "tir1_collar_r2_5_mean_k",
+    "tir1_outer_r5_10_mean_k",
+    "tir1_radial_contrast_outer_minus_core_k",
+    "tir1_inner5_cold_fraction_220k",
+    "tir1_inner5_deep_cold_fraction_200k",
+    "wv_core_r2_mean_k",
+    "diff_tir1_minus_tir2_mean_k",
+    "diff_tir1_minus_tir2_core_r2_mean_k",
+    "diff_tir1_minus_wv_mean_k",
+    "diff_tir1_minus_wv_core_r2_mean_k",
+    "tir1_grad_mag_mean_k_per_px",
+    "tir1_grad_mag_core_r2_mean_k_per_px",
+    "tir1_core_r3_quadrant_asymmetry_k"
+  ],
+  "leakage_prevention": {
+    "grouping_column": "cyclone_id",
+    "fold_sources": {
+      "protocol_a_42": "phase3b4_grouped_cv_folds_42.csv",
+      "protocol_b_43": "phase3b4_grouped_cv_folds_43.csv"
+    },
+    "in_fold_pipeline_fit_only": true,
+    "hyperparameter_search_performed": false
+  },
+  "models": {
+    "DummyClassifier": {
+      "description": "Majority-class reference baseline",
+      "estimator": "sklearn.dummy.DummyClassifier",
+      "preprocessing": [
+        "SimpleImputer(strategy='median')"
+      ],
+      "hyperparameters": {
+        "strategy": "most_frequent",
+        "random_state": 42
+      }
+    },
+    "LogisticRegression": {
+      "description": "Multinomial standardized linear baseline",
+      "estimator": "sklearn.linear_model.LogisticRegression",
+      "preprocessing": [
+        "SimpleImputer(strategy='median')",
+        "StandardScaler()"
+      ],
+      "hyperparameters": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    },
+    "RandomForestClassifier": {
+      "description": "Shallow balanced tree ensemble (regularized for small N)",
+      "estimator": "sklearn.ensemble.RandomForestClassifier",
+      "preprocessing": [
+        "SimpleImputer(strategy='median')"
+      ],
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 4,
+        "min_samples_leaf": 2,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    },
+    "SVC": {
+      "description": "RBF-kernel standardized Support Vector Machine (hard-label predictions only; probability calibration disabled)",
+      "estimator": "sklearn.svm.SVC",
+      "preprocessing": [
+        "SimpleImputer(strategy='median')",
+        "StandardScaler()"
+      ],
+      "emits_probabilities": false,
+      "probability_policy_note": "probability=False so SVC emits hard-label predictions only; internal Platt-scaling CV is disabled because it is not grouped by cyclone_id.",
+      "hyperparameters": {
+        "C": 1.0,
+        "kernel": "rbf",
+        "gamma": "scale",
+        "class_weight": "balanced",
+        "probability": false,
+        "random_state": 42
+      }
+    }
+  }
+}

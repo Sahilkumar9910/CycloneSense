@@ -1,0 +1,61 @@
+cyclone_id,cyclone_name,year,basin,start_time_utc,end_time_utc,duration_hours,observation_count,maximum_wind_kmh,maximum_pressure_hpa,maximum_IMD_stage,stages_observed,intensification_events,weakening_events,reason_for_selection
+2016_09,VARDAH,2016,BOB,2016-12-06 09:00:00,2016-12-13 00:00:00,159.0,48,129.64,1003.0,VSCS,"CS,D,DD,SCS,VSCS",9,5,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2017_02,MORA,2017,BOB,2017-05-28 00:00:00,2017-05-30 18:00:00,66.0,22,111.12,998.0,SCS,"CS,D,DD,SCS",7,4,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2017_09,OCKHI,2017,BOB,2017-11-29 03:00:00,2017-12-05 18:00:00,159.0,52,157.42000000000002,1004.0,VSCS,"CS,D,DD,SCS,VSCS",12,12,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2018_03,MEKUNU,2018,AS,2018-05-21 12:00:00,2018-05-27 00:00:00,132.0,41,175.94,1004.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",13,9,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2018_11,LUBAN,2018,AS,2018-10-06 09:00:00,2018-12-10 21:00:00,1572.0,64,138.9,1003.0,VSCS,"CS,D,DD,SCS,VSCS",10,11,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2018_12,TITLI,2018,BOB,2018-10-08 03:00:00,2018-10-12 21:00:00,114.0,34,148.16,1004.0,VSCS,"CS,D,DD,SCS,VSCS",10,8,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2018_13,GAJA,2018,BOB,2018-11-10 00:00:00,2018-11-19 12:00:00,228.0,63,129.64,1004.0,VSCS,"CS,D,DD,SCS,VSCS",11,7,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2018_14,PHETHAI,2018,BOB,2018-12-13 00:00:00,2018-12-17 18:00:00,114.0,31,101.86,1006.0,SCS,"CS,D,DD,SCS",6,6,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_02,"name    Fani
+name    Fani
+Name: 25, dtype: object",2019,BOB,2019-04-26 03:00:00,2019-05-04 12:00:00,201.0,64,212.98,1000.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",16,12,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_03,"name    Vayu
+name    Vayu
+Name: 93, dtype: object",2019,AS,2019-06-10 00:00:00,2019-06-17 12:00:00,180.0,59,148.16,998.0,VSCS,"CS,D,DD,SCS,VSCS",10,12,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_05,"name      Hikka
+name    5.Hikka
+Name: 174, dtype: object",2019,AS,2019-09-22 03:00:00,2019-09-25 06:00:00,75.0,23,138.9,1002.0,VSCS,"CS,D,DD,SCS,VSCS",8,6,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_07,"name      KYAAR
+name    6.KYAAR
+Name: 210, dtype: object",2019,AS,2019-10-24 03:00:00,2019-11-02 15:00:00,228.0,74,240.76,1003.0,SUCS,"CS,D,DD,ESCS,SCS,SUCS,VSCS",16,22,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_08,"name    MAHA
+name    MAHA
+Name: 286, dtype: object",2019,AS,2019-10-30 00:00:00,2019-11-07 09:00:00,201.0,68,185.2,1005.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",16,14,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2019_09,"name      BULBUL
+name    8.BULBUL
+Name: 356, dtype: object",2019,BOB,2019-11-05 00:00:00,2019-11-11 00:00:00,144.0,41,138.9,1004.0,VSCS,"CS,D,DD,SCS,VSCS",11,7,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2020_01,"name    AMPHAN
+name       NaN
+Name: 0, dtype: object",2020,BOB,2020-05-16 00:00:00,2020-05-21 12:00:00,132.0,44,240.76,1000.0,SUCS,"CS,D,DD,ESCS,SCS,SUCS,VSCS",16,16,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2020_03,"name    NISARGA
+name        NaN
+Name: 62, dtype: object",2020,AS,2020-06-01 00:00:00,2020-06-04 06:00:00,78.0,23,111.12,1005.0,SCS,"CS,D,DD,SCS",7,5,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2020_07,"name    NIVAR’ 
+name        NaN
+Name: 133, dtype: object",2020,BOB,2020-11-22 21:00:00,2020-11-26 18:00:00,93.0,28,120.38,1002.0,VSCS,"CS,D,DD,SCS,VSCS",8,6,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2020_08,"name    GATI’ 
+name       NaN
+Name: 164, dtype: object",2020,AS,2020-11-21 18:00:00,2020-11-24 03:00:00,57.0,16,138.9,1002.0,VSCS,"CS,D,DD,SCS,VSCS",5,7,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2021_02,"name    Tauktae
+name        NaN
+Name: 10, dtype: object",2021,AS,2021-05-14 03:00:00,2021-05-19 00:00:00,117.0,6,185.2,997.0,ESCS,"CS,D,ESCS,VSCS",3,2,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2021_03,"name    YAAS
+name     NaN
+Name: 54, dtype: object",2021,BOB,2021-05-23 06:00:00,2021-05-27 00:00:00,90.0,5,138.9,996.0,VSCS,"CS,D,DD,SCS,VSCS",3,1,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2021_06,"name    SHAHEEN
+name        NaN
+Name: 134, dtype: object",2021,AS,2021-09-30 00:00:00,2021-10-04 00:00:00,96.0,5,111.12,998.0,SCS,"CS,D,SCS",2,1,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2022_03,ASANI,2022,BOB,2022-05-07 06:00:00,2022-05-12 00:00:00,114.0,6,101.86,996.0,SCS,"CS,D,SCS",2,2,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2023_02,MOCHA,2023,BOB,2023-05-09 12:00:00,2023-05-15 00:00:00,132.0,39,212.98,1002.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",12,8,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2023_03,BIPARJOY,2023,AS,2023-06-06 00:00:00,2023-06-19 00:00:00,312.0,97,166.68,1000.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",14,15,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2023_06,TEJ,2023,AS,2023-10-20 03:00:00,2023-10-24 12:00:00,105.0,33,175.94,1004.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",10,11,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2023_07,HAMOON,2023,BOB,2023-10-21 18:00:00,2023-10-25 21:00:00,99.0,29,120.38,1004.0,VSCS,"CS,D,DD,SCS,VSCS",7,5,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2023_09,MICHAUNG,2023,BOB,2023-12-01 00:00:00,2023-12-06 00:00:00,120.0,34,101.86,1004.0,SCS,"CS,D,DD,SCS",8,6,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2024_11,"name                                                 DANA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 216, dtype: object",2024,BOB,2024-10-22 00:00:00,2024-10-25 00:00:00,72.0,4,101.86,1003.0,SCS,"CS,D,SCS",2,1,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2025_11,Shakhti,2025,AS,2025-10-01 12:00:00,2025-10-07 06:00:00,138.0,41,111.12,1002.0,SCS,"CS,D,DD,SCS",7,8,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.
+2025_13,Montha,2025,BOB,2025-10-25 00:00:00,2025-10-29 18:00:00,114.0,32,92.6,1003.0,SCS,"CS,D,DD,SCS",6,5,Prioritized by maximum wind and observation count to ensure rich time-series data while balancing BOB and AS.

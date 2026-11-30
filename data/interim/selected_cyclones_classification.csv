@@ -1,0 +1,78 @@
+cyclone_id,name,year,basin,start_time_utc,end_time_utc,duration_hours,observation_count,max_wind_kmh,max_pressure_hpa,max_stage,stages_observed,intensification_events,weakening_events
+2016_01,ROANU,2016,BOB,2016-05-17 03:00:00,2016-05-22 00:00:00,117.0,32,83.34,1000.0,CS,"CS,D,DD",4,3
+2016_02,ROANU,2016,ARB,2016-06-27 09:00:00,2016-06-29 00:00:00,39.0,9,46.3,996.0,D,D,0,0
+2016_05,ROANU,2016,BOB,2016-08-16 00:00:00,2016-08-20 18:00:00,114.0,22,46.3,996.0,DD,"D,DD",1,2
+2016_07,KYANT,2016,BOB,2016-11-02 18:00:00,2016-11-06 09:00:00,87.0,20,46.3,1004.0,D,D,0,0
+2018_05,MEKUNU,2018,BOB,2018-06-10 06:00:00,2018-06-10 18:00:00,12.0,3,46.3,990.0,D,D,0,1
+2018_07,MEKUNU,2018,BOB,2018-08-07 09:00:00,2018-08-08 00:00:00,15.0,4,46.3,996.0,D,D,0,1
+2018_12,TITLI,2018,BOB,2018-10-08 03:00:00,2018-10-12 21:00:00,114.0,34,148.16,1004.0,VSCS,"CS,D,DD,SCS,VSCS",10,8
+2018_13,GAJA,2018,BOB,2018-11-10 00:00:00,2018-11-19 12:00:00,228.0,63,129.64,1004.0,VSCS,"CS,D,DD,SCS,VSCS",11,7
+2019_02,"name    Fani
+name    Fani
+Name: 25, dtype: object",2019,BOB,2019-04-26 03:00:00,2019-05-04 12:00:00,201.0,64,212.98,1000.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",16,12
+2019_03,"name    Vayu
+name    Vayu
+Name: 93, dtype: object",2019,AS,2019-06-10 00:00:00,2019-06-17 12:00:00,180.0,59,148.16,998.0,VSCS,"CS,D,DD,SCS,VSCS",10,12
+2019_07,"name      KYAAR
+name    6.KYAAR
+Name: 210, dtype: object",2019,AS,2019-10-24 03:00:00,2019-11-02 15:00:00,228.0,74,240.76,1003.0,SUCS,"CS,D,DD,ESCS,SCS,SUCS,VSCS",16,22
+2019_10,"name      PAWAN
+name    9.PAWAN
+Name: 401, dtype: object",2019,AS,2019-12-02 12:00:00,2019-12-07 09:00:00,117.0,32,74.08,1003.0,CS,"CS,D,DD",3,3
+2019_11,"name      PAWAN
+name    9.PAWAN
+Name: 435, dtype: object",2019,AS,2019-12-03 18:00:00,2019-12-05 06:00:00,36.0,9,55.56,1004.0,DD,"D,DD",1,2
+2020_01,"name    AMPHAN
+name       NaN
+Name: 0, dtype: object",2020,BOB,2020-05-16 00:00:00,2020-05-21 12:00:00,132.0,44,240.76,1000.0,SUCS,"CS,D,DD,ESCS,SCS,SUCS,VSCS",16,16
+2020_03,"name    NISARGA
+name        NaN
+Name: 62, dtype: object",2020,AS,2020-06-01 00:00:00,2020-06-04 06:00:00,78.0,23,111.12,1005.0,SCS,"CS,D,DD,SCS",7,5
+2021_02,"name    Tauktae
+name        NaN
+Name: 10, dtype: object",2021,AS,2021-05-14 03:00:00,2021-05-19 00:00:00,117.0,6,185.2,997.0,ESCS,"CS,D,ESCS,VSCS",3,2
+2021_03,"name    YAAS
+name     NaN
+Name: 54, dtype: object",2021,BOB,2021-05-23 06:00:00,2021-05-27 00:00:00,90.0,5,138.9,996.0,VSCS,"CS,D,DD,SCS,VSCS",3,1
+2021_08,"name    SHAHEEN
+name        NaN
+Name: 181, dtype: object",2021,BOB,2021-11-10 12:00:00,2021-11-11 00:00:00,12.0,2,46.3,1000.0,D,D,0,0
+2022_02,UNKNOWN,2022,BOB,2022-03-20 00:00:00,2022-03-23 00:00:00,72.0,4,55.56,1003.0,DD,"D,DD",1,1
+2022_04,ASANI,2022,BOB,2022-05-20 03:00:00,2022-05-20 03:00:00,0.0,1,46.3,1000.0,D,D,0,0
+2022_05,ASANI,2022,AS,2022-07-16 03:00:00,2022-07-17 00:00:00,21.0,2,46.3,992.0,D,D,0,0
+2022_09,ASANI,2022,BOB,2022-08-19 00:00:00,2022-08-23 00:00:00,96.0,5,55.56,997.0,DD,"D,DD",1,2
+2022_11,Sitrang,2022,BOB,2022-10-22 03:00:00,2022-10-25 00:00:00,69.0,4,74.08,1004.0,CS,"CS,D,DD",2,1
+2023_03,BIPARJOY,2023,AS,2023-06-06 00:00:00,2023-06-19 00:00:00,312.0,97,166.68,1000.0,ESCS,"CS,D,DD,ESCS,SCS,VSCS",14,15
+2023_04,BIPARJOY,2023,BOB,2023-08-01 00:00:00,2023-08-03 06:00:00,54.0,13,55.56,993.0,DD,"D,DD",1,2
+2023_08,MIDHILI,2023,BOB,2023-11-15 03:00:00,2023-11-18 00:00:00,69.0,17,92.6,1005.0,SCS,"CS,D,DD,SCS",5,4
+2023_09,MICHAUNG,2023,BOB,2023-12-01 00:00:00,2023-12-06 00:00:00,120.0,34,101.86,1004.0,SCS,"CS,D,DD,SCS",8,6
+2024_06,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 134, dtype: object",2024,BOB,2024-09-08 00:00:00,2024-09-10 00:00:00,48.0,3,55.56,998.0,DD,"D,DD",1,1
+2024_09,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 190, dtype: object",2024,AS,2024-10-13 12:00:00,2024-10-15 00:00:00,36.0,3,37.04,1002.0,D,D,0,0
+2024_11,"name                                                 DANA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 216, dtype: object",2024,BOB,2024-10-22 00:00:00,2024-10-25 00:00:00,72.0,4,101.86,1003.0,SCS,"CS,D,SCS",2,1
+2024_12,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 247, dtype: object",2024,BOB,2024-11-25 03:00:00,2024-12-01 00:00:00,141.0,7,83.34,1003.0,CS,"CS,D,DD",3,1
+2024_13,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 291, dtype: object",2024,BOB,2024-12-20 12:00:00,2024-12-21 00:00:00,12.0,2,46.3,1003.0,D,D,1,0
+2025_02,UNKNOWN,2025,BOB,2025-05-29 00:00:00,2025-05-30 06:00:00,30.0,8,55.56,992.0,DD,"D,DD",1,2
+2025_09,UNKNOWN,2025,BOB,2025-09-26 12:00:00,2025-09-28 00:00:00,36.0,8,46.3,999.0,D,D,0,1
+2025_12,Shakhti,2025,AS,2025-10-22 00:00:00,2025-10-31 18:00:00,234.0,50,46.3,1002.0,D,D,1,1
+2025_14,SENYAR,2025,BOB,2025-11-25 03:00:00,2025-11-27 15:00:00,60.0,17,74.08,1004.0,CS,"CS,D,DD",3,4
+2025_15,Ditwah,2025,BOB,2025-11-26 18:00:00,2025-12-02 18:00:00,144.0,41,74.08,1005.0,CS,"CS,D,DD",3,4

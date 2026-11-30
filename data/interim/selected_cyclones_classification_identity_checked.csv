@@ -1,0 +1,182 @@
+cyclone_id,source_name,validated_name,year,basin,start_time_utc,end_time_utc,observation_count,max_stage,identity_status,system_group_id,identity_evidence
+2016_01,ROANU,ROANU,2016,BOB,2016-05-17 03:00:00,2016-05-22 00:00:00,32,CS,INDEPENDENT,SYS_0001,Default status before continuity check
+2016_02,ROANU,UNKNOWN,2016,ARB,2016-06-27 09:00:00,2016-06-29 00:00:00,9,D,UNKNOWN_NAME,SYS_0002,Name was missing in IMD workbook.
+2016_05,ROANU,UNKNOWN,2016,BOB,2016-08-16 00:00:00,2016-08-20 18:00:00,22,DD,UNKNOWN_NAME,SYS_0005,Name was missing in IMD workbook.
+2016_07,KYANT,UNKNOWN,2016,BOB,2016-11-02 18:00:00,2016-11-06 09:00:00,20,D,UNKNOWN_NAME,SYS_0007,Name was missing in IMD workbook.
+2018_05,MEKUNU,UNKNOWN,2018,BOB,2018-06-10 06:00:00,2018-06-10 18:00:00,3,D,UNKNOWN_NAME,SYS_0023,Name was missing in IMD workbook.
+2018_07,MEKUNU,UNKNOWN,2018,BOB,2018-08-07 09:00:00,2018-08-08 00:00:00,4,D,UNKNOWN_NAME,SYS_0025,Name was missing in IMD workbook.
+2018_12,TITLI,TITLI,2018,BOB,2018-10-08 03:00:00,2018-10-12 21:00:00,34,VSCS,INDEPENDENT,SYS_0030,Default status before continuity check
+2018_13,GAJA,GAJA,2018,BOB,2018-11-10 00:00:00,2018-11-19 12:00:00,63,VSCS,INDEPENDENT,SYS_0031,Default status before continuity check
+2019_02,"name    Fani
+name    Fani
+Name: 25, dtype: object","name    Fani
+name    Fani
+Name: 25, dtype: object",2019,BOB,2019-04-26 03:00:00,2019-05-04 12:00:00,64,ESCS,INDEPENDENT,SYS_0034,Default status before continuity check
+2019_03,"name    Vayu
+name    Vayu
+Name: 93, dtype: object","name    Vayu
+name    Vayu
+Name: 93, dtype: object",2019,AS,2019-06-10 00:00:00,2019-06-17 12:00:00,59,VSCS,INDEPENDENT,SYS_0035,Default status before continuity check
+2019_07,"name      KYAAR
+name    6.KYAAR
+Name: 210, dtype: object","name      KYAAR
+name    6.KYAAR
+Name: 210, dtype: object",2019,AS,2019-10-24 03:00:00,2019-11-02 15:00:00,74,SUCS,INDEPENDENT,SYS_0039,Default status before continuity check
+2019_10,"name      PAWAN
+name    9.PAWAN
+Name: 401, dtype: object","name      PAWAN
+name    9.PAWAN
+Name: 401, dtype: object",2019,AS,2019-12-02 12:00:00,2019-12-07 09:00:00,32,CS,INDEPENDENT,SYS_0042,Default status before continuity check
+2019_11,"name      PAWAN
+name    9.PAWAN
+Name: 435, dtype: object","name    UNKNOWN
+name    UNKNOWN
+Name: 435, dtype: object",2019,AS,2019-12-03 18:00:00,2019-12-05 06:00:00,9,DD,SOURCE_NAME_ERROR,SYS_0043,"Old parse error (NAME      PAWAN
+NAME    9.PAWAN
+NAME: 435, DTYPE: OBJECT -> NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 435, DTYPE: OBJECT)."
+2020_01,"name    AMPHAN
+name       NaN
+Name: 0, dtype: object","name     AMPHAN
+name    UNKNOWN
+Name: 0, dtype: object",2020,BOB,2020-05-16 00:00:00,2020-05-21 12:00:00,44,SUCS,SOURCE_NAME_ERROR,SYS_0045,"Old parse error (NAME    AMPHAN
+NAME       NAN
+NAME: 0, DTYPE: OBJECT -> NAME     AMPHAN
+NAME    UNKNOWN
+NAME: 0, DTYPE: OBJECT)."
+2020_03,"name    NISARGA
+name        NaN
+Name: 62, dtype: object","name    NISARGA
+name    UNKNOWN
+Name: 62, dtype: object",2020,AS,2020-06-01 00:00:00,2020-06-04 06:00:00,23,SCS,SOURCE_NAME_ERROR,SYS_0047,"Old parse error (NAME    NISARGA
+NAME        NAN
+NAME: 62, DTYPE: OBJECT -> NAME    NISARGA
+NAME    UNKNOWN
+NAME: 62, DTYPE: OBJECT)."
+2021_02,"name    Tauktae
+name        NaN
+Name: 10, dtype: object","name    Tauktae
+name    UNKNOWN
+Name: 10, dtype: object",2021,AS,2021-05-14 03:00:00,2021-05-19 00:00:00,6,ESCS,SOURCE_NAME_ERROR,SYS_0055,"Old parse error (NAME    TAUKTAE
+NAME        NAN
+NAME: 10, DTYPE: OBJECT -> NAME    TAUKTAE
+NAME    UNKNOWN
+NAME: 10, DTYPE: OBJECT)."
+2021_03,"name    YAAS
+name     NaN
+Name: 54, dtype: object","name       YAAS
+name    UNKNOWN
+Name: 54, dtype: object",2021,BOB,2021-05-23 06:00:00,2021-05-27 00:00:00,5,VSCS,SOURCE_NAME_ERROR,SYS_0056,"Old parse error (NAME    YAAS
+NAME     NAN
+NAME: 54, DTYPE: OBJECT -> NAME       YAAS
+NAME    UNKNOWN
+NAME: 54, DTYPE: OBJECT)."
+2021_08,"name    SHAHEEN
+name        NaN
+Name: 181, dtype: object","name    UNKNOWN
+name    UNKNOWN
+Name: 181, dtype: object",2021,BOB,2021-11-10 12:00:00,2021-11-11 00:00:00,2,D,SOURCE_NAME_ERROR,SYS_0061,"Old parse error (NAME    SHAHEEN
+NAME        NAN
+NAME: 181, DTYPE: OBJECT -> NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 181, DTYPE: OBJECT)."
+2022_02,UNKNOWN,UNKNOWN,2022,BOB,2022-03-20 00:00:00,2022-03-23 00:00:00,4,DD,UNKNOWN_NAME,SYS_0065,Name was missing in IMD workbook.
+2022_04,ASANI,UNKNOWN,2022,BOB,2022-05-20 03:00:00,2022-05-20 03:00:00,1,D,UNKNOWN_NAME,SYS_0067,Name was missing in IMD workbook.
+2022_05,ASANI,UNKNOWN,2022,AS,2022-07-16 03:00:00,2022-07-17 00:00:00,2,D,UNKNOWN_NAME,SYS_0068,Name was missing in IMD workbook.
+2022_09,ASANI,UNKNOWN,2022,BOB,2022-08-19 00:00:00,2022-08-23 00:00:00,5,DD,UNKNOWN_NAME,SYS_0072,Name was missing in IMD workbook.
+2022_11,Sitrang,Sitrang,2022,BOB,2022-10-22 03:00:00,2022-10-25 00:00:00,4,CS,INDEPENDENT,SYS_0074,Default status before continuity check
+2023_03,BIPARJOY,BIPARJOY,2023,AS,2023-06-06 00:00:00,2023-06-19 00:00:00,97,ESCS,INDEPENDENT,SYS_0081,Default status before continuity check
+2023_04,BIPARJOY,UNKNOWN,2023,BOB,2023-08-01 00:00:00,2023-08-03 06:00:00,13,DD,UNKNOWN_NAME,SYS_0082,Name was missing in IMD workbook.
+2023_08,MIDHILI,MIDHILI,2023,BOB,2023-11-15 03:00:00,2023-11-18 00:00:00,17,SCS,INDEPENDENT,SYS_0086,Default status before continuity check
+2023_09,MICHAUNG,MICHAUNG,2023,BOB,2023-12-01 00:00:00,2023-12-06 00:00:00,34,SCS,INDEPENDENT,SYS_0087,Default status before continuity check
+2024_06,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 134, dtype: object","name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+Name: 134, dtype: object",2024,BOB,2024-09-08 00:00:00,2024-09-10 00:00:00,3,DD,SOURCE_NAME_ERROR,SYS_0093,"Old parse error (NAME                                                 ASNA
+NAME                                                  NAN
+NAME                                                  NAN
+NAME    *SYSTEM STARTED ON LAND SO IDENTIFIES AS A LAN...
+NAME: 134, DTYPE: OBJECT -> NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 134, DTYPE: OBJECT)."
+2024_09,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 190, dtype: object","name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+Name: 190, dtype: object",2024,AS,2024-10-13 12:00:00,2024-10-15 00:00:00,3,D,SOURCE_NAME_ERROR,SYS_0096,"Old parse error (NAME                                                 ASNA
+NAME                                                  NAN
+NAME                                                  NAN
+NAME    *SYSTEM STARTED ON LAND SO IDENTIFIES AS A LAN...
+NAME: 190, DTYPE: OBJECT -> NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 190, DTYPE: OBJECT)."
+2024_11,"name                                                 DANA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 216, dtype: object","name       DANA
+name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+Name: 216, dtype: object",2024,BOB,2024-10-22 00:00:00,2024-10-25 00:00:00,4,SCS,SOURCE_NAME_ERROR,SYS_0098,"Old parse error (NAME                                                 DANA
+NAME                                                  NAN
+NAME                                                  NAN
+NAME    *SYSTEM STARTED ON LAND SO IDENTIFIES AS A LAN...
+NAME: 216, DTYPE: OBJECT -> NAME       DANA
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 216, DTYPE: OBJECT)."
+2024_12,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 247, dtype: object","name     Fengal
+name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+Name: 247, dtype: object",2024,BOB,2024-11-25 03:00:00,2024-12-01 00:00:00,7,CS,SOURCE_NAME_ERROR,SYS_0099,"Old parse error (NAME                                               FENGAL
+NAME                                                  NAN
+NAME                                                  NAN
+NAME    *SYSTEM STARTED ON LAND SO IDENTIFIES AS A LAN...
+NAME: 247, DTYPE: OBJECT -> NAME     FENGAL
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 247, DTYPE: OBJECT)."
+2024_13,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 291, dtype: object","name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+name    UNKNOWN
+Name: 291, dtype: object",2024,BOB,2024-12-20 12:00:00,2024-12-21 00:00:00,2,D,SOURCE_NAME_ERROR,SYS_0100,"Old parse error (NAME                                               FENGAL
+NAME                                                  NAN
+NAME                                                  NAN
+NAME    *SYSTEM STARTED ON LAND SO IDENTIFIES AS A LAN...
+NAME: 291, DTYPE: OBJECT -> NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME    UNKNOWN
+NAME: 291, DTYPE: OBJECT)."
+2025_02,UNKNOWN,UNKNOWN,2025,BOB,2025-05-29 00:00:00,2025-05-30 06:00:00,8,DD,UNKNOWN_NAME,SYS_0102,Name was missing in IMD workbook.
+2025_09,UNKNOWN,UNKNOWN,2025,BOB,2025-09-26 12:00:00,2025-09-28 00:00:00,8,D,UNKNOWN_NAME,SYS_0109,Name was missing in IMD workbook.
+2025_12,Shakhti,UNKNOWN,2025,AS,2025-10-22 00:00:00,2025-10-31 18:00:00,50,D,UNKNOWN_NAME,SYS_0112,Name was missing in IMD workbook.
+2025_14,SENYAR,SENYAR,2025,BOB,2025-11-25 03:00:00,2025-11-27 15:00:00,17,CS,INDEPENDENT,SYS_0114,Default status before continuity check
+2025_15,Ditwah,Ditwah,2025,BOB,2025-11-26 18:00:00,2025-12-02 18:00:00,41,CS,INDEPENDENT,SYS_0115,Default status before continuity check

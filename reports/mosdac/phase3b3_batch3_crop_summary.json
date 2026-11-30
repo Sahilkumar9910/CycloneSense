@@ -1,0 +1,402 @@
+{
+  "generated_at_utc": "2026-11-26 19:22:33 UTC",
+  "phase": "3B.3_BATCH3_STORM_CENTRED_CROPPING",
+  "window_deg": 20.0,
+  "offset_convention": "offset_minutes = satellite_observation_time - IMD_target_time",
+  "native_resolution_preserved": true,
+  "resized_to_224x224": false,
+  "channels": [
+    "TIR1_BT",
+    "TIR2_BT",
+    "WV_BT"
+  ],
+  "units": "K",
+  "preprocessing_audit": {
+    "total_audited": 16,
+    "audit_passed_count": 16,
+    "audit_failed_count": 0,
+    "warning_check_breakdown": {
+      "geolocation_availability": {
+        "file_count": 16,
+        "representative_detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+      },
+      "metadata_completeness": {
+        "file_count": 8,
+        "representative_detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+      },
+      "missing_and_invalid_values": {
+        "file_count": 7,
+        "representative_detail": "Minor fill-value masking detected (max 0.0310% across channels, 0 NaNs, 0 Infs)."
+      }
+    }
+  },
+  "per_file_mosdac_warnings": [
+    {
+      "academic_sample_id": "ACAD_29",
+      "satellite_filename": "3DIMG_19MAY2016_0600_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_30",
+      "satellite_filename": "3DIMG_28JUN2016_0000_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0310% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_32",
+      "satellite_filename": "3DIMG_10JUN2018_1200_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_33",
+      "satellite_filename": "3DIMG_07AUG2018_1200_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0327% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_34",
+      "satellite_filename": "3DIMG_05DEC2019_0000_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_35",
+      "satellite_filename": "3DIMG_10NOV2021_1200_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0064% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_36",
+      "satellite_filename": "3DIMG_16JUL2022_0300_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0199% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_37",
+      "satellite_filename": "3DIMG_21AUG2022_0000_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        },
+        {
+          "check": "metadata_completeness",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_38",
+      "satellite_filename": "3DIMG_24OCT2022_0000_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0644% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_39",
+      "satellite_filename": "3DIMG_02AUG2023_1200_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_40",
+      "satellite_filename": "3DIMG_17NOV2023_0000_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0195% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_41",
+      "satellite_filename": "3RIMG_29NOV2024_2345_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_42",
+      "satellite_filename": "3RIMG_20DEC2024_1145_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "missing_and_invalid_values",
+          "detail": "Minor fill-value masking detected (max 0.0027% across channels, 0 NaNs, 0 Infs)."
+        },
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_43",
+      "satellite_filename": "3RIMG_27SEP2025_0245_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_44",
+      "satellite_filename": "3RIMG_26NOV2025_0545_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    },
+    {
+      "academic_sample_id": "ACAD_45",
+      "satellite_filename": "3RIMG_28NOV2025_1445_L1C_SGP_V01R00.h5",
+      "overall_mosdac_check": "WARNING",
+      "warnings": [
+        {
+          "check": "geolocation_availability",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+        }
+      ]
+    }
+  ],
+  "cropping_results": {
+    "total_eligible_batch3_hdf5": 16,
+    "cropped_and_qc_pass": 16,
+    "failed": 0,
+    "all_centres_inside_crop": true,
+    "all_orientations_north_up_east_right": true,
+    "min_valid_pct": 100.0,
+    "max_valid_pct": 100.0,
+    "class_counts": {
+      "D": 9,
+      "CS": 7
+    },
+    "offset_minutes_counts": {
+      "-15.0": 5,
+      "0.0": 11
+    },
+    "total_visual_qc_pngs": 64
+  },
+  "protected_asset_integrity": {
+    "protected_files_checked": 119,
+    "all_prior_raw_crops_pilots_and_ledgers_unchanged": true
+  },
+  "combined_b1_b2_b3_reconciliation": {
+    "generated_at_utc": "2026-11-26 19:22:33 UTC",
+    "phase": "3B.3_COMPLETE_B1_B2_B3_RECONCILIATION",
+    "phase3b3_acquired_and_cropped": {
+      "total_eligible_observations": 43,
+      "successful_crops": 43,
+      "failed_crops": 0,
+      "unique_cyclone_systems": 30,
+      "batch_counts": {
+        "BATCH_3": 16,
+        "BATCH_1": 15,
+        "BATCH_2": 12
+      },
+      "observation_count_by_class": {
+        "D": 9,
+        "DD": 7,
+        "CS": 7,
+        "SCS": 7,
+        "VSCS": 8,
+        "ESCS+": 5
+      },
+      "independent_cyclone_count_by_class": {
+        "D": 9,
+        "DD": 7,
+        "CS": 7,
+        "SCS": 6,
+        "VSCS": 6,
+        "ESCS+": 3
+      },
+      "basin_distribution_observations": {
+        "BOB": 31,
+        "AS": 12
+      },
+      "basin_distribution_independent_cyclones": {
+        "AS": 8,
+        "BOB": 22
+      },
+      "satellite_platform_distribution": {
+        "INSAT-3D": 34,
+        "INSAT-3DR": 9
+      },
+      "observation_year_distribution": {
+        "2016": 3,
+        "2018": 6,
+        "2019": 11,
+        "2020": 4,
+        "2021": 3,
+        "2022": 4,
+        "2023": 3,
+        "2024": 5,
+        "2025": 4
+      },
+      "crop_dimensions_native_px": {
+        "height_min": 557,
+        "height_max": 608,
+        "width_min": 556,
+        "width_max": 557
+      },
+      "geographic_coverage_deg": {
+        "lat_min": -6.28311,
+        "lat_max": 33.6704,
+        "lon_min": 46.41294,
+        "lon_max": 109.19307
+      },
+      "valid_pixel_statistics": {
+        "overall_min_pct": 100.0,
+        "overall_mean_pct": 100.0,
+        "overall_max_pct": 100.0,
+        "tir1_mean_pct": 100.0,
+        "tir2_mean_pct": 100.0,
+        "wv_mean_pct": 100.0
+      },
+      "temporal_offset_minutes_distribution": {
+        "-15.0": 9,
+        "-1.0": 1,
+        "0.0": 32,
+        "30.0": 1
+      },
+      "excluded_unresolved_from_45_plan": [
+        "ACAD_10 (bt_row_5643, 2020_01 AMPHAN VSCS \u2014 AMBIGUOUS_CANDIDATE \u00b130m)",
+        "ACAD_31 (bt_row_4642, 2016_07 UNKNOWN D \u2014 AMBIGUOUS_CANDIDATE \u00b130m)"
+      ]
+    },
+    "storage_and_budget": {
+      "additional_raw_bytes_used": 3581048824,
+      "additional_raw_gb_used": 3.581,
+      "remaining_5gb_budget_bytes": 1418951176,
+      "remaining_5gb_budget_gb": 1.419,
+      "remaining_5gb_budget_gib": 1.3215
+    },
+    "separate_prior_pilot_reconciliation": {
+      "original_pilot": {
+        "hdf5_files": 8,
+        "unique_imd_observations": 8,
+        "unique_cyclones": 2,
+        "status": "Preserved separately; not counted toward 5 GB new acquisition budget"
+      },
+      "phase3b1_controlled_pilot": {
+        "hdf5_granules": 12,
+        "unique_imd_observations": 8,
+        "unique_cyclones": 8,
+        "policy_c_paired_insat3dr_note": "Includes 4 INSAT-3DR targets with both -15 min (BRACKETS_TARGET_TIME) and +15 min (POST_TARGET) granules; +15 min paired granules are kept solely for temporal sensitivity and NEVER double-counted as independent IMD-labelled samples."
+      },
+      "combined_primary_ml_targets_if_joined_later": {
+        "total_unique_primary_imd_observations": 59,
+        "note": "8 original pilot + 8 Phase 3B.1 primary (-15m/0m) + 43 Phase 3B.3 (B1+B2+B3) = 59 primary labelled observations."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+classification_label,classification_label_id,pilot_12_crop_count,pilot_12_crop_pct,pilot_8_unique_target_count,pilot_8_unique_target_pct,full_37_cyclone_obs_count,full_37_cyclone_obs_pct,full_37_unique_cyclones_with_class
+D,0,4,33.33,2,25.0,233,28.24,37
+DD,1,0,0.0,0,0.0,128,15.52,24
+CS,2,3,25.0,2,25.0,195,23.64,19
+SCS,3,3,25.0,2,25.0,58,7.03,12
+VSCS,4,0,0.0,0,0.0,126,15.27,9
+ESCS+,5,2,16.67,2,25.0,85,10.3,5
+UNKNOWN,-1,0,0.0,0,0.0,0,0.0,0

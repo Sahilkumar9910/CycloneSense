@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-11-26 18:49:00 UTC",
+  "scope": "PHASE3B3_BATCH1_AND_BATCH2_CROPPED_ONLY",
+  "total_observations": 27,
+  "unique_cyclone_systems": 17,
+  "batch_counts": {
+    "BATCH_1": 15,
+    "BATCH_2": 12
+  },
+  "class_distribution_by_observation": {
+    "DD": 7,
+    "SCS": 7,
+    "VSCS": 8,
+    "ESCS+": 5
+  },
+  "class_distribution_by_independent_cyclone": {
+    "DD": 7,
+    "SCS": 6,
+    "VSCS": 6,
+    "ESCS+": 3
+  },
+  "note_on_evolving_cyclones": "Individual cyclones that evolved across stages (e.g. GAJA 2018_13 and YAAS 2021_03 appearing in both VSCS and SCS) are counted once per class they occupy, while unique_cyclone_systems counts each cyclone_id exactly once.",
+  "basin_distribution_observations": {
+    "BOB": 18,
+    "AS": 9
+  },
+  "basin_distribution_independent_cyclones": {
+    "AS": 6,
+    "BOB": 11
+  },
+  "satellite_platform_distribution": {
+    "INSAT-3D": 23,
+    "INSAT-3DR": 4
+  },
+  "crop_success_count": 27,
+  "crop_failure_count": 0,
+  "valid_pixel_coverage": {
+    "min_valid_pct": 100.0,
+    "mean_valid_pct": 100.0,
+    "max_valid_pct": 100.0
+  },
+  "storage_and_budget": {
+    "additional_raw_bytes_used": 2183376981,
+    "additional_raw_gb_used": 2.1834,
+    "remaining_5gb_budget_bytes": 2816623019,
+    "remaining_5gb_budget_gb": 2.8166,
+    "remaining_5gb_budget_gib": 2.6232
+  }
+}

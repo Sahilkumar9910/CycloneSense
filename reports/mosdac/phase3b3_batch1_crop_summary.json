@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-11-26 18:17:47 UTC",
+  "phase": "3B.3_BATCH1_STORM_CENTRED_CROPPING",
+  "window_deg": 20.0,
+  "native_resolution_preserved": true,
+  "resized_to_224x224": false,
+  "channels": [
+    "TIR1_BT",
+    "TIR2_BT",
+    "WV_BT"
+  ],
+  "units": "K",
+  "preprocessing_audit": {
+    "total_audited": 15,
+    "audit_passed_count": 15,
+    "audit_failed_count": 0,
+    "warning_check_breakdown": {
+      "geolocation_availability": {
+        "file_count": 15,
+        "representative_detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg."
+      },
+      "metadata_completeness": {
+        "file_count": 11,
+        "representative_detail": "Missing verified metadata keys: ['radiometric_calibration_type']"
+      },
+      "missing_and_invalid_values": {
+        "file_count": 11,
+        "representative_detail": "Minor fill-value masking detected (max 0.0327% across channels, 0 NaNs, 0 Infs)."
+      }
+    }
+  },
+  "cropping_results": {
+    "total_eligible_batch1_hdf5": 15,
+    "cropped_and_qc_pass": 15,
+    "failed": 0,
+    "all_centres_inside_crop": true,
+    "min_valid_pct": 100.0,
+    "max_valid_pct": 100.0,
+    "class_counts": {
+      "VSCS": 8,
+      "DD": 7
+    },
+    "total_visual_qc_pngs": 60
+  },
+  "protected_asset_integrity": {
+    "protected_files_checked": 59,
+    "all_raw_pilots_manifest_and_ledger_unchanged": true
+  },
+  "output_paths": {
+    "crops_directory": "data/processed/mosdac_phase3b3_batch1",
+    "visualizations_directory": "reports/mosdac/phase3b3_batch1_visualizations",
+    "crop_ledger_csv": "reports/mosdac/phase3b3_batch1_crop_ledger.csv",
+    "crop_summary_json": "reports/mosdac/phase3b3_batch1_crop_summary.json",
+    "crop_report_md": "reports/mosdac/phase3b3_batch1_crop_report.md",
+    "visual_qc_report_md": "reports/mosdac/phase3b3_batch1_visual_qc_report.md"
+  }
+}

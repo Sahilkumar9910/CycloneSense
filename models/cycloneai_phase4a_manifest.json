@@ -1,0 +1,504 @@
+{
+  "model_version": "cycloneai-phase4a-rf-protoA-v1.0.0",
+  "generated_at_utc": "2026-11-27 17:23:08 UTC",
+  "protocol_id": "PROTOCOL_A_PRIMARY",
+  "n_observations": 42,
+  "n_cyclones": 30,
+  "class_order": [
+    "D",
+    "DD",
+    "CS",
+    "SCS",
+    "VSCS",
+    "ESCS+"
+  ],
+  "feature_columns": [
+    "tir1_mean_k",
+    "tir1_std_k",
+    "tir1_min_k",
+    "tir1_q10_k",
+    "tir1_median_k",
+    "tir1_q90_k",
+    "tir1_max_k",
+    "tir2_mean_k",
+    "tir2_std_k",
+    "tir2_min_k",
+    "tir2_q10_k",
+    "tir2_median_k",
+    "tir2_q90_k",
+    "tir2_max_k",
+    "wv_mean_k",
+    "wv_std_k",
+    "wv_min_k",
+    "wv_q10_k",
+    "wv_median_k",
+    "wv_q90_k",
+    "wv_max_k",
+    "tir1_core_r2_mean_k",
+    "tir1_core_r2_min_k",
+    "tir1_core_r2_std_k",
+    "tir1_collar_r2_5_mean_k",
+    "tir1_outer_r5_10_mean_k",
+    "tir1_radial_contrast_outer_minus_core_k",
+    "tir1_inner5_cold_fraction_220k",
+    "tir1_inner5_deep_cold_fraction_200k",
+    "wv_core_r2_mean_k",
+    "diff_tir1_minus_tir2_mean_k",
+    "diff_tir1_minus_tir2_core_r2_mean_k",
+    "diff_tir1_minus_wv_mean_k",
+    "diff_tir1_minus_wv_core_r2_mean_k",
+    "tir1_grad_mag_mean_k_per_px",
+    "tir1_grad_mag_core_r2_mean_k_per_px",
+    "tir1_core_r3_quadrant_asymmetry_k"
+  ],
+  "primary_model_name": "RandomForestClassifier",
+  "primary_config": {
+    "estimator": "sklearn.ensemble.RandomForestClassifier",
+    "preprocessing": [
+      "SimpleImputer(strategy='median')"
+    ],
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  "secondary_model_name": "LogisticRegression",
+  "secondary_config": {
+    "estimator": "sklearn.linear_model.LogisticRegression",
+    "preprocessing": [
+      "SimpleImputer(strategy='median')",
+      "StandardScaler()"
+    ],
+    "hyperparameters": {
+      "C": 1.0,
+      "max_iter": 2000,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  "cnn_included_in_inference": false,
+  "training_dataset_sha256": "e575e88d52d7543cbfe926c68072eb609e7803a37d2b4d07fa1fc9b95d923c17",
+  "approved_cv_reference_metrics": {
+    "RandomForestClassifier": {
+      "n_samples": 42,
+      "overall_accuracy": 0.2143,
+      "balanced_accuracy": 0.228,
+      "macro_f1": 0.2108,
+      "weighted_f1": 0.1991,
+      "labels_order": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          7,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          2
+        ]
+      ],
+      "per_class": {
+        "D": {
+          "precision": 0.125,
+          "recall": 0.1111,
+          "f1_score": 0.1176,
+          "support": 9
+        },
+        "DD": {
+          "precision": 0.2222,
+          "recall": 0.2857,
+          "f1_score": 0.25,
+          "support": 7
+        },
+        "CS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "SCS": {
+          "precision": 0.5,
+          "recall": 0.5714,
+          "f1_score": 0.5333,
+          "support": 7
+        },
+        "VSCS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "ESCS+": {
+          "precision": 0.3333,
+          "recall": 0.4,
+          "f1_score": 0.3636,
+          "support": 5
+        }
+      }
+    },
+    "LogisticRegression": {
+      "n_samples": 42,
+      "overall_accuracy": 0.2143,
+      "balanced_accuracy": 0.1984,
+      "macro_f1": 0.1967,
+      "weighted_f1": 0.2145,
+      "labels_order": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          4,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          4,
+          0
+        ]
+      ],
+      "per_class": {
+        "D": {
+          "precision": 0.4286,
+          "recall": 0.3333,
+          "f1_score": 0.375,
+          "support": 9
+        },
+        "DD": {
+          "precision": 0.1429,
+          "recall": 0.1429,
+          "f1_score": 0.1429,
+          "support": 7
+        },
+        "CS": {
+          "precision": 0.1667,
+          "recall": 0.1429,
+          "f1_score": 0.1538,
+          "support": 7
+        },
+        "SCS": {
+          "precision": 0.3333,
+          "recall": 0.4286,
+          "f1_score": 0.375,
+          "support": 7
+        },
+        "VSCS": {
+          "precision": 0.125,
+          "recall": 0.1429,
+          "f1_score": 0.1333,
+          "support": 7
+        },
+        "ESCS+": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 5
+        }
+      }
+    },
+    "SVC": {
+      "n_samples": 42,
+      "overall_accuracy": 0.1667,
+      "balanced_accuracy": 0.1614,
+      "macro_f1": 0.15,
+      "weighted_f1": 0.1563,
+      "labels_order": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          6,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          4,
+          0
+        ]
+      ],
+      "per_class": {
+        "D": {
+          "precision": 0.1667,
+          "recall": 0.1111,
+          "f1_score": 0.1333,
+          "support": 9
+        },
+        "DD": {
+          "precision": 0.125,
+          "recall": 0.1429,
+          "f1_score": 0.1333,
+          "support": 7
+        },
+        "CS": {
+          "precision": 0.125,
+          "recall": 0.1429,
+          "f1_score": 0.1333,
+          "support": 7
+        },
+        "SCS": {
+          "precision": 0.4444,
+          "recall": 0.5714,
+          "f1_score": 0.5,
+          "support": 7
+        },
+        "VSCS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "ESCS+": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 5
+        }
+      }
+    },
+    "DummyClassifier": {
+      "n_samples": 42,
+      "overall_accuracy": 0.2143,
+      "balanced_accuracy": 0.1667,
+      "macro_f1": 0.0588,
+      "weighted_f1": 0.0756,
+      "labels_order": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "D": {
+          "precision": 0.2143,
+          "recall": 1.0,
+          "f1_score": 0.3529,
+          "support": 9
+        },
+        "DD": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "CS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "SCS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "VSCS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "ESCS+": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 5
+        }
+      }
+    }
+  },
+  "research_prototype_warning": "RESEARCH PROTOTYPE ONLY \u2014 NOT FOR OPERATIONAL FORECASTING OR CYCLONE WARNING. This model was fit on all 42 approved Protocol A observations (30 cyclones) strictly for academic demonstration and does NOT constitute independent external validation. Reference 3-fold cyclone-grouped CV Macro-F1 is 0.2108 (Random Forest) and 0.1967 (Logistic Regression). Emitted scores are RAW uncalibrated model class scores, NOT calibrated probabilities or confidence estimates. Storm centre is assumed known.",
+  "full_dataset_training_disclaimer": "Persisted RandomForestClassifier and LogisticRegression pipelines were trained on all 42 Protocol A observations for academic research demonstration only. Full-dataset fitting does NOT constitute independent external validation; generalization expectations are governed by the 3-fold cyclone-grouped CV reference (RF Macro-F1 = 0.2108).",
+  "bundle_path": "models/cycloneai_phase4a_bundle.joblib",
+  "bundle_sha256": "c33178f4929788d9ebfd6421579b2260ef07d66105dbc8ab94647d9809a8a8bc",
+  "primary_description": "Shallow balanced tree ensemble (regularized for small N)",
+  "secondary_description": "Multinomial standardized linear baseline"
+}

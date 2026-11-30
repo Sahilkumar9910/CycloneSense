@@ -1,0 +1,46 @@
+# ── Virtual environment & agent tooling ─────────────────────────────────────
+.venv/
+.agents/
+
+# ── Raw satellite data (too large for GitHub) ────────────────────────────────
+data/raw/
+
+# ── Processed NPZ crop directories (large binary blobs) ─────────────────────
+data/processed/mosdac_phase3b_pilot/crops/
+data/processed/mosdac_phase3b3_batch1/
+data/processed/mosdac_phase3b3_batch2/
+data/processed/mosdac_phase3b3_batch3/
+
+# ── Large report ZIPs and visualization archives ─────────────────────────────
+reports/mosdac/cycloneai_phase3b3_batch3_crop_review_bundle.zip
+reports/mosdac/cycloneai_phase3b3_batch2_crop_review_bundle.zip
+reports/mosdac/cycloneai_phase3b1_review_bundle.zip
+reports/mosdac/visualizations/
+reports/mosdac/phase3b3_batch1_visualizations/
+reports/mosdac/phase3b3_batch2_visualizations/
+reports/mosdac/phase3b3_batch3_visualizations/
+reports/mosdac/pilot_visualizations/
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# ── Environment & secrets ────────────────────────────────────────────────────
+.env
+.env.*
+*.secret
+
+# ── OS / editor artefacts ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── AGY / Antigravity agent config (not part of the project) ─────────────────
+skills-lock.json
+ANTIGRAVITY_MASTER_PROMPT.md
+MEMORY.md
+RULES.md
+TASKS.md

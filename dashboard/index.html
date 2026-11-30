@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-type="software" data-site-kind="software">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CycloneSense — INSAT-3D/3DR Tropical Cyclone Intensity Research Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='8.5' cy='9' r='3.5' fill='%232563EB'/%3E%3Ccircle cx='16' cy='8' r='2.5' fill='%233B82F6'/%3E%3Ccircle cx='12' cy='16' r='3.2' fill='%23111827'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-frame">
+    <div class="app-shell" id="appShell">
+      <!-- Left Vertical Navigation Sidebar (Vento-inspired) -->
+      <aside class="sidebar" id="sidebar" aria-label="Sidebar Navigation">
+        <div class="sidebar-top">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="8" cy="14" r="3.6" fill="#2563EB"/>
+                <circle cx="13.5" cy="7.5" r="3.2" fill="#3B82F6"/>
+                <circle cx="17" cy="14.5" r="2.6" fill="#60A5FA"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">CycloneSense<sup class="brand-sup">®</sup></span>
+              <span class="brand-sub">INSAT-3D/3DR Bench</span>
+            </div>
+          </div>
+          <button class="sidebar-collapse-btn" id="sidebarCollapseBtn" type="button" title="Collapse sidebar" aria-label="Collapse sidebar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <path d="M9 4v16"/>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="side-nav" id="navList" aria-label="Primary Navigation">
+          <button class="nav-btn active" data-module="overview">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+            </span>
+            <span class="nav-label">1. Overview</span>
+            <span class="nav-kbd">⌘1</span>
+          </button>
+
+          <button class="nav-btn" data-module="explorer">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M3 12h18"/></svg>
+            </span>
+            <span class="nav-label">2. Satellite Explorer</span>
+            <span class="nav-kbd">⌘2</span>
+          </button>
+
+          <button class="nav-btn" data-module="inference">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <span class="nav-label">3. Intensity Classification</span>
+            <span class="nav-kbd">⌘3</span>
+          </button>
+
+          <button class="nav-btn" data-module="comparison">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7" rx="1"/><rect x="12" y="6" width="3" height="11" rx="1"/><rect x="17" y="13" width="3" height="4" rx="1"/></svg>
+            </span>
+            <span class="nav-label">4. Model Comparison</span>
+            <span class="nav-kbd">⌘4</span>
+          </button>
+
+          <button class="nav-btn" data-module="explainability">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/></svg>
+            </span>
+            <span class="nav-label">5. Explainability</span>
+            <span class="nav-kbd">⌘5</span>
+          </button>
+
+          <button class="nav-btn" data-module="dataset">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+            </span>
+            <span class="nav-label">6. Dataset Explorer</span>
+            <span class="nav-kbd">⌘6</span>
+          </button>
+
+          <button class="nav-btn" data-module="limitations">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+            </span>
+            <span class="nav-label">7. Research Limitations</span>
+            <span class="nav-kbd">⌘7</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-label">Research Tracks</div>
+          <button class="side-link-item" type="button" data-jump="comparison">
+            <span class="sq-dot blue"></span>
+            <span class="nav-label">Grouped CV (3-Fold)</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="inference-acad">
+            <span class="sq-dot amber"></span>
+            <span class="nav-label">In-Sample Demo (ACAD_21)</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="inference-upload">
+            <span class="sq-dot emerald"></span>
+            <span class="nav-label">External NPZ Upload</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="dataset">
+            <span class="sq-dot rose"></span>
+            <span class="nav-label">Protocol A (42 Obs / 30 Cyc)</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="limitations">
+            <span class="sq-dot cyan"></span>
+            <span class="nav-label">Provenance &amp; Calibration</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 4a8 8 0 1 0 7.2 11.5" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="2.5" fill="#111827"/>
+              </svg>
+            </div>
+            <div class="profile-meta">
+              <div class="profile-name">Protocol A Lab</div>
+              <div class="profile-sub" id="modelVersionPill">Loading...</div>
+            </div>
+          </div>
+          <div class="footer-status-bar">
+            <span class="footer-pill active" id="datasetCountPill">n=42 | 30 Cyc</span>
+            <span class="footer-pill">Non-Op Prototype</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Workspace -->
+      <div class="workspace">
+        <header class="workspace-header">
+          <div class="header-left">
+            <button class="menu-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navList" aria-label="Toggle navigation menu">
+              Menu
+            </button>
+            <div class="header-title-wrap">
+              <span class="header-active-title" id="headerActiveTitle">Overview</span>
+              <div class="header-tabs" role="tablist" aria-label="Quick Scope Switch">
+                <button class="htab active" type="button" data-jump="overview">Protocol A</button>
+                <button class="htab" type="button" data-jump="comparison">Grouped CV</button>
+                <button class="htab" type="button" data-jump="explorer">Imagery</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="header-actions">
+            <button class="icon-circle-btn" type="button" data-jump="limitations" title="Research Limitations &amp; Scope" aria-label="Open Research Limitations">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
+            </button>
+            <button class="btn-outline-pill" id="btnQuickAcademic" type="button">+ Run Demo</button>
+            <button class="btn-solid-black-pill" id="btnQuickUpload" type="button">Classify .NPZ</button>
+          </div>
+        </header>
+
+        <div class="prototype-strip" role="alert">
+          <div class="prototype-strip-inner">
+            <span class="badge-warn">RESEARCH PROTOTYPE</span>
+            <span>
+              Academic INSAT-3D/3DR intensity classification benchmark only — <strong>NOT</strong> an operational forecasting or cyclone warning system. Requires known storm-centre coordinates with documented provenance.
+            </span>
+          </div>
+        </div>
+
+        <main class="content" id="contentRoot">
+          <!-- Module 1: Overview -->
+          <section class="module active" id="mod-overview"></section>
+          <!-- Module 2: Satellite Explorer -->
+          <section class="module" id="mod-explorer"></section>
+          <!-- Module 3: Intensity Classification -->
+          <section class="module" id="mod-inference"></section>
+          <!-- Module 4: Model Comparison -->
+          <section class="module" id="mod-comparison"></section>
+          <!-- Module 5: Explainability -->
+          <section class="module" id="mod-explainability"></section>
+          <!-- Module 6: Dataset Explorer -->
+          <section class="module" id="mod-dataset"></section>
+          <!-- Module 7: Research Limitations -->
+          <section class="module" id="mod-limitations"></section>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

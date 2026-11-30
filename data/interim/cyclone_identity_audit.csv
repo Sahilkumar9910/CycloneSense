@@ -1,0 +1,230 @@
+cyclone_id,name,year,basin,start_time,end_time,observation_count,max_stage,system_group_id,identity_status,identity_reason
+2016_01,ROANU,2016,BOB,2016-05-17 03:00:00,2016-05-22 00:00:00,32,CS,SYS_0001,NEEDS_MANUAL_REVIEW,Linked to 2016_02: Large time gap (873.0h). | Linked to 2016_03: Large time gap (1083.0h). | Linked to 2016_04: Large time gap (1905.0h). | Linked to 2016_05: Large time gap (2064.0h).
+2016_02,ROANU,2016,ARB,2016-06-27 09:00:00,2016-06-29 00:00:00,9,D,SYS_0002,NEEDS_MANUAL_REVIEW,Linked to 2016_01: Large time gap (873.0h). | Linked to 2016_03: Large time gap (171.0h). | Linked to 2016_04: Large time gap (993.0h). | Linked to 2016_05: Large time gap (1152.0h).
+2016_03,ROANU,2016,LAND,2016-07-06 03:00:00,2016-07-07 00:00:00,5,D,SYS_0003,NEEDS_MANUAL_REVIEW,Linked to 2016_01: Large time gap (1083.0h). | Linked to 2016_02: Large time gap (171.0h). | Linked to 2016_04: Large time gap (801.0h). | Linked to 2016_05: Large time gap (960.0h).
+2016_04,ROANU,2016,LAND,2016-08-09 09:00:00,2016-08-12 18:00:00,18,DD,SYS_0004,NEEDS_MANUAL_REVIEW,Linked to 2016_01: Large time gap (1905.0h). | Linked to 2016_02: Large time gap (993.0h). | Linked to 2016_03: Large time gap (801.0h). | Linked to 2016_05: Large time gap (78.0h).
+2016_05,ROANU,2016,BOB,2016-08-16 00:00:00,2016-08-20 18:00:00,22,DD,SYS_0005,NEEDS_MANUAL_REVIEW,Linked to 2016_01: Large time gap (2064.0h). | Linked to 2016_02: Large time gap (1152.0h). | Linked to 2016_03: Large time gap (960.0h). | Linked to 2016_04: Large time gap (78.0h).
+2016_06,KYANT,2016,BOB,2016-10-21 00:00:00,2016-10-27 18:00:00,41,CS,SYS_0006,NEEDS_MANUAL_REVIEW,Linked to 2016_07: Large time gap (144.0h).
+2016_07,KYANT,2016,BOB,2016-11-02 18:00:00,2016-11-06 09:00:00,20,D,SYS_0007,NEEDS_MANUAL_REVIEW,Linked to 2016_06: Large time gap (144.0h).
+2016_08,NADA,2016,BOB,2016-11-29 12:00:00,2016-12-01 18:00:00,15,CS,SYS_0008,UNIQUE_SYSTEM,No name collisions or overlaps.
+2016_09,VARDAH,2016,BOB,2016-12-06 09:00:00,2016-12-13 00:00:00,48,VSCS,SYS_0009,NEEDS_MANUAL_REVIEW,Linked to 2016_10: Large time gap (99.0h).
+2016_10,VARDAH,2016,ARB,2016-12-17 03:00:00,2016-12-18 03:00:00,6,D,SYS_0010,NEEDS_MANUAL_REVIEW,Linked to 2016_09: Large time gap (99.0h).
+2017_01,MAARUTHA,2017,BOB,2017-04-15 00:00:00,2017-04-17 00:00:00,16,CS,SYS_0011,UNIQUE_SYSTEM,No name collisions or overlaps.
+2017_02,MORA,2017,BOB,2017-05-28 00:00:00,2017-05-30 18:00:00,22,SCS,SYS_0012,NEEDS_MANUAL_REVIEW,Linked to 2017_03: Large time gap (282.0h). | Linked to 2017_04: Large time gap (1158.0h). | Linked to 2017_06: Large time gap (2454.0h). | Linked to 2017_07: Large time gap (3390.0h).
+2017_03,MORA,2017,BOB,2017-06-11 12:00:00,2017-06-12 18:00:00,7,DD,SYS_0013,NEEDS_MANUAL_REVIEW,Linked to 2017_02: Large time gap (282.0h). | Linked to 2017_04: Large time gap (846.0h). | Linked to 2017_06: Large time gap (2142.0h). | Linked to 2017_07: Large time gap (3078.0h).
+2017_04,MORA,2017,BOB,2017-07-18 00:00:00,2017-07-19 00:00:00,6,D,SYS_0014,NEEDS_MANUAL_REVIEW,Linked to 2017_02: Large time gap (1158.0h). | Linked to 2017_03: Large time gap (846.0h). | Linked to 2017_06: Large time gap (1272.0h). | Linked to 2017_07: Large time gap (2208.0h).
+2017_06,MORA,2017,BOB,2017-09-10 00:00:00,2017-10-10 06:00:00,8,DD,SYS_0015,NEEDS_MANUAL_REVIEW,Linked to 2017_02: Large time gap (2454.0h). | Linked to 2017_03: Large time gap (2142.0h). | Linked to 2017_04: Large time gap (1272.0h). | Linked to 2017_07: Large time gap (210.0h).
+2017_07,MORA,2017,BOB,2017-10-19 00:00:00,2017-10-19 12:00:00,4,D,SYS_0016,NEEDS_MANUAL_REVIEW,Linked to 2017_02: Large time gap (3390.0h). | Linked to 2017_03: Large time gap (3078.0h). | Linked to 2017_04: Large time gap (2208.0h). | Linked to 2017_06: Large time gap (210.0h).
+2017_09,OCKHI,2017,BOB,2017-11-29 03:00:00,2017-12-05 18:00:00,52,VSCS,SYS_0017,NEEDS_MANUAL_REVIEW,Linked to 2017_10: Large time gap (1869.0h).
+2017_10,OCKHI,2017,BOB,2017-06-12 03:00:00,2017-09-12 06:00:00,17,DD,SYS_0018,NEEDS_MANUAL_REVIEW,Linked to 2017_09: Large time gap (1869.0h).
+2018_01,UNKNOWN,2018,AS,2018-03-13 03:00:00,2018-03-14 18:00:00,9,D,SYS_0019,NEEDS_MANUAL_REVIEW,Linked to 2022_01: Large time gap (34782.0h). | Linked to 2022_02: Large time gap (35190.0h). | Linked to 2023_01: Large time gap (42777.0h). | Linked to 2025_01: Large time gap (63054.0h). | Linked to 2025_02: Large time gap (63174.0h). | Linked to 2025_03: Large time gap (64284.0h). | Linked to 2025_04: Large time gap (64305.0h). | Linked to 2025_05: Large time gap (64350.0h). | Linked to 2025_06: Large time gap (64542.0h). | Linked to 2025_07: Large time gap (65130.0h). | Linked to 2025_08: Large time gap (65592.0h). | Linked to 2025_09: Large time gap (66066.0h). | Linked to 2025_10: Large time gap (66180.0h).
+2018_02,SAGAR,2018,AS,2018-05-16 12:00:00,2018-05-20 00:00:00,25,CS,SYS_0020,UNIQUE_SYSTEM,No name collisions or overlaps.
+2018_03,MEKUNU,2018,AS,2018-05-21 12:00:00,2018-05-27 00:00:00,41,ESCS,SYS_0021,NEEDS_MANUAL_REVIEW,Linked to 2018_04: Large time gap (54.0h). | Linked to 2018_05: Large time gap (342.0h). | Linked to 2018_06: Large time gap (1323.0h). | Linked to 2018_07: Large time gap (1737.0h). | Linked to 2018_08: Large time gap (1923.0h). | Linked to 2018_09: Large time gap (2448.0h).
+2018_04,MEKUNU,2018,BOB,2018-05-29 06:00:00,2018-05-30 03:00:00,5,DD,SYS_0022,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (54.0h). | Linked to 2018_05: Large time gap (267.0h). | Linked to 2018_06: Large time gap (1248.0h). | Linked to 2018_07: Large time gap (1662.0h). | Linked to 2018_08: Large time gap (1848.0h). | Linked to 2018_09: Large time gap (2373.0h).
+2018_05,MEKUNU,2018,BOB,2018-06-10 06:00:00,2018-06-10 18:00:00,3,D,SYS_0023,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (342.0h). | Linked to 2018_04: Large time gap (267.0h). | Linked to 2018_06: Large time gap (969.0h). | Linked to 2018_07: Large time gap (1383.0h). | Linked to 2018_08: Large time gap (1569.0h). | Linked to 2018_09: Large time gap (2094.0h).
+2018_06,MEKUNU,2018,BOB,2018-07-21 03:00:00,2018-07-23 00:00:00,11,DD,SYS_0024,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (1323.0h). | Linked to 2018_04: Large time gap (1248.0h). | Linked to 2018_05: Large time gap (969.0h). | Linked to 2018_07: Large time gap (369.0h). | Linked to 2018_08: Large time gap (555.0h). | Linked to 2018_09: Large time gap (1080.0h).
+2018_07,MEKUNU,2018,BOB,2018-08-07 09:00:00,2018-08-08 00:00:00,4,D,SYS_0025,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (1737.0h). | Linked to 2018_04: Large time gap (1662.0h). | Linked to 2018_05: Large time gap (1383.0h). | Linked to 2018_06: Large time gap (369.0h). | Linked to 2018_08: Large time gap (171.0h). | Linked to 2018_09: Large time gap (696.0h).
+2018_08,MEKUNU,2018,LAND,2018-08-15 03:00:00,2018-08-17 00:00:00,10,D,SYS_0026,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (1923.0h). | Linked to 2018_04: Large time gap (1848.0h). | Linked to 2018_05: Large time gap (1569.0h). | Linked to 2018_06: Large time gap (555.0h). | Linked to 2018_07: Large time gap (171.0h). | Linked to 2018_09: Large time gap (480.0h).
+2018_09,MEKUNU,2018,BOB,2018-09-06 00:00:00,2018-09-07 03:00:00,7,DD,SYS_0027,NEEDS_MANUAL_REVIEW,Linked to 2018_03: Large time gap (2448.0h). | Linked to 2018_04: Large time gap (2373.0h). | Linked to 2018_05: Large time gap (2094.0h). | Linked to 2018_06: Large time gap (1080.0h). | Linked to 2018_07: Large time gap (696.0h). | Linked to 2018_08: Large time gap (480.0h).
+2018_10,DAYE,2018,BOB,2018-09-19 15:00:00,2018-09-22 06:00:00,17,CS,SYS_0028,UNIQUE_SYSTEM,No name collisions or overlaps.
+2018_11,LUBAN,2018,AS,2018-10-06 09:00:00,2018-12-10 21:00:00,64,VSCS,SYS_0029,UNIQUE_SYSTEM,No name collisions or overlaps.
+2018_12,TITLI,2018,BOB,2018-10-08 03:00:00,2018-10-12 21:00:00,34,VSCS,SYS_0030,UNIQUE_SYSTEM,No name collisions or overlaps.
+2018_13,GAJA,2018,BOB,2018-11-10 00:00:00,2018-11-19 12:00:00,63,VSCS,SYS_0031,UNIQUE_SYSTEM,No name collisions or overlaps.
+2018_14,PHETHAI,2018,BOB,2018-12-13 00:00:00,2018-12-17 18:00:00,31,SCS,SYS_0032,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_01,"name      Pabuk
+name    1.Pabuk
+Name: 0, dtype: object",2019,BOB,2019-01-04 12:00:00,2019-01-07 18:00:00,22,CS,SYS_0033,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_02,"name    Fani
+name    Fani
+Name: 25, dtype: object",2019,BOB,2019-04-26 03:00:00,2019-05-04 12:00:00,64,ESCS,SYS_0034,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_03,"name    Vayu
+name    Vayu
+Name: 93, dtype: object",2019,AS,2019-06-10 00:00:00,2019-06-17 12:00:00,59,VSCS,SYS_0035,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_04,"name    Vayu
+name    Vayu
+Name: 154, dtype: object",2019,BOB,2019-08-06 03:00:00,2019-08-09 06:00:00,17,DD,SYS_0036,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_05,"name      Hikka
+name    5.Hikka
+Name: 174, dtype: object",2019,AS,2019-09-22 03:00:00,2019-09-25 06:00:00,23,VSCS,SYS_0037,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_06,"name      Hikka
+name    5.Hikka
+Name: 200, dtype: object",2019,Land,2019-09-29 12:00:00,2019-10-01 00:00:00,8,D,SYS_0038,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_07,"name      KYAAR
+name    6.KYAAR
+Name: 210, dtype: object",2019,AS,2019-10-24 03:00:00,2019-11-02 15:00:00,74,SUCS,SYS_0039,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_08,"name    MAHA
+name    MAHA
+Name: 286, dtype: object",2019,AS,2019-10-30 00:00:00,2019-11-07 09:00:00,68,ESCS,SYS_0040,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_09,"name      BULBUL
+name    8.BULBUL
+Name: 356, dtype: object",2019,BOB,2019-11-05 00:00:00,2019-11-11 00:00:00,41,VSCS,SYS_0041,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_10,"name      PAWAN
+name    9.PAWAN
+Name: 401, dtype: object",2019,AS,2019-12-02 12:00:00,2019-12-07 09:00:00,32,CS,SYS_0042,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_11,"name      PAWAN
+name    9.PAWAN
+Name: 435, dtype: object",2019,AS,2019-12-03 18:00:00,2019-12-05 06:00:00,9,DD,SYS_0043,UNIQUE_SYSTEM,No name collisions or overlaps.
+2019_12,"name      PAWAN
+name    9.PAWAN
+Name: 446, dtype: object",2019,AS,2019-12-08 09:00:00,2019-12-10 03:00:00,10,DD,SYS_0044,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_01,"name    AMPHAN
+name       NaN
+Name: 0, dtype: object",2020,BOB,2020-05-16 00:00:00,2020-05-21 12:00:00,44,SUCS,SYS_0045,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_02,"name    AMPHAN
+name       NaN
+Name: 47, dtype: object",2020,AS,2020-05-29 09:00:00,2020-05-31 18:00:00,13,D,SYS_0046,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_03,"name    NISARGA
+name        NaN
+Name: 62, dtype: object",2020,AS,2020-06-01 00:00:00,2020-06-04 06:00:00,23,SCS,SYS_0047,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_04,"name    NISARGA
+name        NaN
+Name: 88, dtype: object",2020,BOB,2020-10-11 00:00:00,2020-10-14 06:00:00,18,DD,SYS_0048,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_05,"name    NISARGA
+name        NaN
+Name: 109, dtype: object",2020,AS,2020-10-17 03:00:00,2020-10-18 18:00:00,9,D,SYS_0049,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_06,"name    NISARGA
+name        NaN
+Name: 120, dtype: object",2020,BOB,2020-10-22 03:00:00,2020-10-23 18:00:00,10,D,SYS_0050,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_07,"name    NIVAR’ 
+name        NaN
+Name: 133, dtype: object",2020,BOB,2020-11-22 21:00:00,2020-11-26 18:00:00,28,VSCS,SYS_0051,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_08,"name    GATI’ 
+name       NaN
+Name: 164, dtype: object",2020,AS,2020-11-21 18:00:00,2020-11-24 03:00:00,16,VSCS,SYS_0052,UNIQUE_SYSTEM,No name collisions or overlaps.
+2020_09,"name    BUREVI’ 
+name            
+Name: 184, dtype: object",2020,BOB,2020-11-30 00:00:00,2020-12-05 03:00:00,35,CS,SYS_0053,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_01,"name    NaN
+name    NaN
+Name: 0, dtype: object",2021,BOB,2021-04-02 00:00:00,2021-04-03 00:00:00,2,D,SYS_0054,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_02,"name    Tauktae
+name        NaN
+Name: 10, dtype: object",2021,AS,2021-05-14 03:00:00,2021-05-19 00:00:00,6,ESCS,SYS_0055,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_03,"name    YAAS
+name     NaN
+Name: 54, dtype: object",2021,BOB,2021-05-23 06:00:00,2021-05-27 00:00:00,5,VSCS,SYS_0056,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_04,"name    YAAS
+name     NaN
+Name: 90, dtype: object",2021,BOB,2021-09-12 12:00:00,2021-09-14 00:00:00,3,DD,SYS_0057,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_05,"name    GULAB
+name      NaN
+Name: 106, dtype: object",2021,BOB,2021-09-24 12:00:00,2021-09-28 00:00:00,5,CS,SYS_0058,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_06,"name    SHAHEEN
+name        NaN
+Name: 134, dtype: object",2021,AS,2021-09-30 00:00:00,2021-10-04 00:00:00,5,SCS,SYS_0059,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_07,"name    SHAHEEN
+name        NaN
+Name: 169, dtype: object",2021,AS,2021-10-07 03:00:00,2021-10-08 00:00:00,2,D,SYS_0060,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_08,"name    SHAHEEN
+name        NaN
+Name: 181, dtype: object",2021,BOB,2021-11-10 12:00:00,2021-11-11 00:00:00,2,D,SYS_0061,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_09,"name    SHAHEEN
+name           
+Name: 192, dtype: object",2021,BOB,2021-11-18 03:00:00,2021-11-18 03:00:00,1,D,SYS_0062,UNIQUE_SYSTEM,No name collisions or overlaps.
+2021_10,"name    JAWAD
+name         
+Name: 203, dtype: object",2021,BOB,2021-12-02 12:00:00,2021-12-05 00:00:00,4,CS,SYS_0063,UNIQUE_SYSTEM,No name collisions or overlaps.
+2022_01,UNKNOWN,2022,BOB,2022-03-03 00:00:00,2022-03-06 00:00:00,4,DD,SYS_0064,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (34782.0h). | Linked to 2022_02: Large time gap (336.0h). | Linked to 2023_01: Large time gap (7923.0h). | Linked to 2025_01: Large time gap (28200.0h). | Linked to 2025_02: Large time gap (28320.0h). | Linked to 2025_03: Large time gap (29430.0h). | Linked to 2025_04: Large time gap (29451.0h). | Linked to 2025_05: Large time gap (29496.0h). | Linked to 2025_06: Large time gap (29688.0h). | Linked to 2025_07: Large time gap (30276.0h). | Linked to 2025_08: Large time gap (30738.0h). | Linked to 2025_09: Large time gap (31212.0h). | Linked to 2025_10: Large time gap (31326.0h).
+2022_02,UNKNOWN,2022,BOB,2022-03-20 00:00:00,2022-03-23 00:00:00,4,DD,SYS_0065,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (35190.0h). | Linked to 2022_01: Large time gap (336.0h). | Linked to 2023_01: Large time gap (7515.0h). | Linked to 2025_01: Large time gap (27792.0h). | Linked to 2025_02: Large time gap (27912.0h). | Linked to 2025_03: Large time gap (29022.0h). | Linked to 2025_04: Large time gap (29043.0h). | Linked to 2025_05: Large time gap (29088.0h). | Linked to 2025_06: Large time gap (29280.0h). | Linked to 2025_07: Large time gap (29868.0h). | Linked to 2025_08: Large time gap (30330.0h). | Linked to 2025_09: Large time gap (30804.0h). | Linked to 2025_10: Large time gap (30918.0h).
+2022_03,ASANI,2022,BOB,2022-05-07 06:00:00,2022-05-12 00:00:00,6,SCS,SYS_0066,NEEDS_MANUAL_REVIEW,Linked to 2022_04: Large time gap (195.0h). | Linked to 2022_05: Large time gap (1563.0h). | Linked to 2022_06: Large time gap (2139.0h). | Linked to 2022_07: Large time gap (2211.0h). | Linked to 2022_08: Large time gap (2259.0h). | Linked to 2022_09: Large time gap (2376.0h). | Linked to 2022_10: Large time gap (2928.0h).
+2022_04,ASANI,2022,BOB,2022-05-20 03:00:00,2022-05-20 03:00:00,1,D,SYS_0067,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (195.0h). | Linked to 2022_05: Large time gap (1368.0h). | Linked to 2022_06: Large time gap (1944.0h). | Linked to 2022_07: Large time gap (2016.0h). | Linked to 2022_08: Large time gap (2064.0h). | Linked to 2022_09: Large time gap (2181.0h). | Linked to 2022_10: Large time gap (2733.0h).
+2022_05,ASANI,2022,AS,2022-07-16 03:00:00,2022-07-17 00:00:00,2,D,SYS_0068,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (1563.0h). | Linked to 2022_04: Large time gap (1368.0h). | Linked to 2022_06: Large time gap (555.0h). | Linked to 2022_07: Large time gap (627.0h). | Linked to 2022_08: Large time gap (675.0h). | Linked to 2022_09: Large time gap (792.0h). | Linked to 2022_10: Large time gap (1344.0h).
+2022_06,ASANI,2022,LAND,2022-08-09 03:00:00,2022-08-09 03:00:00,1,D,SYS_0069,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (2139.0h). | Linked to 2022_04: Large time gap (1944.0h). | Linked to 2022_05: Large time gap (555.0h). | Linked to 2022_07: Large time gap (72.0h). | Linked to 2022_08: Large time gap (120.0h). | Linked to 2022_09: Large time gap (237.0h). | Linked to 2022_10: Large time gap (789.0h).
+2022_07,ASANI,2022,AS,2022-08-12 03:00:00,2022-08-13 00:00:00,2,D,SYS_0070,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (2211.0h). | Linked to 2022_04: Large time gap (2016.0h). | Linked to 2022_05: Large time gap (627.0h). | Linked to 2022_06: Large time gap (72.0h). | Linked to 2022_08: Suspicious gap (27.0h) or speed (91.6 km/h). | Linked to 2022_09: Large time gap (144.0h). | Linked to 2022_10: Large time gap (696.0h).
+2022_08,ASANI,2022,BOB,2022-08-14 03:00:00,2022-08-16 00:00:00,3,D,SYS_0071,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (2259.0h). | Linked to 2022_04: Large time gap (2064.0h). | Linked to 2022_05: Large time gap (675.0h). | Linked to 2022_06: Large time gap (120.0h). | Linked to 2022_07: Suspicious gap (27.0h) or speed (91.6 km/h). | Linked to 2022_09: Large time gap (72.0h). | Linked to 2022_10: Large time gap (624.0h).
+2022_09,ASANI,2022,BOB,2022-08-19 00:00:00,2022-08-23 00:00:00,5,DD,SYS_0072,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (2376.0h). | Linked to 2022_04: Large time gap (2181.0h). | Linked to 2022_05: Large time gap (792.0h). | Linked to 2022_06: Large time gap (237.0h). | Linked to 2022_07: Large time gap (144.0h). | Linked to 2022_08: Large time gap (72.0h). | Linked to 2022_10: Large time gap (456.0h).
+2022_10,ASANI,2022,LAND,2022-09-11 00:00:00,2022-09-12 00:00:00,2,D,SYS_0073,NEEDS_MANUAL_REVIEW,Linked to 2022_03: Large time gap (2928.0h). | Linked to 2022_04: Large time gap (2733.0h). | Linked to 2022_05: Large time gap (1344.0h). | Linked to 2022_06: Large time gap (789.0h). | Linked to 2022_07: Large time gap (696.0h). | Linked to 2022_08: Large time gap (624.0h). | Linked to 2022_09: Large time gap (456.0h).
+2022_11,Sitrang,2022,BOB,2022-10-22 03:00:00,2022-10-25 00:00:00,4,CS,SYS_0074,NEEDS_MANUAL_REVIEW,Linked to 2022_12: Large time gap (624.0h).
+2022_12,Sitrang,2022,BOB,2022-11-20 00:00:00,2022-11-22 00:00:00,3,D,SYS_0075,NEEDS_MANUAL_REVIEW,Linked to 2022_11: Large time gap (624.0h).
+2022_13,MANDOUS,2022,BOB,2022-12-06 12:00:00,2022-12-10 00:00:00,5,SCS,SYS_0076,NEEDS_MANUAL_REVIEW,Linked to 2022_14: Large time gap (105.0h). | Linked to 2022_15: Large time gap (291.0h).
+2022_14,MANDOUS,2022,AS,2022-12-14 09:00:00,2022-12-17 00:00:00,4,DD,SYS_0077,NEEDS_MANUAL_REVIEW,Linked to 2022_13: Large time gap (105.0h). | Linked to 2022_15: Large time gap (123.0h).
+2022_15,MANDOUS,2022,BOB,2022-12-22 03:00:00,2022-12-25 00:00:00,4,D,SYS_0078,NEEDS_MANUAL_REVIEW,Linked to 2022_13: Large time gap (291.0h). | Linked to 2022_14: Large time gap (123.0h).
+2023_01,UNKNOWN,2023,BOB,2023-01-30 03:00:00,2023-02-02 12:00:00,18,D,SYS_0079,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (42777.0h). | Linked to 2022_01: Large time gap (7923.0h). | Linked to 2022_02: Large time gap (7515.0h). | Linked to 2025_01: Large time gap (20196.0h). | Linked to 2025_02: Large time gap (20316.0h). | Linked to 2025_03: Large time gap (21426.0h). | Linked to 2025_04: Large time gap (21447.0h). | Linked to 2025_05: Large time gap (21492.0h). | Linked to 2025_06: Large time gap (21684.0h). | Linked to 2025_07: Large time gap (22272.0h). | Linked to 2025_08: Large time gap (22734.0h). | Linked to 2025_09: Large time gap (23208.0h). | Linked to 2025_10: Large time gap (23322.0h).
+2023_02,MOCHA,2023,BOB,2023-05-09 12:00:00,2023-05-15 00:00:00,39,ESCS,SYS_0080,UNIQUE_SYSTEM,No name collisions or overlaps.
+2023_03,BIPARJOY,2023,AS,2023-06-06 00:00:00,2023-06-19 00:00:00,97,ESCS,SYS_0081,NEEDS_MANUAL_REVIEW,Linked to 2023_04: Large time gap (1032.0h). | Linked to 2023_05: Large time gap (2475.0h).
+2023_04,BIPARJOY,2023,BOB,2023-08-01 00:00:00,2023-08-03 06:00:00,13,DD,SYS_0082,NEEDS_MANUAL_REVIEW,Linked to 2023_03: Large time gap (1032.0h). | Linked to 2023_05: Large time gap (1389.0h).
+2023_05,BIPARJOY,2023,AS,2023-09-30 03:00:00,2023-10-01 00:00:00,5,D,SYS_0083,NEEDS_MANUAL_REVIEW,Linked to 2023_03: Large time gap (2475.0h). | Linked to 2023_04: Large time gap (1389.0h).
+2023_06,TEJ,2023,AS,2023-10-20 03:00:00,2023-10-24 12:00:00,33,ESCS,SYS_0084,UNIQUE_SYSTEM,No name collisions or overlaps.
+2023_07,HAMOON,2023,BOB,2023-10-21 18:00:00,2023-10-25 21:00:00,29,VSCS,SYS_0085,UNIQUE_SYSTEM,No name collisions or overlaps.
+2023_08,MIDHILI,2023,BOB,2023-11-15 03:00:00,2023-11-18 00:00:00,17,SCS,SYS_0086,UNIQUE_SYSTEM,No name collisions or overlaps.
+2023_09,MICHAUNG,2023,BOB,2023-12-01 00:00:00,2023-12-06 00:00:00,34,SCS,SYS_0087,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_01,"name    REMAL
+name      NaN
+name      NaN
+name      NaN
+Name: 0, dtype: object",2024,BOB,2024-05-24 00:00:00,2024-05-28 00:00:00,5,SCS,SYS_0088,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_02,"name    REMAL
+name      NaN
+name      NaN
+name      NaN
+Name: 34, dtype: object",2024,BOB,2024-07-19 03:00:00,2024-07-20 00:00:00,2,D,SYS_0089,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_03,"name    REMAL
+name      NaN
+name      NaN
+name      NaN
+Name: 45, dtype: object",2024,Land,2024-08-02 12:00:00,2024-08-05 00:00:00,4,DD,SYS_0090,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_04,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 65, dtype: object",2024,Land,2024-08-25 00:00:00,2024-09-02 00:00:00,9,CS,SYS_0091,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_05,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 117, dtype: object",2024,BOB,2024-08-31 00:00:00,2024-09-02 00:00:00,3,D,SYS_0092,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_06,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 134, dtype: object",2024,BOB,2024-09-08 00:00:00,2024-09-10 00:00:00,3,DD,SYS_0093,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_07,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 151, dtype: object",2024,Land,2024-09-11 03:00:00,2024-09-13 00:00:00,3,D,SYS_0094,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_08,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 164, dtype: object",2024,BOB,2024-09-13 12:00:00,2024-09-17 00:00:00,5,DD,SYS_0095,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_09,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 190, dtype: object",2024,AS,2024-10-13 12:00:00,2024-10-15 00:00:00,3,D,SYS_0096,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_10,"name                                                 ASNA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 205, dtype: object",2024,BOB,2024-10-15 12:00:00,2024-10-16 00:00:00,2,D,SYS_0097,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_11,"name                                                 DANA
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 216, dtype: object",2024,BOB,2024-10-22 00:00:00,2024-10-25 00:00:00,4,SCS,SYS_0098,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_12,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 247, dtype: object",2024,BOB,2024-11-25 03:00:00,2024-12-01 00:00:00,7,CS,SYS_0099,UNIQUE_SYSTEM,No name collisions or overlaps.
+2024_13,"name                                               Fengal
+name                                                  NaN
+name                                                  NaN
+name    *System started on land so identifies as a lan...
+Name: 291, dtype: object",2024,BOB,2024-12-20 12:00:00,2024-12-21 00:00:00,2,D,SYS_0100,UNIQUE_SYSTEM,No name collisions or overlaps.
+2025_01,UNKNOWN,2025,AS,2025-05-24 00:00:00,2025-05-24 18:00:00,5,D,SYS_0101,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (63054.0h). | Linked to 2022_01: Large time gap (28200.0h). | Linked to 2022_02: Large time gap (27792.0h). | Linked to 2023_01: Large time gap (20196.0h). | Linked to 2025_02: Large time gap (102.0h). | Linked to 2025_03: Large time gap (1212.0h). | Linked to 2025_04: Large time gap (1233.0h). | Linked to 2025_05: Large time gap (1278.0h). | Linked to 2025_06: Large time gap (1470.0h). | Linked to 2025_07: Large time gap (2058.0h). | Linked to 2025_08: Large time gap (2520.0h). | Linked to 2025_09: Large time gap (2994.0h). | Linked to 2025_10: Large time gap (3108.0h).
+2025_02,UNKNOWN,2025,BOB,2025-05-29 00:00:00,2025-05-30 06:00:00,8,DD,SYS_0102,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (63174.0h). | Linked to 2022_01: Large time gap (28320.0h). | Linked to 2022_02: Large time gap (27912.0h). | Linked to 2023_01: Large time gap (20316.0h). | Linked to 2025_01: Large time gap (102.0h). | Linked to 2025_03: Large time gap (1080.0h). | Linked to 2025_04: Large time gap (1101.0h). | Linked to 2025_05: Large time gap (1146.0h). | Linked to 2025_06: Large time gap (1338.0h). | Linked to 2025_07: Large time gap (1926.0h). | Linked to 2025_08: Large time gap (2388.0h). | Linked to 2025_09: Large time gap (2862.0h). | Linked to 2025_10: Large time gap (2976.0h).
+2025_03,UNKNOWN,2025,LAND,2025-07-14 06:00:00,2025-07-15 00:00:00,4,D,SYS_0103,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (64284.0h). | Linked to 2022_01: Large time gap (29430.0h). | Linked to 2022_02: Large time gap (29022.0h). | Linked to 2023_01: Large time gap (21426.0h). | Linked to 2025_01: Large time gap (1212.0h). | Linked to 2025_02: Large time gap (1080.0h). | Linked to 2025_04: Suspicious gap (3.0h) or speed (397.7 km/h). | Linked to 2025_05: Suspicious gap (48.0h) or speed (10.7 km/h). | Linked to 2025_06: Large time gap (240.0h). | Linked to 2025_07: Large time gap (828.0h). | Linked to 2025_08: Large time gap (1290.0h). | Linked to 2025_09: Large time gap (1764.0h). | Linked to 2025_10: Large time gap (1878.0h).
+2025_04,UNKNOWN,2025,LAND,2025-07-15 03:00:00,2025-07-15 18:00:00,4,D,SYS_0104,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (64305.0h). | Linked to 2022_01: Large time gap (29451.0h). | Linked to 2022_02: Large time gap (29043.0h). | Linked to 2023_01: Large time gap (21447.0h). | Linked to 2025_01: Large time gap (1233.0h). | Linked to 2025_02: Large time gap (1101.0h). | Linked to 2025_03: Suspicious gap (3.0h) or speed (397.7 km/h). | Linked to 2025_05: Suspicious gap (30.0h) or speed (31.1 km/h). | Linked to 2025_06: Large time gap (222.0h). | Linked to 2025_07: Large time gap (810.0h). | Linked to 2025_08: Large time gap (1272.0h). | Linked to 2025_09: Large time gap (1746.0h). | Linked to 2025_10: Large time gap (1860.0h).
+2025_05,UNKNOWN,2025,LAND,2025-07-17 00:00:00,2025-07-19 18:00:00,15,D,SYS_0105,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (64350.0h). | Linked to 2022_01: Large time gap (29496.0h). | Linked to 2022_02: Large time gap (29088.0h). | Linked to 2023_01: Large time gap (21492.0h). | Linked to 2025_01: Large time gap (1278.0h). | Linked to 2025_02: Large time gap (1146.0h). | Linked to 2025_03: Suspicious gap (48.0h) or speed (10.7 km/h). | Linked to 2025_04: Suspicious gap (30.0h) or speed (31.1 km/h). | Linked to 2025_06: Large time gap (126.0h). | Linked to 2025_07: Large time gap (714.0h). | Linked to 2025_08: Large time gap (1176.0h). | Linked to 2025_09: Large time gap (1650.0h). | Linked to 2025_10: Large time gap (1764.0h).
+2025_06,UNKNOWN,2025,BOB,2025-07-25 00:00:00,2025-07-26 18:00:00,10,D,SYS_0106,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (64542.0h). | Linked to 2022_01: Large time gap (29688.0h). | Linked to 2022_02: Large time gap (29280.0h). | Linked to 2023_01: Large time gap (21684.0h). | Linked to 2025_01: Large time gap (1470.0h). | Linked to 2025_02: Large time gap (1338.0h). | Linked to 2025_03: Large time gap (240.0h). | Linked to 2025_04: Large time gap (222.0h). | Linked to 2025_05: Large time gap (126.0h). | Linked to 2025_07: Large time gap (546.0h). | Linked to 2025_08: Large time gap (1008.0h). | Linked to 2025_09: Large time gap (1482.0h). | Linked to 2025_10: Large time gap (1596.0h).
+2025_07,UNKNOWN,2025,BOB,2025-08-18 12:00:00,2025-08-19 06:00:00,5,D,SYS_0107,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (65130.0h). | Linked to 2022_01: Large time gap (30276.0h). | Linked to 2022_02: Large time gap (29868.0h). | Linked to 2023_01: Large time gap (22272.0h). | Linked to 2025_01: Large time gap (2058.0h). | Linked to 2025_02: Large time gap (1926.0h). | Linked to 2025_03: Large time gap (828.0h). | Linked to 2025_04: Large time gap (810.0h). | Linked to 2025_05: Large time gap (714.0h). | Linked to 2025_06: Large time gap (546.0h). | Linked to 2025_08: Large time gap (444.0h). | Linked to 2025_09: Large time gap (918.0h). | Linked to 2025_10: Large time gap (1032.0h).
+2025_08,UNKNOWN,2025,LAND,2025-09-06 18:00:00,2025-09-10 18:00:00,21,DD,SYS_0108,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (65592.0h). | Linked to 2022_01: Large time gap (30738.0h). | Linked to 2022_02: Large time gap (30330.0h). | Linked to 2023_01: Large time gap (22734.0h). | Linked to 2025_01: Large time gap (2520.0h). | Linked to 2025_02: Large time gap (2388.0h). | Linked to 2025_03: Large time gap (1290.0h). | Linked to 2025_04: Large time gap (1272.0h). | Linked to 2025_05: Large time gap (1176.0h). | Linked to 2025_06: Large time gap (1008.0h). | Linked to 2025_07: Large time gap (444.0h). | Linked to 2025_09: Large time gap (378.0h). | Linked to 2025_10: Large time gap (492.0h).
+2025_09,UNKNOWN,2025,BOB,2025-09-26 12:00:00,2025-09-28 00:00:00,8,D,SYS_0109,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (66066.0h). | Linked to 2022_01: Large time gap (31212.0h). | Linked to 2022_02: Large time gap (30804.0h). | Linked to 2023_01: Large time gap (23208.0h). | Linked to 2025_01: Large time gap (2994.0h). | Linked to 2025_02: Large time gap (2862.0h). | Linked to 2025_03: Large time gap (1764.0h). | Linked to 2025_04: Large time gap (1746.0h). | Linked to 2025_05: Large time gap (1650.0h). | Linked to 2025_06: Large time gap (1482.0h). | Linked to 2025_07: Large time gap (918.0h). | Linked to 2025_08: Large time gap (378.0h). | Linked to 2025_10: Large time gap (78.0h).
+2025_10,UNKNOWN,2025,BOB,2025-10-01 06:00:00,2025-10-03 06:00:00,11,DD,SYS_0110,NEEDS_MANUAL_REVIEW,Linked to 2018_01: Large time gap (66180.0h). | Linked to 2022_01: Large time gap (31326.0h). | Linked to 2022_02: Large time gap (30918.0h). | Linked to 2023_01: Large time gap (23322.0h). | Linked to 2025_01: Large time gap (3108.0h). | Linked to 2025_02: Large time gap (2976.0h). | Linked to 2025_03: Large time gap (1878.0h). | Linked to 2025_04: Large time gap (1860.0h). | Linked to 2025_05: Large time gap (1764.0h). | Linked to 2025_06: Large time gap (1596.0h). | Linked to 2025_07: Large time gap (1032.0h). | Linked to 2025_08: Large time gap (492.0h). | Linked to 2025_09: Large time gap (78.0h).
+2025_11,Shakhti,2025,AS,2025-10-01 12:00:00,2025-10-07 06:00:00,41,SCS,SYS_0111,NEEDS_MANUAL_REVIEW,Linked to 2025_12: Large time gap (354.0h).
+2025_12,Shakhti,2025,AS,2025-10-22 00:00:00,2025-10-31 18:00:00,50,D,SYS_0112,NEEDS_MANUAL_REVIEW,Linked to 2025_11: Large time gap (354.0h).
+2025_13,Montha,2025,BOB,2025-10-25 00:00:00,2025-10-29 18:00:00,32,SCS,SYS_0113,UNIQUE_SYSTEM,No name collisions or overlaps.
+2025_14,SENYAR,2025,BOB,2025-11-25 03:00:00,2025-11-27 15:00:00,17,CS,SYS_0114,UNIQUE_SYSTEM,No name collisions or overlaps.
+2025_15,Ditwah,2025,BOB,2025-11-26 18:00:00,2025-12-02 18:00:00,41,CS,SYS_0115,UNIQUE_SYSTEM,No name collisions or overlaps.

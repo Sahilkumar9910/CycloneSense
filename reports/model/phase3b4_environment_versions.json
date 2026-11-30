@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-11-27 09:18:17 UTC",
+  "python_version": "3.12.3",
+  "python_full_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "python_executable": "C:\\vscode\\projects\\Supervised\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2"
+  },
+  "splitter": {
+    "class": "sklearn.model_selection.StratifiedGroupKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42,
+    "grouping_column": "cyclone_id",
+    "stratification_column": "classification_label"
+  }
+}

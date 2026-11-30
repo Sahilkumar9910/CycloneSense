@@ -1,0 +1,180 @@
+{
+  "generated_at_utc": "2026-11-28 16:17:36 UTC",
+  "phase": "3B.3_ACADEMIC_REDESIGN",
+  "budget": {
+    "hard_limit_bytes": 5000000000,
+    "target_budget_bytes": 4000000000,
+    "expected_new_bytes": 3937888161,
+    "expected_new_gb": 3.9379,
+    "expected_new_gib": 3.6674,
+    "contingency_remaining_bytes": 1062111839,
+    "contingency_remaining_gb": 1.0621,
+    "worst_case_max_bytes": 4375685826,
+    "worst_case_max_gb": 4.3757,
+    "within_hard_5gb_limit": true,
+    "worst_case_within_5gb_limit": true
+  },
+  "counts": {
+    "existing_primary_targets_verified": 16,
+    "planned_new_granules": 45,
+    "combined_primary_samples": 61,
+    "combined_unique_cyclones": 35,
+    "total_audited_pool_cyclones": 37,
+    "michaung_2023_09_excluded": true
+  },
+  "new_selection_breakdown": {
+    "class_counts": {
+      "D": 10,
+      "DD": 7,
+      "CS": 7,
+      "SCS": 7,
+      "VSCS": 9,
+      "ESCS+": 5
+    },
+    "raw_escs_vs_sucs": {
+      "ESCS": 3,
+      "SuCS": 2
+    },
+    "basin_counts": {
+      "BOB": 33,
+      "AS": 12
+    },
+    "platform_counts": {
+      "INSAT-3D": 36,
+      "INSAT-3DR": 9
+    },
+    "year_counts": {
+      "2016": 4,
+      "2018": 6,
+      "2019": 11,
+      "2020": 5,
+      "2021": 3,
+      "2022": 4,
+      "2023": 3,
+      "2024": 5,
+      "2025": 4
+    },
+    "temporal_role_counts": {
+      "EXACT_OR_NEAR_TARGET": 36,
+      "BRACKETS_TARGET_TIME": 9
+    },
+    "catalog_verified_reuse_count": 9
+  },
+  "combined_dataset_coverage": {
+    "class_counts": {
+      "D": 16,
+      "DD": 9,
+      "CS": 9,
+      "SCS": 9,
+      "VSCS": 9,
+      "ESCS+": 9
+    },
+    "cyclones_per_class": {
+      "D": 14,
+      "DD": 8,
+      "CS": 7,
+      "SCS": 7,
+      "VSCS": 7,
+      "ESCS+": 5
+    },
+    "basin_counts": {
+      "BOB": 41,
+      "AS": 20
+    },
+    "platform_counts": {
+      "INSAT-3D": 44,
+      "INSAT-3DR": 17
+    },
+    "phase3b2_reference_split_coverage": {
+      "train": {
+        "total_samples": 34,
+        "unique_cyclones": 20,
+        "class_counts": {
+          "D": 8,
+          "DD": 7,
+          "CS": 5,
+          "SCS": 4,
+          "VSCS": 5,
+          "ESCS+": 5
+        }
+      },
+      "val": {
+        "total_samples": 14,
+        "unique_cyclones": 7,
+        "class_counts": {
+          "D": 4,
+          "DD": 1,
+          "CS": 3,
+          "SCS": 1,
+          "VSCS": 3,
+          "ESCS+": 2
+        }
+      },
+      "test": {
+        "total_samples": 13,
+        "unique_cyclones": 8,
+        "class_counts": {
+          "D": 4,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 4,
+          "VSCS": 1,
+          "ESCS+": 2
+        }
+      }
+    }
+  },
+  "batches": [
+    {
+      "acquisition_batch": "BATCH_1_MISSING_CLASSES",
+      "new_granules": 16,
+      "unique_cyclones_in_batch": 14,
+      "insat3d_granules": 13,
+      "insat3dr_granules": 3,
+      "estimated_gb": 1.3993,
+      "estimated_gib": 1.3032,
+      "class_counts": {
+        "D": 0,
+        "DD": 7,
+        "CS": 0,
+        "SCS": 0,
+        "VSCS": 9,
+        "ESCS+": 0
+      }
+    },
+    {
+      "acquisition_batch": "BATCH_2_RARE_AND_BASIN",
+      "new_granules": 12,
+      "unique_cyclones_in_batch": 8,
+      "insat3d_granules": 11,
+      "insat3dr_granules": 1,
+      "estimated_gb": 1.0442,
+      "estimated_gib": 0.9725,
+      "class_counts": {
+        "D": 0,
+        "DD": 0,
+        "CS": 0,
+        "SCS": 7,
+        "VSCS": 0,
+        "ESCS+": 5
+      }
+    },
+    {
+      "acquisition_batch": "BATCH_3_CYCLONE_DIVERSITY",
+      "new_granules": 17,
+      "unique_cyclones_in_batch": 17,
+      "insat3d_granules": 12,
+      "insat3dr_granules": 5,
+      "estimated_gb": 1.4944,
+      "estimated_gib": 1.3918,
+      "class_counts": {
+        "D": 10,
+        "DD": 0,
+        "CS": 7,
+        "SCS": 0,
+        "VSCS": 0,
+        "ESCS+": 0
+      }
+    }
+  ]
+}

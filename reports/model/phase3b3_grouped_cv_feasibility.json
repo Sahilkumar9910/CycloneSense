@@ -1,0 +1,793 @@
+{
+  "generated_at_utc": "2026-11-27 08:45:17 UTC",
+  "grouping_key": "cyclone_id",
+  "stratified_group_kfold_algorithm": "Deterministic sklearn-equivalent greedy min-ratio-std grouped by cyclone_id (sklearn package not installed in .venv)",
+  "escs_plus_bottleneck": {
+    "independent_cyclone_count": 3,
+    "cyclone_ids": [
+      "2019_02",
+      "2019_07",
+      "2020_01"
+    ],
+    "pigeonhole_implication_5fold": "Since ESCS+ appears in only 3 independent cyclones (< 5 folds), any cyclone-grouped 5-fold partition MUST leave at least 2 test folds with 0 ESCS+ observations."
+  },
+  "full_43_5fold": {
+    "n_splits": 5,
+    "seeds_tested": 200,
+    "seeds_achieving_all_6_classes_in_every_train_and_test_fold": 0,
+    "all_folds_have_all_6_classes": false,
+    "min_test_obs_per_class_across_folds": {
+      "D": 1,
+      "DD": 1,
+      "CS": 1,
+      "SCS": 1,
+      "VSCS": 1,
+      "ESCS+": 0
+    },
+    "min_test_cyclones_per_class_across_folds": {
+      "D": 1,
+      "DD": 1,
+      "CS": 1,
+      "SCS": 1,
+      "VSCS": 1,
+      "ESCS+": 0
+    },
+    "min_train_obs_per_class_across_folds": {
+      "D": 7,
+      "DD": 5,
+      "CS": 5,
+      "SCS": 5,
+      "VSCS": 6,
+      "ESCS+": 3
+    },
+    "min_train_cyclones_per_class_across_folds": {
+      "D": 7,
+      "DD": 5,
+      "CS": 5,
+      "SCS": 4,
+      "VSCS": 4,
+      "ESCS+": 2
+    },
+    "folds": [
+      {
+        "fold_index": 1,
+        "test_cyclone_ids": [
+          "2016_02",
+          "2016_05",
+          "2018_07",
+          "2019_02",
+          "2024_11",
+          "2025_15"
+        ],
+        "test_cyclone_count": 6,
+        "train_cyclone_count": 24,
+        "test_obs_count": 9,
+        "train_obs_count": 34,
+        "test_obs_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 1,
+          "VSCS": 2,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 6,
+          "VSCS": 6,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 1,
+          "VSCS": 1,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 1,
+          "BOB": 8
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 7,
+          "INSAT-3DR": 2
+        }
+      },
+      {
+        "fold_index": 2,
+        "test_cyclone_ids": [
+          "2016_01",
+          "2018_13",
+          "2019_11",
+          "2020_01",
+          "2021_08",
+          "2022_09",
+          "2023_03"
+        ],
+        "test_cyclone_count": 7,
+        "train_cyclone_count": 23,
+        "test_obs_count": 9,
+        "train_obs_count": 34,
+        "test_obs_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 1,
+          "VSCS": 2,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 6,
+          "VSCS": 6,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 1,
+          "VSCS": 2,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 5,
+          "VSCS": 4,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 2,
+          "BOB": 7
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 9
+        }
+      },
+      {
+        "fold_index": 3,
+        "test_cyclone_ids": [
+          "2019_07",
+          "2021_03",
+          "2022_05",
+          "2024_12",
+          "2024_13"
+        ],
+        "test_cyclone_count": 5,
+        "train_cyclone_count": 25,
+        "test_obs_count": 8,
+        "train_obs_count": 35,
+        "test_obs_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 2,
+          "VSCS": 1,
+          "ESCS+": 1
+        },
+        "train_obs_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 5,
+          "VSCS": 7,
+          "ESCS+": 4
+        },
+        "test_cyclones_by_class": {
+          "D": 2,
+          "DD": 1,
+          "CS": 1,
+          "SCS": 2,
+          "VSCS": 1,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 7,
+          "DD": 6,
+          "CS": 6,
+          "SCS": 4,
+          "VSCS": 5,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 3,
+          "BOB": 5
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 5,
+          "INSAT-3DR": 3
+        }
+      },
+      {
+        "fold_index": 4,
+        "test_cyclone_ids": [
+          "2019_03",
+          "2019_10",
+          "2022_02",
+          "2022_11",
+          "2023_04",
+          "2025_09"
+        ],
+        "test_cyclone_count": 6,
+        "train_cyclone_count": 24,
+        "test_obs_count": 8,
+        "train_obs_count": 35,
+        "test_obs_by_class": {
+          "D": 2,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 1,
+          "VSCS": 1,
+          "ESCS+": 0
+        },
+        "train_obs_by_class": {
+          "D": 7,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 6,
+          "VSCS": 7,
+          "ESCS+": 5
+        },
+        "test_cyclones_by_class": {
+          "D": 2,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 1,
+          "VSCS": 1,
+          "ESCS+": 0
+        },
+        "train_cyclones_by_class": {
+          "D": 7,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 3
+        },
+        "test_missing_classes": [
+          "ESCS+"
+        ],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 4,
+          "BOB": 4
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 7,
+          "INSAT-3DR": 1
+        }
+      },
+      {
+        "fold_index": 5,
+        "test_cyclone_ids": [
+          "2018_05",
+          "2018_12",
+          "2020_03",
+          "2023_08",
+          "2024_06",
+          "2025_14"
+        ],
+        "test_cyclone_count": 6,
+        "train_cyclone_count": 24,
+        "test_obs_count": 9,
+        "train_obs_count": 34,
+        "test_obs_by_class": {
+          "D": 1,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 2,
+          "ESCS+": 0
+        },
+        "train_obs_by_class": {
+          "D": 8,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 6,
+          "ESCS+": 5
+        },
+        "test_cyclones_by_class": {
+          "D": 1,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 1,
+          "VSCS": 1,
+          "ESCS+": 0
+        },
+        "train_cyclones_by_class": {
+          "D": 8,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 3
+        },
+        "test_missing_classes": [
+          "ESCS+"
+        ],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 2,
+          "BOB": 7
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 6,
+          "INSAT-3DR": 3
+        }
+      }
+    ]
+  },
+  "full_43_3fold": {
+    "n_splits": 3,
+    "seeds_tested": 200,
+    "seeds_achieving_all_6_classes_in_every_train_and_test_fold": 200,
+    "all_folds_have_all_6_classes": true,
+    "min_test_obs_per_class_across_folds": {
+      "D": 3,
+      "DD": 2,
+      "CS": 2,
+      "SCS": 2,
+      "VSCS": 2,
+      "ESCS+": 1
+    },
+    "min_test_cyclones_per_class_across_folds": {
+      "D": 3,
+      "DD": 2,
+      "CS": 2,
+      "SCS": 2,
+      "VSCS": 1,
+      "ESCS+": 1
+    },
+    "min_train_obs_per_class_across_folds": {
+      "D": 6,
+      "DD": 4,
+      "CS": 4,
+      "SCS": 4,
+      "VSCS": 5,
+      "ESCS+": 3
+    },
+    "min_train_cyclones_per_class_across_folds": {
+      "D": 6,
+      "DD": 4,
+      "CS": 4,
+      "SCS": 4,
+      "VSCS": 3,
+      "ESCS+": 2
+    },
+    "folds": [
+      {
+        "fold_index": 1,
+        "test_cyclone_ids": [
+          "2016_01",
+          "2019_02",
+          "2019_03",
+          "2019_11",
+          "2022_09",
+          "2024_11",
+          "2024_12",
+          "2024_13",
+          "2025_09"
+        ],
+        "test_cyclone_count": 9,
+        "train_cyclone_count": 21,
+        "test_obs_count": 14,
+        "train_obs_count": 29,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 3,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 2,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 4,
+          "VSCS": 4,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 3,
+          "BOB": 11
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 9,
+          "INSAT-3DR": 5
+        }
+      },
+      {
+        "fold_index": 2,
+        "test_cyclone_ids": [
+          "2016_02",
+          "2018_05",
+          "2018_13",
+          "2019_10",
+          "2020_01",
+          "2021_03",
+          "2022_02",
+          "2022_11",
+          "2023_03",
+          "2023_04"
+        ],
+        "test_cyclone_count": 10,
+        "train_cyclone_count": 20,
+        "test_obs_count": 14,
+        "train_obs_count": 29,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 3,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 3,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 4,
+          "VSCS": 3,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 4,
+          "BOB": 10
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 14
+        }
+      },
+      {
+        "fold_index": 3,
+        "test_cyclone_ids": [
+          "2016_05",
+          "2018_07",
+          "2018_12",
+          "2019_07",
+          "2020_03",
+          "2021_08",
+          "2022_05",
+          "2023_08",
+          "2024_06",
+          "2025_14",
+          "2025_15"
+        ],
+        "test_cyclone_count": 11,
+        "train_cyclone_count": 19,
+        "test_obs_count": 15,
+        "train_obs_count": 28,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 3,
+          "CS": 3,
+          "SCS": 3,
+          "VSCS": 2,
+          "ESCS+": 1
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 4,
+          "CS": 4,
+          "SCS": 4,
+          "VSCS": 6,
+          "ESCS+": 4
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 3,
+          "CS": 3,
+          "SCS": 2,
+          "VSCS": 1,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 4,
+          "CS": 4,
+          "SCS": 4,
+          "VSCS": 5,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 5,
+          "BOB": 10
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 11,
+          "INSAT-3DR": 4
+        }
+      }
+    ]
+  },
+  "strict_42_excl_acad05_3fold": {
+    "n_splits": 3,
+    "seeds_tested": 200,
+    "seeds_achieving_all_6_classes_in_every_train_and_test_fold": 200,
+    "all_folds_have_all_6_classes": true,
+    "min_test_obs_per_class_across_folds": {
+      "D": 3,
+      "DD": 2,
+      "CS": 2,
+      "SCS": 2,
+      "VSCS": 2,
+      "ESCS+": 1
+    },
+    "min_test_cyclones_per_class_across_folds": {
+      "D": 3,
+      "DD": 2,
+      "CS": 2,
+      "SCS": 1,
+      "VSCS": 1,
+      "ESCS+": 1
+    },
+    "min_train_obs_per_class_across_folds": {
+      "D": 6,
+      "DD": 4,
+      "CS": 4,
+      "SCS": 4,
+      "VSCS": 4,
+      "ESCS+": 3
+    },
+    "min_train_cyclones_per_class_across_folds": {
+      "D": 6,
+      "DD": 4,
+      "CS": 4,
+      "SCS": 3,
+      "VSCS": 3,
+      "ESCS+": 2
+    },
+    "folds": [
+      {
+        "fold_index": 1,
+        "test_cyclone_ids": [
+          "2016_01",
+          "2018_07",
+          "2019_02",
+          "2019_10",
+          "2021_03",
+          "2021_08",
+          "2022_02",
+          "2023_03",
+          "2023_04",
+          "2024_11"
+        ],
+        "test_cyclone_count": 10,
+        "train_cyclone_count": 20,
+        "test_obs_count": 14,
+        "train_obs_count": 28,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 3,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 4,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 3,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 5,
+          "SCS": 4,
+          "VSCS": 3,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 3,
+          "BOB": 11
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 13,
+          "INSAT-3DR": 1
+        }
+      },
+      {
+        "fold_index": 2,
+        "test_cyclone_ids": [
+          "2016_02",
+          "2016_05",
+          "2018_12",
+          "2019_11",
+          "2020_01",
+          "2020_03",
+          "2022_09",
+          "2023_08",
+          "2024_13",
+          "2025_14"
+        ],
+        "test_cyclone_count": 10,
+        "train_cyclone_count": 20,
+        "test_obs_count": 14,
+        "train_obs_count": 28,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 3,
+          "CS": 2,
+          "SCS": 2,
+          "VSCS": 2,
+          "ESCS+": 2
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 4,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 3
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 3,
+          "CS": 2,
+          "SCS": 1,
+          "VSCS": 1,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 4,
+          "CS": 5,
+          "SCS": 5,
+          "VSCS": 5,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 4,
+          "BOB": 10
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 11,
+          "INSAT-3DR": 3
+        }
+      },
+      {
+        "fold_index": 3,
+        "test_cyclone_ids": [
+          "2018_05",
+          "2018_13",
+          "2019_03",
+          "2019_07",
+          "2022_05",
+          "2022_11",
+          "2024_06",
+          "2024_12",
+          "2025_09",
+          "2025_15"
+        ],
+        "test_cyclone_count": 10,
+        "train_cyclone_count": 20,
+        "test_obs_count": 14,
+        "train_obs_count": 28,
+        "test_obs_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 3,
+          "SCS": 3,
+          "VSCS": 2,
+          "ESCS+": 1
+        },
+        "train_obs_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 4,
+          "SCS": 4,
+          "VSCS": 5,
+          "ESCS+": 4
+        },
+        "test_cyclones_by_class": {
+          "D": 3,
+          "DD": 2,
+          "CS": 3,
+          "SCS": 3,
+          "VSCS": 2,
+          "ESCS+": 1
+        },
+        "train_cyclones_by_class": {
+          "D": 6,
+          "DD": 5,
+          "CS": 4,
+          "SCS": 3,
+          "VSCS": 4,
+          "ESCS+": 2
+        },
+        "test_missing_classes": [],
+        "train_missing_classes": [],
+        "test_basin_obs": {
+          "AS": 5,
+          "BOB": 9
+        },
+        "test_platform_obs": {
+          "INSAT-3D": 9,
+          "INSAT-3DR": 5
+        }
+      }
+    ]
+  },
+  "verdict_and_recommendation": {
+    "five_fold_6class_feasible": false,
+    "three_fold_6class_feasible_constructively": true,
+    "three_fold_statistically_robust_per_fold": false,
+    "explicit_feasibility_statement": "5-fold 6-class cyclone-grouped validation is mathematically infeasible (0/200 seeds cover all 6 classes across 5 test folds because ESCS+ has only 3 independent cyclones). 3-fold StratifiedGroupKFold CAN place 1 ESCS+ cyclone in each test fold and 2 ESCS+ cyclones in each train fold (plus all remaining 5 classes), but per-fold 6-class test metrics have high finite-sample variance (min test support = 1 cyclone / 1-2 observations in ESCS+, CS, DD, SCS, VSCS). Recommended strategy: (1) use 3-fold Cyclone-Grouped CV with Out-of-Fold (OOF) pooled predictions across all n=43 observations for primary reporting, (2) run sensitivity evaluation excluding ACAD_05 (strict non-post-target n=42) to verify +30m timing does not bias accuracy, and (3) include coarse/5-class tail-merged (VSCS+ESCS+) reporting as an auxiliary stability check alongside honest 6-class OOF reporting."
+  }
+}

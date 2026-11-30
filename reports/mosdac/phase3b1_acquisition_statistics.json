@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-11-26 13:55:10 UTC",
+  "phase": "3B.1",
+  "overall_status": "COMPLETED",
+  "policy_mode": "POLICY_C_CONTROLLED_PILOT_ONLY",
+  "raw_target_directory": "data/raw/mosdac/phase3b_pilot",
+  "crop_target_directory": "data/processed/mosdac_phase3b_pilot",
+  "viz_target_directory": "reports/mosdac/phase3b1_visualizations",
+  "queued_granules_total": 12,
+  "queued_insat3d_granules": 4,
+  "queued_insat3dr_granules": 8,
+  "unique_imd_targets_queued": 8,
+  "downloaded_files": 12,
+  "failed_downloads": 0,
+  "total_downloaded_bytes": 1073690989,
+  "validated_files": 12,
+  "validation_status_counts": {
+    "PASS": 0,
+    "WARNING": 12,
+    "FAIL": 0
+  },
+  "cropped_files": 12,
+  "min_crop_valid_pct": 100.0,
+  "visual_qc_png_count": 48,
+  "michaung_included": false,
+  "existing_8_pilot_files_overwritten": false,
+  "remaining_815_targets_downloaded": false
+}

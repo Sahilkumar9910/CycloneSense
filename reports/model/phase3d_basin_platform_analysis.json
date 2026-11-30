@@ -1,0 +1,287 @@
+{
+  "generated_at_utc": "2026-11-27 16:53:03 UTC",
+  "protocol_id": "PROTOCOL_A_PRIMARY",
+  "total_observations": 42,
+  "total_independent_cyclones": 30,
+  "basins": {
+    "BOB": {
+      "subgroup_column": "basin",
+      "subgroup_value": "BOB",
+      "n_observations": 30,
+      "n_independent_cyclones": 22,
+      "present_classes": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "missing_classes": [],
+      "class_support_observations": {
+        "D": 7,
+        "DD": 5,
+        "CS": 6,
+        "SCS": 3,
+        "VSCS": 5,
+        "ESCS+": 4
+      },
+      "class_support_cyclones": {
+        "D": 7,
+        "DD": 5,
+        "CS": 6,
+        "SCS": 3,
+        "VSCS": 4,
+        "ESCS+": 2
+      },
+      "models": {
+        "DummyClassifier": {
+          "n_observations": 30,
+          "n_independent_cyclones": 22,
+          "n_correct": 7,
+          "accuracy": 0.2333,
+          "balanced_accuracy_present_classes": 0.1667,
+          "macro_f1_present_classes": 0.0631,
+          "mean_abs_stage_error": 2.2
+        },
+        "LogisticRegression": {
+          "n_observations": 30,
+          "n_independent_cyclones": 22,
+          "n_correct": 5,
+          "accuracy": 0.1667,
+          "balanced_accuracy_present_classes": 0.1548,
+          "macro_f1_present_classes": 0.1489,
+          "mean_abs_stage_error": 1.0333
+        },
+        "RandomForestClassifier": {
+          "n_observations": 30,
+          "n_independent_cyclones": 22,
+          "n_correct": 4,
+          "accuracy": 0.1333,
+          "balanced_accuracy_present_classes": 0.1861,
+          "macro_f1_present_classes": 0.1647,
+          "mean_abs_stage_error": 1.1667
+        },
+        "SVC": {
+          "n_observations": 30,
+          "n_independent_cyclones": 22,
+          "n_correct": 4,
+          "accuracy": 0.1333,
+          "balanced_accuracy_present_classes": 0.1627,
+          "macro_f1_present_classes": 0.1296,
+          "mean_abs_stage_error": 1.1
+        }
+      }
+    },
+    "AS": {
+      "subgroup_column": "basin",
+      "subgroup_value": "AS",
+      "n_observations": 12,
+      "n_independent_cyclones": 8,
+      "present_classes": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "missing_classes": [],
+      "class_support_observations": {
+        "D": 2,
+        "DD": 2,
+        "CS": 1,
+        "SCS": 4,
+        "VSCS": 2,
+        "ESCS+": 1
+      },
+      "class_support_cyclones": {
+        "D": 2,
+        "DD": 2,
+        "CS": 1,
+        "SCS": 3,
+        "VSCS": 2,
+        "ESCS+": 1
+      },
+      "models": {
+        "DummyClassifier": {
+          "n_observations": 12,
+          "n_independent_cyclones": 8,
+          "n_correct": 2,
+          "accuracy": 0.1667,
+          "balanced_accuracy_present_classes": 0.1667,
+          "macro_f1_present_classes": 0.0476,
+          "mean_abs_stage_error": 2.4167
+        },
+        "LogisticRegression": {
+          "n_observations": 12,
+          "n_independent_cyclones": 8,
+          "n_correct": 4,
+          "accuracy": 0.3333,
+          "balanced_accuracy_present_classes": 0.25,
+          "macro_f1_present_classes": 0.25,
+          "mean_abs_stage_error": 1.0833
+        },
+        "RandomForestClassifier": {
+          "n_observations": 12,
+          "n_independent_cyclones": 8,
+          "n_correct": 5,
+          "accuracy": 0.4167,
+          "balanced_accuracy_present_classes": 0.4167,
+          "macro_f1_present_classes": 0.3611,
+          "mean_abs_stage_error": 0.75
+        },
+        "SVC": {
+          "n_observations": 12,
+          "n_independent_cyclones": 8,
+          "n_correct": 3,
+          "accuracy": 0.25,
+          "balanced_accuracy_present_classes": 0.1667,
+          "macro_f1_present_classes": 0.1786,
+          "mean_abs_stage_error": 1.0
+        }
+      }
+    }
+  },
+  "platforms": {
+    "INSAT-3D": {
+      "subgroup_column": "satellite_platform",
+      "subgroup_value": "INSAT-3D",
+      "n_observations": 33,
+      "n_independent_cyclones": 23,
+      "present_classes": [
+        "D",
+        "DD",
+        "CS",
+        "SCS",
+        "VSCS",
+        "ESCS+"
+      ],
+      "missing_classes": [],
+      "class_support_observations": {
+        "D": 7,
+        "DD": 4,
+        "CS": 4,
+        "SCS": 6,
+        "VSCS": 7,
+        "ESCS+": 5
+      },
+      "class_support_cyclones": {
+        "D": 7,
+        "DD": 4,
+        "CS": 4,
+        "SCS": 5,
+        "VSCS": 6,
+        "ESCS+": 3
+      },
+      "models": {
+        "DummyClassifier": {
+          "n_observations": 33,
+          "n_independent_cyclones": 23,
+          "n_correct": 7,
+          "accuracy": 0.2121,
+          "balanced_accuracy_present_classes": 0.1667,
+          "macro_f1_present_classes": 0.0583,
+          "mean_abs_stage_error": 2.5152
+        },
+        "LogisticRegression": {
+          "n_observations": 33,
+          "n_independent_cyclones": 23,
+          "n_correct": 8,
+          "accuracy": 0.2424,
+          "balanced_accuracy_present_classes": 0.2341,
+          "macro_f1_present_classes": 0.241,
+          "mean_abs_stage_error": 1.0303
+        },
+        "RandomForestClassifier": {
+          "n_observations": 33,
+          "n_independent_cyclones": 23,
+          "n_correct": 7,
+          "accuracy": 0.2121,
+          "balanced_accuracy_present_classes": 0.2155,
+          "macro_f1_present_classes": 0.2012,
+          "mean_abs_stage_error": 1.0303
+        },
+        "SVC": {
+          "n_observations": 33,
+          "n_independent_cyclones": 23,
+          "n_correct": 5,
+          "accuracy": 0.1515,
+          "balanced_accuracy_present_classes": 0.1488,
+          "macro_f1_present_classes": 0.1418,
+          "mean_abs_stage_error": 1.0909
+        }
+      }
+    },
+    "INSAT-3DR": {
+      "subgroup_column": "satellite_platform",
+      "subgroup_value": "INSAT-3DR",
+      "n_observations": 9,
+      "n_independent_cyclones": 7,
+      "present_classes": [
+        "D",
+        "DD",
+        "CS",
+        "SCS"
+      ],
+      "missing_classes": [
+        "VSCS",
+        "ESCS+"
+      ],
+      "class_support_observations": {
+        "D": 2,
+        "DD": 3,
+        "CS": 3,
+        "SCS": 1,
+        "VSCS": 0,
+        "ESCS+": 0
+      },
+      "class_support_cyclones": {
+        "D": 2,
+        "DD": 3,
+        "CS": 3,
+        "SCS": 1,
+        "VSCS": 0,
+        "ESCS+": 0
+      },
+      "models": {
+        "DummyClassifier": {
+          "n_observations": 9,
+          "n_independent_cyclones": 7,
+          "n_correct": 2,
+          "accuracy": 0.2222,
+          "balanced_accuracy_present_classes": 0.25,
+          "macro_f1_present_classes": 0.0909,
+          "mean_abs_stage_error": 1.3333
+        },
+        "LogisticRegression": {
+          "n_observations": 9,
+          "n_independent_cyclones": 7,
+          "n_correct": 1,
+          "accuracy": 0.1111,
+          "balanced_accuracy_present_classes": 0.25,
+          "macro_f1_present_classes": 0.25,
+          "mean_abs_stage_error": 1.1111
+        },
+        "RandomForestClassifier": {
+          "n_observations": 9,
+          "n_independent_cyclones": 7,
+          "n_correct": 2,
+          "accuracy": 0.2222,
+          "balanced_accuracy_present_classes": 0.3333,
+          "macro_f1_present_classes": 0.3333,
+          "mean_abs_stage_error": 1.1111
+        },
+        "SVC": {
+          "n_observations": 9,
+          "n_independent_cyclones": 7,
+          "n_correct": 2,
+          "accuracy": 0.2222,
+          "balanced_accuracy_present_classes": 0.3333,
+          "macro_f1_present_classes": 0.35,
+          "mean_abs_stage_error": 1.0
+        }
+      }
+    }
+  }
+}

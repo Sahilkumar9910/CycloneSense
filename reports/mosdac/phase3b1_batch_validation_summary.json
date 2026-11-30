@@ -1,0 +1,4742 @@
+{
+  "generated_at_utc": "2026-11-26 13:55:40 UTC",
+  "raw_directory": "data/raw/mosdac/phase3b_pilot",
+  "manifest_path": "data/interim/mosdac_phase3b1_manifest.csv",
+  "best_track_path": "data/processed/best_track.csv",
+  "inventory_csv_path": "reports/mosdac/phase3b1_file_inventory.csv",
+  "inventory_total_records": 12,
+  "discovered_hdf5_count": 12,
+  "discovered_hdf5_files": [
+    "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5",
+    "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+    "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5",
+    "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5",
+    "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+    "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+    "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+    "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+    "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+    "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+    "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+    "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5"
+  ],
+  "pilot_total_targets": 8,
+  "pilot_validated_targets": 8,
+  "pilot_failed_targets": 0,
+  "pilot_missing_targets": 0,
+  "pilot_complete": true,
+  "file_status_counts": {
+    "PASS": 0,
+    "WARNING": 12,
+    "FAIL": 0
+  },
+  "unmatched_or_ambiguous_files": [],
+  "manifest_coverage": [
+    {
+      "cyclone_id": "2016_01",
+      "name": "ROANU",
+      "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+      "latitude": 16.0,
+      "longitude": 81.9,
+      "stage": "CS",
+      "expected_filename_pattern": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2016-05-19 12:00:00 UTC",
+          "scan_duration_minutes": 26.83,
+          "time_difference_minutes": 0.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2019_07",
+      "name": "KYAAR",
+      "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+      "latitude": 17.5,
+      "longitude": 66.7,
+      "stage": "SUCS",
+      "expected_filename_pattern": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2019-10-27 12:00:00 UTC",
+          "scan_duration_minutes": 26.85,
+          "time_difference_minutes": 0.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2021_02",
+      "name": "Tauktae",
+      "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+      "latitude": 18.5,
+      "longitude": 71.5,
+      "stage": "ESCS",
+      "expected_filename_pattern": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2021-05-17 00:00:00 UTC",
+          "scan_duration_minutes": 26.83,
+          "time_difference_minutes": 0.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2023_08",
+      "name": "MIDHILI",
+      "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+      "latitude": 21.8,
+      "longitude": 90.0,
+      "stage": "SCS",
+      "expected_filename_pattern": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2023-11-17 09:00:00 UTC",
+          "scan_duration_minutes": 26.85,
+          "time_difference_minutes": 0.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2024_09",
+      "name": "UNKNOWN",
+      "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+      "latitude": 15.6,
+      "longitude": 65.0,
+      "stage": "D",
+      "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2024-10-13 11:45:00 UTC",
+          "scan_duration_minutes": 26.9,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        },
+        {
+          "filename": "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2024-10-13 12:15:00 UTC",
+          "scan_duration_minutes": 26.9,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2024_11",
+      "name": "DANA",
+      "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+      "latitude": 18.6,
+      "longitude": 88.2,
+      "stage": "SCS",
+      "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2024-10-23 23:45:00 UTC",
+          "scan_duration_minutes": 26.9,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        },
+        {
+          "filename": "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2024-10-24 00:15:00 UTC",
+          "scan_duration_minutes": 26.88,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2025_12",
+      "name": "UNKNOWN",
+      "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+      "latitude": 15.1,
+      "longitude": 66.4,
+      "stage": "D",
+      "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2025-10-26 11:45:00 UTC",
+          "scan_duration_minutes": 26.9,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        },
+        {
+          "filename": "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2025-10-26 12:15:00 UTC",
+          "scan_duration_minutes": 26.88,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2025_15",
+      "name": "Ditwah",
+      "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+      "latitude": 10.4,
+      "longitude": 80.6,
+      "stage": "CS",
+      "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+      "pilot_status": "VALIDATED",
+      "matched_files": [
+        {
+          "filename": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2025-11-29 11:45:00 UTC",
+          "scan_duration_minutes": 26.9,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        },
+        {
+          "filename": "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5",
+          "overall_status": "WARNING",
+          "nominal_utc": "2025-11-29 12:15:00 UTC",
+          "scan_duration_minutes": 26.88,
+          "time_difference_minutes": 15.0,
+          "crop_feasible": true
+        }
+      ]
+    }
+  ],
+  "per_file_results": [
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5",
+        "size_bytes": 85048494,
+        "size_mb": 81.109,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3D",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": null,
+        "acquisition_date_raw": "17MAY2021",
+        "acquisition_time_gmt_raw": "0000",
+        "acquisition_start_time": "17-MAY-2021T00:00:00",
+        "acquisition_end_time": "17-MAY-2021T00:26:50",
+        "observation_date_utc": "2021-05-17",
+        "observation_time_utc": "00:00:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            11242080.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2021-05-17 00:00:00 UTC"
+          ]
+        },
+        "unique_id": "3DIMG_17MAY2021_0000_SGP",
+        "title": "3DIMG_17MAY2021_0000_SGP_L1C",
+        "hdf_product_file_name_attr": "3DIMG_17MAY2021_0000_L1C_SGP.h5",
+        "product_creation_time": "2021-05-17T06:04:44",
+        "software_version": "1.0",
+        "radiometric_calibration_type": null,
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3DIMG",
+          "date": "17MAY2021",
+          "time": "0000",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3DIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2021-05-17 00:00:00 UTC",
+        "scan_start_raw": "17-MAY-2021T00:00:00",
+        "scan_end_raw": "17-MAY-2021T00:26:50",
+        "scan_start_utc": "2021-05-17 00:00:00 UTC",
+        "scan_end_utc": "2021-05-17 00:26:50 UTC",
+        "scan_duration_seconds": 1610.0,
+        "scan_duration_minutes": 26.83,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.83 minutes (00:00:00 to 00:26:50 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2021_02",
+          "name": "Tauktae",
+          "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+          "latitude": 18.5,
+          "longitude": 71.5,
+          "stage": "ESCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2021_02",
+            "name": "Tauktae",
+            "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+            "latitude": 18.5,
+            "longitude": 71.5,
+            "stage": "ESCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2021_02",
+          "name": "Tauktae",
+          "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+          "latitude": 18.5,
+          "longitude": 71.5,
+          "stage": "ESCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2021_02 (Tauktae) at 2021-05-17 00:00:00 UTC (offset 0.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 85048494
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0528% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0528,
+              "fill_count": 5187,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1014.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0208,
+              "fill_count": 2038,
+              "nan_count": 0,
+              "min": 4.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0528,
+              "fill_count": 5187,
+              "nan_count": 0,
+              "min": 501.0,
+              "max": 946.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0528,
+              "fill_count": 5187,
+              "nan_count": 0,
+              "min": 498.0,
+              "max": 941.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0208,
+              "fill_count": 2038,
+              "nan_count": 0,
+              "min": 12.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0528,
+              "fill_count": 5187,
+              "nan_count": 0,
+              "min": 727.0,
+              "max": 999.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2021-05-17 00:00:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2021-05-17 00:00:00 UTC",
+            "cf_time_utc": "2021-05-17 00:00:00 UTC",
+            "scan_start": "17-MAY-2021T00:00:00",
+            "scan_end": "17-MAY-2021T00:26:50"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.83 minutes (00:00:00 to 00:26:50 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2021-05-17 00:00:00 UTC",
+            "scan_start_utc": "2021-05-17 00:00:00 UTC",
+            "scan_end_utc": "2021-05-17 00:26:50 UTC",
+            "scan_duration_minutes": 26.83
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "WARNING",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2021_02 (Tauktae) at 2021-05-17 00:00:00 UTC (offset 0.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2021_02",
+            "name": "Tauktae",
+            "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+            "latitude": 18.5,
+            "longitude": 71.5,
+            "stage": "ESCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_17MAY2021_0000_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name    Tauktae\nname    UNKNOWN\nName: 32, dtype: object (2021_02) at (18.5\u00b0N, 71.5\u00b0E), time diff=0.0 min.",
+          "metrics": {
+            "y_start": 781,
+            "y_stop": 1368,
+            "x_start": 1155,
+            "x_stop": 1712,
+            "height_px": 587,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2021_02",
+        "name": "name    Tauktae\nname    UNKNOWN\nName: 32, dtype: object",
+        "imd_timestamp_utc": "2021-05-17 00:00:00 UTC",
+        "target_timestamp_utc": "2021-05-17 00:00:00 UTC",
+        "time_difference_minutes": 0.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 18.5,
+        "longitude": 71.5,
+        "imd_grade": "ESCS",
+        "wind_kmh": 185.2,
+        "pressure_hpa": 950.0,
+        "candidate_matches": [],
+        "detail": "Matched 2021_02 at 2021-05-17 00:00:00 UTC (diff=0.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 18.5,
+          "lon": 71.5
+        },
+        "nearest_pixel_center": {
+          "row": 1082,
+          "col": 1433,
+          "pixel_lat": 18.5162,
+          "pixel_lon": 71.49624
+        },
+        "requested_bbox_deg": {
+          "lat_min": 8.5,
+          "lat_max": 28.5,
+          "lon_min": 61.5,
+          "lon_max": 81.5
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 8.50742,
+          "lat_max": 28.47624,
+          "lon_min": 61.50604,
+          "lon_max": 81.48644
+        },
+        "pixel_slices": {
+          "y_start": 781,
+          "y_stop": 1368,
+          "x_start": 1155,
+          "x_stop": 1712,
+          "height_px": 587,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 816.0,
+            "max_valid": 1006.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 9.0,
+            "max_valid": 128.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 506.0,
+            "max_valid": 939.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 501.0,
+            "max_valid": 938.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 14.0,
+            "max_valid": 137.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 786.0,
+            "max_valid": 992.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+        "size_bytes": 98266660,
+        "size_mb": 93.714,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3D",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "17NOV2023",
+        "acquisition_time_gmt_raw": "0900",
+        "acquisition_start_time": "17-NOV-2023T09:00:03",
+        "acquisition_end_time": "17-NOV-2023T09:26:54",
+        "observation_date_utc": "2023-11-17",
+        "observation_time_utc": "09:00:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            12558780.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2023-11-17 09:00:00 UTC"
+          ]
+        },
+        "unique_id": "3DIMG_17NOV2023_0900_SGP",
+        "title": "3DIMG_17NOV2023_0900_SGP_L1C",
+        "hdf_product_file_name_attr": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2023-11-17T15:04:20",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3DIMG",
+          "date": "17NOV2023",
+          "time": "0900",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3DIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2023-11-17 09:00:00 UTC",
+        "scan_start_raw": "17-NOV-2023T09:00:03",
+        "scan_end_raw": "17-NOV-2023T09:26:54",
+        "scan_start_utc": "2023-11-17 09:00:03 UTC",
+        "scan_end_utc": "2023-11-17 09:26:54 UTC",
+        "scan_duration_seconds": 1611.0,
+        "scan_duration_minutes": 26.85,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.85 minutes (09:00:03 to 09:26:54 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2023_08",
+          "name": "MIDHILI",
+          "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+          "latitude": 21.8,
+          "longitude": 90.0,
+          "stage": "SCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2023_08",
+            "name": "MIDHILI",
+            "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+            "latitude": 21.8,
+            "longitude": 90.0,
+            "stage": "SCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2023_08",
+          "name": "MIDHILI",
+          "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+          "latitude": 21.8,
+          "longitude": 90.0,
+          "stage": "SCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2023_08 (MIDHILI) at 2023-11-17 09:00:00 UTC (offset 0.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 98266660
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0093% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 462.0,
+              "max": 1016.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0093,
+              "fill_count": 913,
+              "nan_count": 0,
+              "min": 4.0,
+              "max": 543.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 418.0,
+              "max": 944.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 426.0,
+              "max": 941.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0093,
+              "fill_count": 913,
+              "nan_count": 0,
+              "min": 10.0,
+              "max": 477.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 747.0,
+              "max": 1008.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2023-11-17 09:00:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2023-11-17 09:00:00 UTC",
+            "cf_time_utc": "2023-11-17 09:00:00 UTC",
+            "scan_start": "17-NOV-2023T09:00:03",
+            "scan_end": "17-NOV-2023T09:26:54"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.85 minutes (09:00:03 to 09:26:54 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2023-11-17 09:00:00 UTC",
+            "scan_start_utc": "2023-11-17 09:00:03 UTC",
+            "scan_end_utc": "2023-11-17 09:26:54 UTC",
+            "scan_duration_minutes": 26.85
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2023_08 (MIDHILI) at 2023-11-17 09:00:00 UTC (offset 0.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2023_08",
+            "name": "MIDHILI",
+            "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+            "latitude": 21.8,
+            "longitude": 90.0,
+            "stage": "SCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_17NOV2023_0900_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around MIDHILI (2023_08) at (21.8\u00b0N, 90.0\u00b0E), time diff=0.0 min.",
+          "metrics": {
+            "y_start": 675,
+            "y_stop": 1275,
+            "x_start": 1670,
+            "x_stop": 2227,
+            "height_px": 600,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2023_08",
+        "name": "MIDHILI",
+        "imd_timestamp_utc": "2023-11-17 09:00:00 UTC",
+        "target_timestamp_utc": "2023-11-17 09:00:00 UTC",
+        "time_difference_minutes": 0.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 21.8,
+        "longitude": 90.0,
+        "imd_grade": "SCS",
+        "wind_kmh": 92.6,
+        "pressure_hpa": 996.0,
+        "candidate_matches": [],
+        "detail": "Matched 2023_08 at 2023-11-17 09:00:00 UTC (diff=0.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 21.8,
+          "lon": 90.0
+        },
+        "nearest_pixel_center": {
+          "row": 985,
+          "col": 1948,
+          "pixel_lat": 21.80771,
+          "pixel_lon": 90.00327
+        },
+        "requested_bbox_deg": {
+          "lat_min": 11.8,
+          "lat_max": 31.8,
+          "lon_min": 80.0,
+          "lon_max": 100.0
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 11.81849,
+          "lat_max": 31.78704,
+          "lon_min": 80.01307,
+          "lon_max": 99.99347
+        },
+        "pixel_slices": {
+          "y_start": 675,
+          "y_stop": 1275,
+          "x_start": 1670,
+          "x_stop": 2227,
+          "height_px": 600,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 681.0,
+            "max_valid": 1002.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 20.0,
+            "max_valid": 337.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 472.0,
+            "max_valid": 935.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 482.0,
+            "max_valid": 933.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 23.0,
+            "max_valid": 399.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              600,
+              557
+            ],
+            "valid_pixels": 334200,
+            "total_pixels": 334200,
+            "valid_pct": 100.0,
+            "min_valid": 768.0,
+            "max_valid": 989.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5",
+        "size_bytes": 82920777,
+        "size_mb": 79.079,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3D",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": null,
+        "acquisition_date_raw": "19MAY2016",
+        "acquisition_time_gmt_raw": "1200",
+        "acquisition_start_time": "19-MAY-2016T12:00:05",
+        "acquisition_end_time": "19-MAY-2016T12:26:55",
+        "observation_date_utc": "2016-05-19",
+        "observation_time_utc": "12:00:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            8616240.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2016-05-19 12:00:00 UTC"
+          ]
+        },
+        "unique_id": "3DIMG_19MAY2016_1200_SGP",
+        "title": "3DIMG_19MAY2016_1200_SGP_L1C",
+        "hdf_product_file_name_attr": "3DIMG_19MAY2016_1200_L1C_SGP.h5",
+        "product_creation_time": "2016-05-19T18:12:49",
+        "software_version": "1.0",
+        "radiometric_calibration_type": null,
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3DIMG",
+          "date": "19MAY2016",
+          "time": "1200",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3DIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2016-05-19 12:00:00 UTC",
+        "scan_start_raw": "19-MAY-2016T12:00:05",
+        "scan_end_raw": "19-MAY-2016T12:26:55",
+        "scan_start_utc": "2016-05-19 12:00:05 UTC",
+        "scan_end_utc": "2016-05-19 12:26:55 UTC",
+        "scan_duration_seconds": 1610.0,
+        "scan_duration_minutes": 26.83,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.83 minutes (12:00:05 to 12:26:55 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2016_01",
+          "name": "ROANU",
+          "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+          "latitude": 16.0,
+          "longitude": 81.9,
+          "stage": "CS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2016_01",
+            "name": "ROANU",
+            "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+            "latitude": 16.0,
+            "longitude": 81.9,
+            "stage": "CS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2016_01",
+          "name": "ROANU",
+          "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+          "latitude": 16.0,
+          "longitude": 81.9,
+          "stage": "CS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2016_01 (ROANU) at 2016-05-19 12:00:00 UTC (offset 0.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 82920777
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0361% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0012,
+              "fill_count": 114,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1014.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0361,
+              "fill_count": 3546,
+              "nan_count": 0,
+              "min": 6.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0012,
+              "fill_count": 114,
+              "nan_count": 0,
+              "min": 329.0,
+              "max": 949.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0012,
+              "fill_count": 114,
+              "nan_count": 0,
+              "min": 320.0,
+              "max": 948.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0361,
+              "fill_count": 3546,
+              "nan_count": 0,
+              "min": 10.0,
+              "max": 940.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0012,
+              "fill_count": 114,
+              "nan_count": 0,
+              "min": 737.0,
+              "max": 993.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2016-05-19 12:00:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2016-05-19 12:00:00 UTC",
+            "cf_time_utc": "2016-05-19 12:00:00 UTC",
+            "scan_start": "19-MAY-2016T12:00:05",
+            "scan_end": "19-MAY-2016T12:26:55"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.83 minutes (12:00:05 to 12:26:55 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2016-05-19 12:00:00 UTC",
+            "scan_start_utc": "2016-05-19 12:00:05 UTC",
+            "scan_end_utc": "2016-05-19 12:26:55 UTC",
+            "scan_duration_minutes": 26.83
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "WARNING",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2016_01 (ROANU) at 2016-05-19 12:00:00 UTC (offset 0.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2016_01",
+            "name": "ROANU",
+            "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+            "latitude": 16.0,
+            "longitude": 81.9,
+            "stage": "CS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_19MAY2016_1200_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around ROANU (2016_01) at (16.0\u00b0N, 81.9\u00b0E), time diff=0.0 min.",
+          "metrics": {
+            "y_start": 859,
+            "y_stop": 1437,
+            "x_start": 1445,
+            "x_stop": 2001,
+            "height_px": 578,
+            "width_px": 556
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2016_01",
+        "name": "ROANU",
+        "imd_timestamp_utc": "2016-05-19 12:00:00 UTC",
+        "target_timestamp_utc": "2016-05-19 12:00:00 UTC",
+        "time_difference_minutes": 0.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 16.0,
+        "longitude": 81.9,
+        "imd_grade": "CS",
+        "wind_kmh": 74.08,
+        "pressure_hpa": 988.0,
+        "candidate_matches": [],
+        "detail": "Matched 2016_01 at 2016-05-19 12:00:00 UTC (diff=0.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 16.0,
+          "lon": 81.9
+        },
+        "nearest_pixel_center": {
+          "row": 1155,
+          "col": 1723,
+          "pixel_lat": 15.99543,
+          "pixel_lon": 81.91767
+        },
+        "requested_bbox_deg": {
+          "lat_min": 6.0,
+          "lat_max": 26.0,
+          "lon_min": 71.9,
+          "lon_max": 91.9
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 6.03131,
+          "lat_max": 25.97038,
+          "lon_min": 71.92747,
+          "lon_max": 91.87194
+        },
+        "pixel_slices": {
+          "y_start": 859,
+          "y_stop": 1437,
+          "x_start": 1445,
+          "x_stop": 2001,
+          "height_px": 578,
+          "width_px": 556
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 609.0,
+            "max_valid": 1002.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 15.0,
+            "max_valid": 231.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 381.0,
+            "max_valid": 944.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 376.0,
+            "max_valid": 940.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 14.0,
+            "max_valid": 275.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              578,
+              556
+            ],
+            "valid_pixels": 321368,
+            "total_pixels": 321368,
+            "valid_pct": 100.0,
+            "min_valid": 772.0,
+            "max_valid": 989.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5",
+        "size_bytes": 80428935,
+        "size_mb": 76.703,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3D",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": null,
+        "acquisition_date_raw": "27OCT2019",
+        "acquisition_time_gmt_raw": "1200",
+        "acquisition_start_time": "27-OCT-2019T12:00:11",
+        "acquisition_end_time": "27-OCT-2019T12:27:02",
+        "observation_date_utc": "2019-10-27",
+        "observation_time_utc": "12:00:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            10424880.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2019-10-27 12:00:00 UTC"
+          ]
+        },
+        "unique_id": "3DIMG_27OCT2019_1200_SGP",
+        "title": "3DIMG_27OCT2019_1200_SGP_L1C",
+        "hdf_product_file_name_attr": "3DIMG_27OCT2019_1200_L1C_SGP.h5",
+        "product_creation_time": "2019-10-27T18:07:37",
+        "software_version": "1.0",
+        "radiometric_calibration_type": null,
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3DIMG",
+          "date": "27OCT2019",
+          "time": "1200",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3DIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2019-10-27 12:00:00 UTC",
+        "scan_start_raw": "27-OCT-2019T12:00:11",
+        "scan_end_raw": "27-OCT-2019T12:27:02",
+        "scan_start_utc": "2019-10-27 12:00:11 UTC",
+        "scan_end_utc": "2019-10-27 12:27:02 UTC",
+        "scan_duration_seconds": 1611.0,
+        "scan_duration_minutes": 26.85,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.85 minutes (12:00:11 to 12:27:02 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2019_07",
+          "name": "KYAAR",
+          "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+          "latitude": 17.5,
+          "longitude": 66.7,
+          "stage": "SUCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2019_07",
+            "name": "KYAAR",
+            "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+            "latitude": 17.5,
+            "longitude": 66.7,
+            "stage": "SUCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2019_07",
+          "name": "KYAAR",
+          "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+          "latitude": 17.5,
+          "longitude": 66.7,
+          "stage": "SUCS",
+          "time_difference_minutes": 0.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2019_07 (KYAAR) at 2019-10-27 12:00:00 UTC (offset 0.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 80428935
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0042% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0018,
+              "fill_count": 173,
+              "nan_count": 0,
+              "min": 129.0,
+              "max": 1017.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0042,
+              "fill_count": 408,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 628.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0018,
+              "fill_count": 173,
+              "nan_count": 0,
+              "min": 376.0,
+              "max": 959.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0018,
+              "fill_count": 173,
+              "nan_count": 0,
+              "min": 386.0,
+              "max": 948.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0042,
+              "fill_count": 408,
+              "nan_count": 0,
+              "min": 11.0,
+              "max": 433.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0018,
+              "fill_count": 173,
+              "nan_count": 0,
+              "min": 754.0,
+              "max": 1004.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2019-10-27 12:00:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2019-10-27 12:00:00 UTC",
+            "cf_time_utc": "2019-10-27 12:00:00 UTC",
+            "scan_start": "27-OCT-2019T12:00:11",
+            "scan_end": "27-OCT-2019T12:27:02"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.85 minutes (12:00:11 to 12:27:02 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2019-10-27 12:00:00 UTC",
+            "scan_start_utc": "2019-10-27 12:00:11 UTC",
+            "scan_end_utc": "2019-10-27 12:27:02 UTC",
+            "scan_duration_minutes": 26.85
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "WARNING",
+          "detail": "Missing verified metadata keys: ['radiometric_calibration_type']",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2019_07 (KYAAR) at 2019-10-27 12:00:00 UTC (offset 0.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2019_07",
+            "name": "KYAAR",
+            "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+            "latitude": 17.5,
+            "longitude": 66.7,
+            "stage": "SUCS",
+            "time_difference_minutes": 0.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3DIMG_27OCT2019_1200_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name      KYAAR\nname    6.KYAAR\nName: 234, dtype: object (2019_07) at (17.5\u00b0N, 66.7\u00b0E), time diff=0.0 min.",
+          "metrics": {
+            "y_start": 812,
+            "y_stop": 1396,
+            "x_start": 1022,
+            "x_stop": 1578,
+            "height_px": 584,
+            "width_px": 556
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2019_07",
+        "name": "name      KYAAR\nname    6.KYAAR\nName: 234, dtype: object",
+        "imd_timestamp_utc": "2019-10-27 12:00:00 UTC",
+        "target_timestamp_utc": "2019-10-27 12:00:00 UTC",
+        "time_difference_minutes": 0.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 17.5,
+        "longitude": 66.7,
+        "imd_grade": "SuCS",
+        "wind_kmh": 240.76,
+        "pressure_hpa": 922.0,
+        "candidate_matches": [],
+        "detail": "Matched 2019_07 at 2019-10-27 12:00:00 UTC (diff=0.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 17.5,
+          "lon": 66.7
+        },
+        "nearest_pixel_center": {
+          "row": 1112,
+          "col": 1300,
+          "pixel_lat": 17.48451,
+          "pixel_lon": 66.71676
+        },
+        "requested_bbox_deg": {
+          "lat_min": 7.5,
+          "lat_max": 27.5,
+          "lon_min": 56.7,
+          "lon_max": 76.7
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 7.50431,
+          "lat_max": 27.48716,
+          "lon_min": 56.72656,
+          "lon_max": 76.67102
+        },
+        "pixel_slices": {
+          "y_start": 812,
+          "y_stop": 1396,
+          "x_start": 1022,
+          "x_stop": 1578,
+          "height_px": 584,
+          "width_px": 556
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 686.0,
+            "max_valid": 1001.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 10.0,
+            "max_valid": 269.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 457.0,
+            "max_valid": 926.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 450.0,
+            "max_valid": 925.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 16.0,
+            "max_valid": 278.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              584,
+              556
+            ],
+            "valid_pixels": 324704,
+            "total_pixels": 324704,
+            "valid_pct": 100.0,
+            "min_valid": 779.0,
+            "max_valid": 984.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+        "size_bytes": 93120674,
+        "size_mb": 88.807,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "13OCT2024",
+        "acquisition_time_gmt_raw": "1145",
+        "acquisition_start_time": "13-OCT-2024T11:45:33",
+        "acquisition_end_time": "13-OCT-2024T12:12:27",
+        "observation_date_utc": "2024-10-13",
+        "observation_time_utc": "11:45:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13035585.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2024-10-13 11:45:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_13OCT2024_1145_SGP",
+        "title": "3RIMG_13OCT2024_1145_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2024-10-13T17:48:15",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "13OCT2024",
+          "time": "1145",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2024-10-13 11:45:00 UTC",
+        "scan_start_raw": "13-OCT-2024T11:45:33",
+        "scan_end_raw": "13-OCT-2024T12:12:27",
+        "scan_start_utc": "2024-10-13 11:45:33 UTC",
+        "scan_end_utc": "2024-10-13 12:12:27 UTC",
+        "scan_duration_seconds": 1614.0,
+        "scan_duration_minutes": 26.9,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.9 minutes (11:45:33 to 12:12:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2024_09",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+          "latitude": 15.6,
+          "longitude": 65.0,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2024_09",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+            "latitude": 15.6,
+            "longitude": 65.0,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2024_09",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+          "latitude": 15.6,
+          "longitude": 65.0,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2024_09 (UNKNOWN) at 2024-10-13 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 93120674
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0061% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 1,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1015.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0061,
+              "fill_count": 602,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 300.0,
+              "max": 948.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 346.0,
+              "max": 942.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 22.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 802.0,
+              "max": 1000.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2024-10-13 11:45:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2024-10-13 11:45:00 UTC",
+            "cf_time_utc": "2024-10-13 11:45:00 UTC",
+            "scan_start": "13-OCT-2024T11:45:33",
+            "scan_end": "13-OCT-2024T12:12:27"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.9 minutes (11:45:33 to 12:12:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2024-10-13 11:45:00 UTC",
+            "scan_start_utc": "2024-10-13 11:45:33 UTC",
+            "scan_end_utc": "2024-10-13 12:12:27 UTC",
+            "scan_duration_minutes": 26.9
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2024_09 (UNKNOWN) at 2024-10-13 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2024_09",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+            "latitude": 15.6,
+            "longitude": 65.0,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 190, dtype: object (2024_09) at (15.6\u00b0N, 65.0\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 871,
+            "y_stop": 1448,
+            "x_start": 974,
+            "x_stop": 1531,
+            "height_px": 577,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2024_09",
+        "name": "name    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 190, dtype: object",
+        "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+        "target_timestamp_utc": "2024-10-13 11:45:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 15.6,
+        "longitude": 65.0,
+        "imd_grade": "D",
+        "wind_kmh": 37.04,
+        "pressure_hpa": 1002.0,
+        "candidate_matches": [],
+        "detail": "Matched 2024_09 at 2024-10-13 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 15.6,
+          "lon": 65.0
+        },
+        "nearest_pixel_center": {
+          "row": 1166,
+          "col": 1252,
+          "pixel_lat": 15.61265,
+          "pixel_lon": 64.99183
+        },
+        "requested_bbox_deg": {
+          "lat_min": 5.6,
+          "lat_max": 25.6,
+          "lon_min": 55.0,
+          "lon_max": 75.0
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 5.63538,
+          "lat_max": 25.57988,
+          "lon_min": 55.00163,
+          "lon_max": 74.98203
+        },
+        "pixel_slices": {
+          "y_start": 871,
+          "y_stop": 1448,
+          "x_start": 974,
+          "x_stop": 1531,
+          "height_px": 577,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 589.0,
+            "max_valid": 989.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 9.0,
+            "max_valid": 294.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 354.0,
+            "max_valid": 934.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 391.0,
+            "max_valid": 934.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 35.0,
+            "max_valid": 331.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 808.0,
+            "max_valid": 998.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+        "size_bytes": 91680680,
+        "size_mb": 87.434,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "13OCT2024",
+        "acquisition_time_gmt_raw": "1215",
+        "acquisition_start_time": "13-OCT-2024T12:15:33",
+        "acquisition_end_time": "13-OCT-2024T12:42:27",
+        "observation_date_utc": "2024-10-13",
+        "observation_time_utc": "12:15:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13035615.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2024-10-13 12:15:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_13OCT2024_1215_SGP",
+        "title": "3RIMG_13OCT2024_1215_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2024-10-13T18:17:36",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "13OCT2024",
+          "time": "1215",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2024-10-13 12:15:00 UTC",
+        "scan_start_raw": "13-OCT-2024T12:15:33",
+        "scan_end_raw": "13-OCT-2024T12:42:27",
+        "scan_start_utc": "2024-10-13 12:15:33 UTC",
+        "scan_end_utc": "2024-10-13 12:42:27 UTC",
+        "scan_duration_seconds": 1614.0,
+        "scan_duration_minutes": 26.9,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.9 minutes (12:15:33 to 12:42:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2024_09",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+          "latitude": 15.6,
+          "longitude": 65.0,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2024_09",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+            "latitude": 15.6,
+            "longitude": 65.0,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2024_09",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+          "latitude": 15.6,
+          "longitude": 65.0,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2024_09 (UNKNOWN) at 2024-10-13 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 91680680
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0024% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1007.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0024,
+              "fill_count": 237,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 321.0,
+              "max": 945.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 361.0,
+              "max": 946.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 15.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 802.0,
+              "max": 1002.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2024-10-13 12:15:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2024-10-13 12:15:00 UTC",
+            "cf_time_utc": "2024-10-13 12:15:00 UTC",
+            "scan_start": "13-OCT-2024T12:15:33",
+            "scan_end": "13-OCT-2024T12:42:27"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.9 minutes (12:15:33 to 12:42:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2024-10-13 12:15:00 UTC",
+            "scan_start_utc": "2024-10-13 12:15:33 UTC",
+            "scan_end_utc": "2024-10-13 12:42:27 UTC",
+            "scan_duration_minutes": 26.9
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2024_09 (UNKNOWN) at 2024-10-13 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2024_09",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+            "latitude": 15.6,
+            "longitude": 65.0,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 190, dtype: object (2024_09) at (15.6\u00b0N, 65.0\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 871,
+            "y_stop": 1448,
+            "x_start": 974,
+            "x_stop": 1531,
+            "height_px": 577,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2024_09",
+        "name": "name    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 190, dtype: object",
+        "imd_timestamp_utc": "2024-10-13 12:00:00 UTC",
+        "target_timestamp_utc": "2024-10-13 12:15:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 15.6,
+        "longitude": 65.0,
+        "imd_grade": "D",
+        "wind_kmh": 37.04,
+        "pressure_hpa": 1002.0,
+        "candidate_matches": [],
+        "detail": "Matched 2024_09 at 2024-10-13 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 15.6,
+          "lon": 65.0
+        },
+        "nearest_pixel_center": {
+          "row": 1166,
+          "col": 1252,
+          "pixel_lat": 15.61265,
+          "pixel_lon": 64.99183
+        },
+        "requested_bbox_deg": {
+          "lat_min": 5.6,
+          "lat_max": 25.6,
+          "lon_min": 55.0,
+          "lon_max": 75.0
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 5.63538,
+          "lat_max": 25.57988,
+          "lon_min": 55.00163,
+          "lon_max": 74.98203
+        },
+        "pixel_slices": {
+          "y_start": 871,
+          "y_stop": 1448,
+          "x_start": 974,
+          "x_stop": 1531,
+          "height_px": 577,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 641.0,
+            "max_valid": 994.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 9.0,
+            "max_valid": 254.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 370.0,
+            "max_valid": 935.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 411.0,
+            "max_valid": 927.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 31.0,
+            "max_valid": 351.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              577,
+              557
+            ],
+            "valid_pixels": 321389,
+            "total_pixels": 321389,
+            "valid_pct": 100.0,
+            "min_valid": 809.0,
+            "max_valid": 1000.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+        "size_bytes": 87522275,
+        "size_mb": 83.468,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "23OCT2024",
+        "acquisition_time_gmt_raw": "2345",
+        "acquisition_start_time": "23-OCT-2024T23:45:33",
+        "acquisition_end_time": "24-OCT-2024T00:12:27",
+        "observation_date_utc": "2024-10-23",
+        "observation_time_utc": "23:45:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13050705.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2024-10-23 23:45:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_23OCT2024_2345_SGP",
+        "title": "3RIMG_23OCT2024_2345_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2024-10-24T05:47:05",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "23OCT2024",
+          "time": "2345",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2024-10-23 23:45:00 UTC",
+        "scan_start_raw": "23-OCT-2024T23:45:33",
+        "scan_end_raw": "24-OCT-2024T00:12:27",
+        "scan_start_utc": "2024-10-23 23:45:33 UTC",
+        "scan_end_utc": "2024-10-24 00:12:27 UTC",
+        "scan_duration_seconds": 1614.0,
+        "scan_duration_minutes": 26.9,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.9 minutes (23:45:33 to 00:12:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2024_11",
+          "name": "DANA",
+          "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+          "latitude": 18.6,
+          "longitude": 88.2,
+          "stage": "SCS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2024_11",
+            "name": "DANA",
+            "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+            "latitude": 18.6,
+            "longitude": 88.2,
+            "stage": "SCS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2024_11",
+          "name": "DANA",
+          "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+          "latitude": 18.6,
+          "longitude": 88.2,
+          "stage": "SCS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2024_11 (DANA) at 2024-10-24 00:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 87522275
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0001% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1015.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0001,
+              "fill_count": 7,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 459.0,
+              "max": 959.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 502.0,
+              "max": 957.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 1,
+              "nan_count": 0,
+              "min": 20.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 799.0,
+              "max": 1000.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2024-10-23 23:45:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2024-10-23 23:45:00 UTC",
+            "cf_time_utc": "2024-10-23 23:45:00 UTC",
+            "scan_start": "23-OCT-2024T23:45:33",
+            "scan_end": "24-OCT-2024T00:12:27"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.9 minutes (23:45:33 to 00:12:27 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2024-10-23 23:45:00 UTC",
+            "scan_start_utc": "2024-10-23 23:45:33 UTC",
+            "scan_end_utc": "2024-10-24 00:12:27 UTC",
+            "scan_duration_minutes": 26.9
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2024_11 (DANA) at 2024-10-24 00:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2024_11",
+            "name": "DANA",
+            "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+            "latitude": 18.6,
+            "longitude": 88.2,
+            "stage": "SCS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name       DANA\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 229, dtype: object (2024_11) at (18.6\u00b0N, 88.2\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 778,
+            "y_stop": 1365,
+            "x_start": 1620,
+            "x_stop": 2177,
+            "height_px": 587,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2024_11",
+        "name": "name       DANA\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 229, dtype: object",
+        "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+        "target_timestamp_utc": "2024-10-23 23:45:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 18.6,
+        "longitude": 88.2,
+        "imd_grade": "SCS",
+        "wind_kmh": 101.86,
+        "pressure_hpa": 988.0,
+        "candidate_matches": [],
+        "detail": "Matched 2024_11 at 2024-10-24 00:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 18.6,
+          "lon": 88.2
+        },
+        "nearest_pixel_center": {
+          "row": 1080,
+          "col": 1898,
+          "pixel_lat": 18.58476,
+          "pixel_lon": 88.20647
+        },
+        "requested_bbox_deg": {
+          "lat_min": 8.600000000000001,
+          "lat_max": 28.6,
+          "lon_min": 78.2,
+          "lon_max": 98.2
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 8.61475,
+          "lat_max": 28.57147,
+          "lon_min": 78.21627,
+          "lon_max": 98.19667
+        },
+        "pixel_slices": {
+          "y_start": 778,
+          "y_stop": 1365,
+          "x_start": 1620,
+          "x_stop": 2177,
+          "height_px": 587,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 805.0,
+            "max_valid": 998.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 6.0,
+            "max_valid": 198.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 515.0,
+            "max_valid": 942.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 541.0,
+            "max_valid": 940.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 24.0,
+            "max_valid": 256.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 826.0,
+            "max_valid": 995.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+        "size_bytes": 88615382,
+        "size_mb": 84.51,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "24OCT2024",
+        "acquisition_time_gmt_raw": "0015",
+        "acquisition_start_time": "24-OCT-2024T00:15:33",
+        "acquisition_end_time": "24-OCT-2024T00:42:26",
+        "observation_date_utc": "2024-10-24",
+        "observation_time_utc": "00:15:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13050735.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2024-10-24 00:15:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_24OCT2024_0015_SGP",
+        "title": "3RIMG_24OCT2024_0015_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2024-10-24T06:16:46",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "24OCT2024",
+          "time": "0015",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2024-10-24 00:15:00 UTC",
+        "scan_start_raw": "24-OCT-2024T00:15:33",
+        "scan_end_raw": "24-OCT-2024T00:42:26",
+        "scan_start_utc": "2024-10-24 00:15:33 UTC",
+        "scan_end_utc": "2024-10-24 00:42:26 UTC",
+        "scan_duration_seconds": 1613.0,
+        "scan_duration_minutes": 26.88,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.88 minutes (00:15:33 to 00:42:26 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2024_11",
+          "name": "DANA",
+          "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+          "latitude": 18.6,
+          "longitude": 88.2,
+          "stage": "SCS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2024_11",
+            "name": "DANA",
+            "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+            "latitude": 18.6,
+            "longitude": 88.2,
+            "stage": "SCS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2024_11",
+          "name": "DANA",
+          "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+          "latitude": 18.6,
+          "longitude": 88.2,
+          "stage": "SCS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2024_11 (DANA) at 2024-10-24 00:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 88615382
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "PASS",
+          "detail": "Zero fill values, zero NaNs, zero Infs across all channels.",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1015.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 438.0,
+              "max": 960.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 482.0,
+              "max": 957.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 1,
+              "nan_count": 0,
+              "min": 19.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 796.0,
+              "max": 999.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2024-10-24 00:15:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2024-10-24 00:15:00 UTC",
+            "cf_time_utc": "2024-10-24 00:15:00 UTC",
+            "scan_start": "24-OCT-2024T00:15:33",
+            "scan_end": "24-OCT-2024T00:42:26"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.88 minutes (00:15:33 to 00:42:26 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2024-10-24 00:15:00 UTC",
+            "scan_start_utc": "2024-10-24 00:15:33 UTC",
+            "scan_end_utc": "2024-10-24 00:42:26 UTC",
+            "scan_duration_minutes": 26.88
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2024_11 (DANA) at 2024-10-24 00:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2024_11",
+            "name": "DANA",
+            "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+            "latitude": 18.6,
+            "longitude": 88.2,
+            "stage": "SCS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around name       DANA\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 229, dtype: object (2024_11) at (18.6\u00b0N, 88.2\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 778,
+            "y_stop": 1365,
+            "x_start": 1620,
+            "x_stop": 2177,
+            "height_px": 587,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2024_11",
+        "name": "name       DANA\nname    UNKNOWN\nname    UNKNOWN\nname    UNKNOWN\nName: 229, dtype: object",
+        "imd_timestamp_utc": "2024-10-24 00:00:00 UTC",
+        "target_timestamp_utc": "2024-10-24 00:15:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 18.6,
+        "longitude": 88.2,
+        "imd_grade": "SCS",
+        "wind_kmh": 101.86,
+        "pressure_hpa": 988.0,
+        "candidate_matches": [],
+        "detail": "Matched 2024_11 at 2024-10-24 00:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 18.6,
+          "lon": 88.2
+        },
+        "nearest_pixel_center": {
+          "row": 1080,
+          "col": 1898,
+          "pixel_lat": 18.58476,
+          "pixel_lon": 88.20647
+        },
+        "requested_bbox_deg": {
+          "lat_min": 8.600000000000001,
+          "lat_max": 28.6,
+          "lon_min": 78.2,
+          "lon_max": 98.2
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 8.61475,
+          "lat_max": 28.57147,
+          "lon_min": 78.21627,
+          "lon_max": 98.19667
+        },
+        "pixel_slices": {
+          "y_start": 778,
+          "y_stop": 1365,
+          "x_start": 1620,
+          "x_stop": 2177,
+          "height_px": 587,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 797.0,
+            "max_valid": 1000.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 11.0,
+            "max_valid": 256.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 503.0,
+            "max_valid": 943.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 538.0,
+            "max_valid": 942.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 26.0,
+            "max_valid": 336.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              587,
+              557
+            ],
+            "valid_pixels": 326959,
+            "total_pixels": 326959,
+            "valid_pct": 100.0,
+            "min_valid": 822.0,
+            "max_valid": 993.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+        "size_bytes": 92582311,
+        "size_mb": 88.293,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "26OCT2025",
+        "acquisition_time_gmt_raw": "1145",
+        "acquisition_start_time": "26-OCT-2025T11:45:36",
+        "acquisition_end_time": "26-OCT-2025T12:12:30",
+        "observation_date_utc": "2025-10-26",
+        "observation_time_utc": "11:45:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13579905.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2025-10-26 11:45:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_26OCT2025_1145_SGP",
+        "title": "3RIMG_26OCT2025_1145_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2025-10-26T17:51:23",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "26OCT2025",
+          "time": "1145",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2025-10-26 11:45:00 UTC",
+        "scan_start_raw": "26-OCT-2025T11:45:36",
+        "scan_end_raw": "26-OCT-2025T12:12:30",
+        "scan_start_utc": "2025-10-26 11:45:36 UTC",
+        "scan_end_utc": "2025-10-26 12:12:30 UTC",
+        "scan_duration_seconds": 1614.0,
+        "scan_duration_minutes": 26.9,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.9 minutes (11:45:36 to 12:12:30 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2025_12",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+          "latitude": 15.1,
+          "longitude": 66.4,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2025_12",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+            "latitude": 15.1,
+            "longitude": 66.4,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2025_12",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+          "latitude": 15.1,
+          "longitude": 66.4,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2025_12 (UNKNOWN) at 2025-10-26 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 92582311
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0056% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1004.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0056,
+              "fill_count": 553,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 278.0,
+              "max": 953.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 345.0,
+              "max": 952.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 21.0,
+              "max": 1023.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 786.0,
+              "max": 1002.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2025-10-26 11:45:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2025-10-26 11:45:00 UTC",
+            "cf_time_utc": "2025-10-26 11:45:00 UTC",
+            "scan_start": "26-OCT-2025T11:45:36",
+            "scan_end": "26-OCT-2025T12:12:30"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.9 minutes (11:45:36 to 12:12:30 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2025-10-26 11:45:00 UTC",
+            "scan_start_utc": "2025-10-26 11:45:36 UTC",
+            "scan_end_utc": "2025-10-26 12:12:30 UTC",
+            "scan_duration_minutes": 26.9
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2025_12 (UNKNOWN) at 2025-10-26 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2025_12",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+            "latitude": 15.1,
+            "longitude": 66.4,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around UNKNOWN (2025_12) at (15.1\u00b0N, 66.4\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 886,
+            "y_stop": 1462,
+            "x_start": 1013,
+            "x_stop": 1570,
+            "height_px": 576,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2025_12",
+        "name": "UNKNOWN",
+        "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+        "target_timestamp_utc": "2025-10-26 11:45:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 15.1,
+        "longitude": 66.4,
+        "imd_grade": "D",
+        "wind_kmh": 37.04,
+        "pressure_hpa": 1001.0,
+        "candidate_matches": [],
+        "detail": "Matched 2025_12 at 2025-10-26 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 15.1,
+          "lon": 66.4
+        },
+        "nearest_pixel_center": {
+          "row": 1181,
+          "col": 1291,
+          "pixel_lat": 15.08951,
+          "pixel_lon": 66.39334
+        },
+        "requested_bbox_deg": {
+          "lat_min": 5.1,
+          "lat_max": 25.1,
+          "lon_min": 56.400000000000006,
+          "lon_max": 76.4
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 5.13108,
+          "lat_max": 25.08993,
+          "lon_min": 56.40314,
+          "lon_max": 76.38353
+        },
+        "pixel_slices": {
+          "y_start": 886,
+          "y_stop": 1462,
+          "x_start": 1013,
+          "x_stop": 1570,
+          "height_px": 576,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 635.0,
+            "max_valid": 990.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 14.0,
+            "max_valid": 274.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 369.0,
+            "max_valid": 932.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 401.0,
+            "max_valid": 930.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 34.0,
+            "max_valid": 320.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 798.0,
+            "max_valid": 994.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+        "size_bytes": 91287091,
+        "size_mb": 87.058,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "26OCT2025",
+        "acquisition_time_gmt_raw": "1215",
+        "acquisition_start_time": "26-OCT-2025T12:15:36",
+        "acquisition_end_time": "26-OCT-2025T12:42:29",
+        "observation_date_utc": "2025-10-26",
+        "observation_time_utc": "12:15:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13579935.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2025-10-26 12:15:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_26OCT2025_1215_SGP",
+        "title": "3RIMG_26OCT2025_1215_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2025-10-26T18:21:19",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "26OCT2025",
+          "time": "1215",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2025-10-26 12:15:00 UTC",
+        "scan_start_raw": "26-OCT-2025T12:15:36",
+        "scan_end_raw": "26-OCT-2025T12:42:29",
+        "scan_start_utc": "2025-10-26 12:15:36 UTC",
+        "scan_end_utc": "2025-10-26 12:42:29 UTC",
+        "scan_duration_seconds": 1613.0,
+        "scan_duration_minutes": 26.88,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.88 minutes (12:15:36 to 12:42:29 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2025_12",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+          "latitude": 15.1,
+          "longitude": 66.4,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2025_12",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+            "latitude": 15.1,
+            "longitude": 66.4,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2025_12",
+          "name": "UNKNOWN",
+          "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+          "latitude": 15.1,
+          "longitude": 66.4,
+          "stage": "D",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2025_12 (UNKNOWN) at 2025-10-26 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 91287091
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0047% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1014.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0047,
+              "fill_count": 459,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 293.0,
+              "max": 950.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 362.0,
+              "max": 946.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 16.0,
+              "max": 980.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 786.0,
+              "max": 1000.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2025-10-26 12:15:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2025-10-26 12:15:00 UTC",
+            "cf_time_utc": "2025-10-26 12:15:00 UTC",
+            "scan_start": "26-OCT-2025T12:15:36",
+            "scan_end": "26-OCT-2025T12:42:29"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.88 minutes (12:15:36 to 12:42:29 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2025-10-26 12:15:00 UTC",
+            "scan_start_utc": "2025-10-26 12:15:36 UTC",
+            "scan_end_utc": "2025-10-26 12:42:29 UTC",
+            "scan_duration_minutes": 26.88
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2025_12 (UNKNOWN) at 2025-10-26 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2025_12",
+            "name": "UNKNOWN",
+            "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+            "latitude": 15.1,
+            "longitude": 66.4,
+            "stage": "D",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around UNKNOWN (2025_12) at (15.1\u00b0N, 66.4\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 886,
+            "y_stop": 1462,
+            "x_start": 1013,
+            "x_stop": 1570,
+            "height_px": 576,
+            "width_px": 557
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2025_12",
+        "name": "UNKNOWN",
+        "imd_timestamp_utc": "2025-10-26 12:00:00 UTC",
+        "target_timestamp_utc": "2025-10-26 12:15:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 15.1,
+        "longitude": 66.4,
+        "imd_grade": "D",
+        "wind_kmh": 37.04,
+        "pressure_hpa": 1001.0,
+        "candidate_matches": [],
+        "detail": "Matched 2025_12 at 2025-10-26 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 15.1,
+          "lon": 66.4
+        },
+        "nearest_pixel_center": {
+          "row": 1181,
+          "col": 1291,
+          "pixel_lat": 15.08951,
+          "pixel_lon": 66.39334
+        },
+        "requested_bbox_deg": {
+          "lat_min": 5.1,
+          "lat_max": 25.1,
+          "lon_min": 56.400000000000006,
+          "lon_max": 76.4
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 5.13108,
+          "lat_max": 25.08993,
+          "lon_min": 56.40314,
+          "lon_max": 76.38353
+        },
+        "pixel_slices": {
+          "y_start": 886,
+          "y_stop": 1462,
+          "x_start": 1013,
+          "x_stop": 1570,
+          "height_px": 576,
+          "width_px": 557
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 686.0,
+            "max_valid": 994.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 7.0,
+            "max_valid": 232.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 396.0,
+            "max_valid": 934.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 424.0,
+            "max_valid": 928.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 29.0,
+            "max_valid": 282.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              576,
+              557
+            ],
+            "valid_pixels": 320832,
+            "total_pixels": 320832,
+            "valid_pct": 100.0,
+            "min_valid": 797.0,
+            "max_valid": 993.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+        "size_bytes": 91826435,
+        "size_mb": 87.573,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "29NOV2025",
+        "acquisition_time_gmt_raw": "1145",
+        "acquisition_start_time": "29-NOV-2025T11:45:38",
+        "acquisition_end_time": "29-NOV-2025T12:12:32",
+        "observation_date_utc": "2025-11-29",
+        "observation_time_utc": "11:45:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13628865.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2025-11-29 11:45:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_29NOV2025_1145_SGP",
+        "title": "3RIMG_29NOV2025_1145_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2025-11-29T17:52:12",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "29NOV2025",
+          "time": "1145",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2025-11-29 11:45:00 UTC",
+        "scan_start_raw": "29-NOV-2025T11:45:38",
+        "scan_end_raw": "29-NOV-2025T12:12:32",
+        "scan_start_utc": "2025-11-29 11:45:38 UTC",
+        "scan_end_utc": "2025-11-29 12:12:32 UTC",
+        "scan_duration_seconds": 1614.0,
+        "scan_duration_minutes": 26.9,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.9 minutes (11:45:38 to 12:12:32 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2025_15",
+          "name": "Ditwah",
+          "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+          "latitude": 10.4,
+          "longitude": 80.6,
+          "stage": "CS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2025_15",
+            "name": "Ditwah",
+            "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+            "latitude": 10.4,
+            "longitude": 80.6,
+            "stage": "CS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2025_15",
+          "name": "Ditwah",
+          "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+          "latitude": 10.4,
+          "longitude": 80.6,
+          "stage": "CS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2025_15 (Ditwah) at 2025-11-29 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 91826435
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0014% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1007.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0014,
+              "fill_count": 141,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 306.0,
+              "max": 968.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 369.0,
+              "max": 948.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 21.0,
+              "max": 600.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 803.0,
+              "max": 1000.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2025-11-29 11:45:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2025-11-29 11:45:00 UTC",
+            "cf_time_utc": "2025-11-29 11:45:00 UTC",
+            "scan_start": "29-NOV-2025T11:45:38",
+            "scan_end": "29-NOV-2025T12:12:32"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.9 minutes (11:45:38 to 12:12:32 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2025-11-29 11:45:00 UTC",
+            "scan_start_utc": "2025-11-29 11:45:38 UTC",
+            "scan_end_utc": "2025-11-29 12:12:32 UTC",
+            "scan_duration_minutes": 26.9
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2025_15 (Ditwah) at 2025-11-29 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2025_15",
+            "name": "Ditwah",
+            "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+            "latitude": 10.4,
+            "longitude": 80.6,
+            "stage": "CS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around Ditwah (2025_15) at (10.4\u00b0N, 80.6\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 1027,
+            "y_stop": 1592,
+            "x_start": 1409,
+            "x_stop": 1965,
+            "height_px": 565,
+            "width_px": 556
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2025_15",
+        "name": "Ditwah",
+        "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+        "target_timestamp_utc": "2025-11-29 11:45:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 10.4,
+        "longitude": 80.6,
+        "imd_grade": "CS",
+        "wind_kmh": 74.08,
+        "pressure_hpa": 1000.0,
+        "candidate_matches": [],
+        "detail": "Matched 2025_15 at 2025-11-29 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 10.4,
+          "lon": 80.6
+        },
+        "nearest_pixel_center": {
+          "row": 1314,
+          "col": 1686,
+          "pixel_lat": 10.39867,
+          "pixel_lon": 80.58804
+        },
+        "requested_bbox_deg": {
+          "lat_min": 0.40000000000000036,
+          "lat_max": 20.4,
+          "lon_min": 70.6,
+          "lon_max": 90.6
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 0.4342,
+          "lat_max": 20.39117,
+          "lon_min": 70.63378,
+          "lon_max": 90.57824
+        },
+        "pixel_slices": {
+          "y_start": 1027,
+          "y_stop": 1592,
+          "x_start": 1409,
+          "x_stop": 1965,
+          "height_px": 565,
+          "width_px": 556
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 794.0,
+            "max_valid": 997.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314138,
+            "total_pixels": 314140,
+            "valid_pct": 99.9994,
+            "min_valid": 1.0,
+            "max_valid": 199.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 457.0,
+            "max_valid": 917.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 483.0,
+            "max_valid": 912.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 25.0,
+            "max_valid": 294.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 837.0,
+            "max_valid": 985.0
+          }
+        }
+      }
+    },
+    {
+      "overall_status": "WARNING",
+      "file_info": {
+        "filename": "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5",
+        "path": "data/raw/mosdac/phase3b_pilot/3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5",
+        "size_bytes": 90391275,
+        "size_mb": 86.204,
+        "hdf5_driver": "windows",
+        "hdf5_libver": "('earliest', 'v200')"
+      },
+      "verified_metadata": {
+        "satellite_name": "INSAT-3DR",
+        "sensor_name": "IMAGER",
+        "sensor_id": "IMG",
+        "processing_level": "L1C",
+        "product_type": "SECTOR",
+        "imaging_mode": "FULL FRAME",
+        "acquisition_date_raw": "29NOV2025",
+        "acquisition_time_gmt_raw": "1215",
+        "acquisition_start_time": "29-NOV-2025T12:15:39",
+        "acquisition_end_time": "29-NOV-2025T12:42:32",
+        "observation_date_utc": "2025-11-29",
+        "observation_time_utc": "12:15:00",
+        "cf_time_dataset": {
+          "present": true,
+          "raw_values": [
+            13628895.0
+          ],
+          "units": "minutes since 2000-01-01 00:00:00",
+          "parsed_utc": [
+            "2025-11-29 12:15:00 UTC"
+          ]
+        },
+        "unique_id": "3RIMG_29NOV2025_1215_SGP",
+        "title": "3RIMG_29NOV2025_1215_SGP_L1C",
+        "hdf_product_file_name_attr": "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5",
+        "product_creation_time": "2025-11-29T18:22:07",
+        "software_version": "1.0",
+        "radiometric_calibration_type": "LAB CALIBRATED",
+        "datum": "WGS84",
+        "ellipsoid": "WGS84",
+        "conventions": "CF-1.6",
+        "institute": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "ground_station": "BES,SAC/ISRO,Ahmedabad,INDIA.",
+        "coverage_bounds_root_attrs": {
+          "lower_latitude": -50.0,
+          "upper_latitude": 50.0,
+          "left_longitude": 20.0,
+          "right_longitude": 130.0
+        }
+      },
+      "inferred_metadata": {
+        "filename_tokens": {
+          "sat_prefix": "3RIMG",
+          "date": "29NOV2025",
+          "time": "1215",
+          "level": "L1C",
+          "product_type": "SGP",
+          "version": "V01R00",
+          "bands": null,
+          "filename_pattern_matched": true,
+          "filename": "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5"
+        },
+        "mosdac_product_identifier": "3RIMG_L1C_SECTOR",
+        "product_version_from_filename": "V01R00",
+        "band_subset_tag_from_filename": null,
+        "note": "Product version (V01R00) and band subset tag (B346) come from the downloaded filename; spectral channel identities are verified from HDF5 datasets."
+      },
+      "scan_timing": {
+        "nominal_observation_utc": "2025-11-29 12:15:00 UTC",
+        "scan_start_raw": "29-NOV-2025T12:15:39",
+        "scan_end_raw": "29-NOV-2025T12:42:32",
+        "scan_start_utc": "2025-11-29 12:15:39 UTC",
+        "scan_end_utc": "2025-11-29 12:42:32 UTC",
+        "scan_duration_seconds": 1613.0,
+        "scan_duration_minutes": 26.88,
+        "nominal_matching_rule": "\u00b130 minutes against nominal observation timestamp",
+        "spatial_temporal_note": "Physical sector scan spans 26.88 minutes (12:15:39 to 12:42:32 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis."
+      },
+      "manifest_match": {
+        "match_status": "MATCHED",
+        "matched_target": {
+          "cyclone_id": "2025_15",
+          "name": "Ditwah",
+          "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+          "latitude": 10.4,
+          "longitude": 80.6,
+          "stage": "CS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "candidate_matches": [
+          {
+            "cyclone_id": "2025_15",
+            "name": "Ditwah",
+            "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+            "latitude": 10.4,
+            "longitude": 80.6,
+            "stage": "CS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+          }
+        ],
+        "nearest_manifest_target": {
+          "cyclone_id": "2025_15",
+          "name": "Ditwah",
+          "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+          "latitude": 10.4,
+          "longitude": 80.6,
+          "stage": "CS",
+          "time_difference_minutes": 15.0,
+          "tolerance_minutes": 30.0,
+          "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+        },
+        "detail": "Matched to 2025_15 (Ditwah) at 2025-11-29 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min)."
+      },
+      "checks": [
+        {
+          "check": "hdf5_readability",
+          "status": "PASS",
+          "detail": "File opened cleanly in read-only mode via h5py.",
+          "metrics": {
+            "size_bytes": 90391275
+          }
+        },
+        {
+          "check": "channel_availability",
+          "status": "PASS",
+          "detail": "All standard channels present: ['IMG_MIR', 'IMG_SWIR', 'IMG_TIR1', 'IMG_TIR2', 'IMG_VIS', 'IMG_WV']",
+          "metrics": {}
+        },
+        {
+          "check": "array_dimensions",
+          "status": "PASS",
+          "detail": "All spectral channels share uniform 3D grid shape [1, 3207, 3062].",
+          "metrics": {}
+        },
+        {
+          "check": "missing_and_invalid_values",
+          "status": "WARNING",
+          "detail": "Minor fill-value masking detected (max 0.0009% across channels, 0 NaNs, 0 Infs).",
+          "metrics": {
+            "IMG_MIR": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 0.0,
+              "max": 1007.0
+            },
+            "IMG_SWIR": {
+              "missing_pct": 0.0009,
+              "fill_count": 92,
+              "nan_count": 0,
+              "min": 1.0,
+              "max": 1023.0
+            },
+            "IMG_TIR1": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 318.0,
+              "max": 966.0
+            },
+            "IMG_TIR2": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 378.0,
+              "max": 947.0
+            },
+            "IMG_VIS": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 16.0,
+              "max": 945.0
+            },
+            "IMG_WV": {
+              "missing_pct": 0.0,
+              "fill_count": 0,
+              "nan_count": 0,
+              "min": 803.0,
+              "max": 999.0
+            }
+          }
+        },
+        {
+          "check": "geolocation_availability",
+          "status": "WARNING",
+          "detail": "Explicit 2D latitude/longitude arrays are absent, but CF-1.6 Mercator projection metadata (X, Y, Projection_Information) is complete and matches declared sector corners within 0.0 deg.",
+          "metrics": {
+            "has_explicit_latlon": false,
+            "derivable_from_projection": true,
+            "max_corner_discrepancy_deg": 0.0
+          }
+        },
+        {
+          "check": "timestamp_consistency",
+          "status": "PASS",
+          "detail": "Filename, root attributes, and CF time dataset all agree on nominal 2025-11-29 12:15:00 UTC.",
+          "metrics": {
+            "nominal_utc": "2025-11-29 12:15:00 UTC",
+            "cf_time_utc": "2025-11-29 12:15:00 UTC",
+            "scan_start": "29-NOV-2025T12:15:39",
+            "scan_end": "29-NOV-2025T12:42:32"
+          }
+        },
+        {
+          "check": "scan_duration_documentation",
+          "status": "PASS",
+          "detail": "Physical sector scan spans 26.88 minutes (12:15:39 to 12:42:32 UTC). Nominal timestamp matching (\u00b130 min) is preserved; pixel-level scan time offset by latitude should be accounted for in future spatial-temporal analysis.",
+          "metrics": {
+            "nominal_observation_utc": "2025-11-29 12:15:00 UTC",
+            "scan_start_utc": "2025-11-29 12:15:39 UTC",
+            "scan_end_utc": "2025-11-29 12:42:32 UTC",
+            "scan_duration_minutes": 26.88
+          }
+        },
+        {
+          "check": "metadata_completeness",
+          "status": "PASS",
+          "detail": "All core satellite, sensor, product, timing, calibration, and ellipsoid metadata present.",
+          "metrics": {}
+        },
+        {
+          "check": "manifest_cyclone_match",
+          "status": "PASS",
+          "detail": "Matched to 2025_15 (Ditwah) at 2025-11-29 12:00:00 UTC (offset 15.0 min <= \u00b130.0 min).",
+          "metrics": {
+            "cyclone_id": "2025_15",
+            "name": "Ditwah",
+            "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+            "latitude": 10.4,
+            "longitude": 80.6,
+            "stage": "CS",
+            "time_difference_minutes": 15.0,
+            "tolerance_minutes": 30.0,
+            "expected_filename_pattern": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5"
+          }
+        },
+        {
+          "check": "storm_crop_readiness",
+          "status": "PASS",
+          "detail": "20\u00b0x20\u00b0 crop feasible around Ditwah (2025_15) at (10.4\u00b0N, 80.6\u00b0E), time diff=15.0 min.",
+          "metrics": {
+            "y_start": 1027,
+            "y_stop": 1592,
+            "x_start": 1409,
+            "x_stop": 1965,
+            "height_px": 565,
+            "width_px": 556
+          }
+        }
+      ],
+      "imd_match": {
+        "match_status": "MATCHED",
+        "cyclone_id": "2025_15",
+        "name": "Ditwah",
+        "imd_timestamp_utc": "2025-11-29 12:00:00 UTC",
+        "target_timestamp_utc": "2025-11-29 12:15:00 UTC",
+        "time_difference_minutes": 15.0,
+        "tolerance_minutes": 30,
+        "within_tolerance": true,
+        "latitude": 10.4,
+        "longitude": 80.6,
+        "imd_grade": "CS",
+        "wind_kmh": 74.08,
+        "pressure_hpa": 1000.0,
+        "candidate_matches": [],
+        "detail": "Matched 2025_15 at 2025-11-29 12:00:00 UTC (diff=15.00 min <= \u00b130 min)."
+      },
+      "crop_readiness": {
+        "crop_feasible": true,
+        "window_deg": 20.0,
+        "storm_center_imd": {
+          "lat": 10.4,
+          "lon": 80.6
+        },
+        "nearest_pixel_center": {
+          "row": 1314,
+          "col": 1686,
+          "pixel_lat": 10.39867,
+          "pixel_lon": 80.58804
+        },
+        "requested_bbox_deg": {
+          "lat_min": 0.40000000000000036,
+          "lat_max": 20.4,
+          "lon_min": 70.6,
+          "lon_max": 90.6
+        },
+        "actual_crop_bbox_deg": {
+          "lat_min": 0.4342,
+          "lat_max": 20.39117,
+          "lon_min": 70.63378,
+          "lon_max": 90.57824
+        },
+        "pixel_slices": {
+          "y_start": 1027,
+          "y_stop": 1592,
+          "x_start": 1409,
+          "x_stop": 1965,
+          "height_px": 565,
+          "width_px": 556
+        },
+        "channel_crop_checks": {
+          "IMG_MIR": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 796.0,
+            "max_valid": 997.0
+          },
+          "IMG_SWIR": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 1.0,
+            "max_valid": 153.0
+          },
+          "IMG_TIR1": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 463.0,
+            "max_valid": 918.0
+          },
+          "IMG_TIR2": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 489.0,
+            "max_valid": 914.0
+          },
+          "IMG_VIS": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 24.0,
+            "max_valid": 262.0
+          },
+          "IMG_WV": {
+            "crop_shape": [
+              565,
+              556
+            ],
+            "valid_pixels": 314140,
+            "total_pixels": 314140,
+            "valid_pct": 100.0,
+            "min_valid": 838.0,
+            "max_valid": 990.0
+          }
+        }
+      }
+    }
+  ]
+}

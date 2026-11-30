@@ -1,0 +1,292 @@
+{
+  "generated_at_utc": "2026-11-28 16:17:32 UTC",
+  "phase3b1_summary": {
+    "total_calibration_checks": 36,
+    "calibration_passed": 36,
+    "max_abs_diff_k": 0.0,
+    "double_calibration_any": false,
+    "total_geolocation_checks": 12,
+    "geolocation_passed": 12,
+    "max_corner_discrepancy_deg": 0.0,
+    "max_viz_center_diff_km": 0.0,
+    "temporal_separation_all_ok": true
+  },
+  "temporal_separation_pairs": [
+    {
+      "cyclone_id": "2024_09",
+      "unique_candidates_preserved": true,
+      "candidates": [
+        {
+          "queue_id": "P3B1_05",
+          "granule_role": "earlier_minus15",
+          "signed_offset_minutes": -15.0,
+          "actual_filename": "3RIMG_13OCT2024_1145_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2024-10-13 11:45:00 UTC",
+          "scan_start_utc": "2024-10-13 11:45:33 UTC",
+          "scan_end_utc": "2024-10-13 12:12:27 UTC",
+          "scan_duration_minutes": 26.9,
+          "timing_semantics": "Scan window brackets T0 (T0 - ~14.4m to T0 + ~12.5m; NOT strictly pre-T0)"
+        },
+        {
+          "queue_id": "P3B1_06",
+          "granule_role": "later_plus15",
+          "signed_offset_minutes": 15.0,
+          "actual_filename": "3RIMG_13OCT2024_1215_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2024-10-13 12:15:00 UTC",
+          "scan_start_utc": "2024-10-13 12:15:33 UTC",
+          "scan_end_utc": "2024-10-13 12:42:27 UTC",
+          "scan_duration_minutes": 26.9,
+          "timing_semantics": "Scan window occurs post-T0 (T0 + ~15.6m to T0 + ~42.5m)"
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2024_11",
+      "unique_candidates_preserved": true,
+      "candidates": [
+        {
+          "queue_id": "P3B1_07",
+          "granule_role": "earlier_minus15",
+          "signed_offset_minutes": -15.0,
+          "actual_filename": "3RIMG_23OCT2024_2345_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2024-10-23 23:45:00 UTC",
+          "scan_start_utc": "2024-10-23 23:45:33 UTC",
+          "scan_end_utc": "2024-10-24 00:12:27 UTC",
+          "scan_duration_minutes": 26.9,
+          "timing_semantics": "Scan window brackets T0 (T0 - ~14.4m to T0 + ~12.5m; NOT strictly pre-T0)"
+        },
+        {
+          "queue_id": "P3B1_08",
+          "granule_role": "later_plus15",
+          "signed_offset_minutes": 15.0,
+          "actual_filename": "3RIMG_24OCT2024_0015_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2024-10-24 00:15:00 UTC",
+          "scan_start_utc": "2024-10-24 00:15:33 UTC",
+          "scan_end_utc": "2024-10-24 00:42:26 UTC",
+          "scan_duration_minutes": 26.88,
+          "timing_semantics": "Scan window occurs post-T0 (T0 + ~15.6m to T0 + ~42.5m)"
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2025_12",
+      "unique_candidates_preserved": true,
+      "candidates": [
+        {
+          "queue_id": "P3B1_09",
+          "granule_role": "earlier_minus15",
+          "signed_offset_minutes": -15.0,
+          "actual_filename": "3RIMG_26OCT2025_1145_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2025-10-26 11:45:00 UTC",
+          "scan_start_utc": "2025-10-26 11:45:36 UTC",
+          "scan_end_utc": "2025-10-26 12:12:30 UTC",
+          "scan_duration_minutes": 26.9,
+          "timing_semantics": "Scan window brackets T0 (T0 - ~14.4m to T0 + ~12.5m; NOT strictly pre-T0)"
+        },
+        {
+          "queue_id": "P3B1_10",
+          "granule_role": "later_plus15",
+          "signed_offset_minutes": 15.0,
+          "actual_filename": "3RIMG_26OCT2025_1215_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2025-10-26 12:15:00 UTC",
+          "scan_start_utc": "2025-10-26 12:15:36 UTC",
+          "scan_end_utc": "2025-10-26 12:42:29 UTC",
+          "scan_duration_minutes": 26.88,
+          "timing_semantics": "Scan window occurs post-T0 (T0 + ~15.6m to T0 + ~42.5m)"
+        }
+      ]
+    },
+    {
+      "cyclone_id": "2025_15",
+      "unique_candidates_preserved": true,
+      "candidates": [
+        {
+          "queue_id": "P3B1_11",
+          "granule_role": "earlier_minus15",
+          "signed_offset_minutes": -15.0,
+          "actual_filename": "3RIMG_29NOV2025_1145_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2025-11-29 11:45:00 UTC",
+          "scan_start_utc": "2025-11-29 11:45:38 UTC",
+          "scan_end_utc": "2025-11-29 12:12:32 UTC",
+          "scan_duration_minutes": 26.9,
+          "timing_semantics": "Scan window brackets T0 (T0 - ~14.4m to T0 + ~12.5m; NOT strictly pre-T0)"
+        },
+        {
+          "queue_id": "P3B1_12",
+          "granule_role": "later_plus15",
+          "signed_offset_minutes": 15.0,
+          "actual_filename": "3RIMG_29NOV2025_1215_L1C_SGP_V01R00.h5",
+          "verified_nominal_utc": "2025-11-29 12:15:00 UTC",
+          "scan_start_utc": "2025-11-29 12:15:39 UTC",
+          "scan_end_utc": "2025-11-29 12:42:32 UTC",
+          "scan_duration_minutes": 26.88,
+          "timing_semantics": "Scan window occurs post-T0 (T0 + ~15.6m to T0 + ~42.5m)"
+        }
+      ]
+    }
+  ],
+  "original_pilot_hdf5_integrity": [
+    {
+      "filename": "3DIMG_06JUN2023_0000_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 61877118,
+      "actual_size_bytes": 61877118,
+      "sha256": "5f0ee4f28d06592b6e4660c42820eb41c70b9235a904abea3d4bb3b642781a0a",
+      "mtime_utc": "2026-11-24 14:30:05 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3DIMG_11JUN2023_0000_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 61441732,
+      "actual_size_bytes": 61441732,
+      "sha256": "2b6a0540ba19b261ea3607e7df2440bb0fb8b2667bcf92935f977f658b5030d8",
+      "mtime_utc": "2026-11-25 20:28:20 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3DIMG_12JUN2023_0300_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 66900871,
+      "actual_size_bytes": 66900871,
+      "sha256": "c5416f56cc12bbce13f2ab8324939d788d264d2ee2f8751a57c594c16bd193ee",
+      "mtime_utc": "2026-11-25 20:50:59 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3DIMG_19JUN2023_0000_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 61768593,
+      "actual_size_bytes": 61768593,
+      "sha256": "caf0b8f74ff4bc0c65ee69b5ba33d1a9d9ca3b19e5b5ca2c164cdb382bedf6ec",
+      "mtime_utc": "2026-11-25 20:51:08 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3RIMG_29MAY2025_0015_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 61708237,
+      "actual_size_bytes": 61708237,
+      "sha256": "ee472943d5f52fc6a823bad67fc26550de119c2d26d5ee0660b18680a941778b",
+      "mtime_utc": "2026-11-25 20:51:07 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3RIMG_29MAY2025_0315_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 66766866,
+      "actual_size_bytes": 66766866,
+      "sha256": "dadaffacae950b6936567f7f31d7196f3b9a2760a45a612f005eb1ba14b934de",
+      "mtime_utc": "2026-11-25 20:59:54 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3RIMG_29MAY2025_1815_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 60352185,
+      "actual_size_bytes": 60352185,
+      "sha256": "77e25e1eb5c96033068451082abf90bdc14a0aedb8fd9b76d1ab9604bb9b5572",
+      "mtime_utc": "2026-11-25 21:00:07 UTC",
+      "status": "PASS"
+    },
+    {
+      "filename": "3RIMG_30MAY2025_0615_L1C_SGP_V01R00_B346.h5",
+      "baseline_source": "reports/mosdac/mosdac_file_inventory.csv (File_size_bytes; no pre-existing HDF5 SHA-256 baseline stored)",
+      "expected_size_bytes": 70936103,
+      "actual_size_bytes": 70936103,
+      "sha256": "4ed79b5e6d29e060aea22310e945d0069fbd8d466db2972ab101a26d234247d4",
+      "mtime_utc": "2026-11-25 20:59:58 UTC",
+      "status": "PASS"
+    }
+  ],
+  "original_pilot_npz_integrity": [
+    {
+      "filename": "2023_03_20230606_000000_INSAT3D_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "84940e82810183aa",
+      "actual_sha256_prefix16": "84940e82810183aa",
+      "actual_sha256_full": "84940e82810183aa77effb387e1a4b675397fe713e1c26c87d2aada7247ff883",
+      "actual_size_bytes": 941475,
+      "status": "PASS"
+    },
+    {
+      "filename": "2023_03_20230611_000000_INSAT3D_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "cb859548e6e8a6cf",
+      "actual_sha256_prefix16": "cb859548e6e8a6cf",
+      "actual_sha256_full": "cb859548e6e8a6cffc17ba6db7bfe8bde61f5335fd2493d2640e0da983feaa9e",
+      "actual_size_bytes": 975463,
+      "status": "PASS"
+    },
+    {
+      "filename": "2023_03_20230612_030000_INSAT3D_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "d3e9f393a59ef8d3",
+      "actual_sha256_prefix16": "d3e9f393a59ef8d3",
+      "actual_sha256_full": "d3e9f393a59ef8d3b79aab7b0408068390d322913f0ac0c9e6b97a18d62e8ee4",
+      "actual_size_bytes": 925753,
+      "status": "PASS"
+    },
+    {
+      "filename": "2023_03_20230619_000000_INSAT3D_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "575b2352f82f4895",
+      "actual_sha256_prefix16": "575b2352f82f4895",
+      "actual_sha256_full": "575b2352f82f4895fc594018dff5b7ae6158d6e3cd20084a734584b9e8d6404d",
+      "actual_size_bytes": 1007055,
+      "status": "PASS"
+    },
+    {
+      "filename": "2025_02_20250529_001500_INSAT3DR_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "74aee436aa4c0924",
+      "actual_sha256_prefix16": "74aee436aa4c0924",
+      "actual_sha256_full": "74aee436aa4c09246e8e76bd13730b18ee7b5f26b455219c09d4821f71a8e28e",
+      "actual_size_bytes": 1033307,
+      "status": "PASS"
+    },
+    {
+      "filename": "2025_02_20250529_031500_INSAT3DR_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "bd5c5ee17c9eda0d",
+      "actual_sha256_prefix16": "bd5c5ee17c9eda0d",
+      "actual_sha256_full": "bd5c5ee17c9eda0d1189b77d3d2ae710f35c120d37824a379acbb5ff0d1370c4",
+      "actual_size_bytes": 1089415,
+      "status": "PASS"
+    },
+    {
+      "filename": "2025_02_20250529_181500_INSAT3DR_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "f870365544592822",
+      "actual_sha256_prefix16": "f870365544592822",
+      "actual_sha256_full": "f87036554459282287b2abc76cb3ba33f739bf7bd5db5f53d6a6ac6e0174aea4",
+      "actual_size_bytes": 1077784,
+      "status": "PASS"
+    },
+    {
+      "filename": "2025_02_20250530_061500_INSAT3DR_20x20.npz",
+      "baseline_source": "tests/test_full_manifest.py (EXPECTED_PILOT_NPZ_SHA16)",
+      "expected_sha256_prefix16": "15268a697bfded75",
+      "actual_sha256_prefix16": "15268a697bfded75",
+      "actual_sha256_full": "15268a697bfded759c4a3abd7feb25528f7c9c1d7bea142cbea0e9c9cc0d3802",
+      "actual_size_bytes": 1156254,
+      "status": "PASS"
+    }
+  ],
+  "boundary_and_warning_audit": {
+    "phase3b1_hdf5_validation_counts": {
+      "PASS": 0,
+      "WARNING": 12,
+      "FAIL": 0
+    },
+    "warnings_preserved_honestly": true,
+    "warning_reasons": [
+      "geolocation_availability(WARNING): CF-1.6 derived WGS84 Mercator coordinates (0.0 deg corner discrepancy; explicit 2D lat/lon grids absent in MOSDAC L1C SGP)",
+      "missing_and_invalid_values(WARNING): minor sector-edge fill-pixel masking <= 1% (0 NaNs, 0 Infs)"
+    ],
+    "michaung_included": false,
+    "remaining_815_targets_downloaded": false,
+    "original_8_pilot_hdf5_all_pass": true,
+    "original_8_pilot_npz_all_pass": true
+  }
+}
