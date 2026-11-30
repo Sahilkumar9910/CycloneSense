@@ -1,6 +1,0 @@
-,pred_D,pred_DD,pred_CS,pred_SCS,pred_VSCS+
-true_D,3,5,1,0,0
-true_DD,5,0,1,1,0
-true_CS,3,0,1,1,2
-true_SCS,0,0,1,4,2
-true_VSCS+,0,0,1,4,7

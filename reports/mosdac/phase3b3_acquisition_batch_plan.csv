@@ -1,6 +1,0 @@
-acquisition_batch,unique_imd_targets,unique_cyclones,insat3d_targets,insat3dr_targets,policy_a_granules,policy_c_granules,est_mdapi_policy_a_gib,est_mdapi_policy_c_gib,est_mdapi_policy_a_gb,est_mdapi_policy_c_gb,targets_D,targets_DD,targets_CS,targets_SCS,targets_VSCS,targets_ESCS_plus
-BATCH_1_REPRESENTATIVE,23,17,13,10,23,33,1.896,2.742,2.035,2.944,7,4,5,3,2,2
-BATCH_2_MISSING_AND_RARE_CLASSES,377,24,361,16,377,393,30.492,31.846,32.741,34.195,0,121,0,53,124,79
-BATCH_3_SEQUENTIAL_FORECASTING,352,33,256,96,352,448,28.788,36.913,30.911,39.635,169,0,183,0,0,0
-BATCH_4_REMAINING_ELIGIBLE,55,34,42,13,55,68,4.49,5.591,4.821,6.003,50,0,5,0,0,0
-EXCLUDED_AMBIGUOUS,2,1,2,0,0,0,0.0,0.0,0.0,0.0,1,1,0,0,0,0

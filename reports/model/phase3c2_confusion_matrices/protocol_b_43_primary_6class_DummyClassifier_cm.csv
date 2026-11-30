@@ -1,7 +1,0 @@
-,pred_D,pred_DD,pred_CS,pred_SCS,pred_VSCS,pred_ESCS+
-true_D,9,0,0,0,0,0
-true_DD,7,0,0,0,0,0
-true_CS,7,0,0,0,0,0
-true_SCS,7,0,0,0,0,0
-true_VSCS,8,0,0,0,0,0
-true_ESCS+,5,0,0,0,0,0

@@ -1,3 +1,7 @@
+# ── Research reports & internal docs (not needed for deployment) ─────────────
+reports/
+docs/
+
 # ── Virtual environment & agent tooling ─────────────────────────────────────
 .venv/
 .agents/
