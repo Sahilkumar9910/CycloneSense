@@ -1,0 +1,140 @@
+{
+  "data_scope": "DEMO_SIMULATED_DATA",
+  "label": "DEMO \u2014 SIMULATED DATA",
+  "class_order": [
+    "D",
+    "DD",
+    "CS",
+    "SCS",
+    "VSCS",
+    "ESCS+"
+  ],
+  "predictions": [
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2016_05_20160816_000000_bt_row_4572",
+      "cyclone_id": "2016_05",
+      "cyclone_name": "UNKNOWN",
+      "timestamp_utc": "2016-08-16 00:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2016_05_20160816_000000_bt_row_4572/imagery.png",
+      "illustrative_actual_class": "D",
+      "illustrative_predicted_class": "D",
+      "synthetic_scores": {
+        "D": 0.74,
+        "DD": 0.16,
+        "CS": 0.06,
+        "SCS": 0.02,
+        "VSCS": 0.01,
+        "ESCS+": 0.01
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    },
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2016_01_20160518_060000_bt_row_4514",
+      "cyclone_id": "2016_01",
+      "cyclone_name": "ROANU",
+      "timestamp_utc": "2016-05-18 06:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2016_01_20160518_060000_bt_row_4514/imagery.png",
+      "illustrative_actual_class": "DD",
+      "illustrative_predicted_class": "DD",
+      "synthetic_scores": {
+        "D": 0.12,
+        "DD": 0.71,
+        "CS": 0.11,
+        "SCS": 0.04,
+        "VSCS": 0.01,
+        "ESCS+": 0.01
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    },
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2016_01_20160519_000000_bt_row_4517",
+      "cyclone_id": "2016_01",
+      "cyclone_name": "ROANU",
+      "timestamp_utc": "2016-05-19 00:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2016_01_20160519_000000_bt_row_4517/imagery.png",
+      "illustrative_actual_class": "CS",
+      "illustrative_predicted_class": "CS",
+      "synthetic_scores": {
+        "D": 0.03,
+        "DD": 0.11,
+        "CS": 0.73,
+        "SCS": 0.09,
+        "VSCS": 0.03,
+        "ESCS+": 0.01
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    },
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2018_12_20181009_210000_bt_row_5063",
+      "cyclone_id": "2018_12",
+      "cyclone_name": "TITLI",
+      "timestamp_utc": "2018-10-09 21:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2018_12_20181009_210000_bt_row_5063/imagery.png",
+      "illustrative_actual_class": "SCS",
+      "illustrative_predicted_class": "SCS",
+      "synthetic_scores": {
+        "D": 0.01,
+        "DD": 0.03,
+        "CS": 0.1,
+        "SCS": 0.74,
+        "VSCS": 0.09,
+        "ESCS+": 0.03
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    },
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2018_12_20181010_210000_bt_row_5071",
+      "cyclone_id": "2018_12",
+      "cyclone_name": "TITLI",
+      "timestamp_utc": "2018-10-10 21:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2018_12_20181010_210000_bt_row_5071/imagery.png",
+      "illustrative_actual_class": "VSCS",
+      "illustrative_predicted_class": "VSCS",
+      "synthetic_scores": {
+        "D": 0.01,
+        "DD": 0.01,
+        "CS": 0.03,
+        "SCS": 0.11,
+        "VSCS": 0.73,
+        "ESCS+": 0.11
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    },
+    {
+      "data_scope": "DEMO_SIMULATED_DATA",
+      "label": "DEMO \u2014 SIMULATED DATA",
+      "observation_id": "CYC_2019_02_20190501_060000_bt_row_5240",
+      "cyclone_id": "2019_02",
+      "cyclone_name": "Fani",
+      "timestamp_utc": "2019-05-01 06:00:00 UTC",
+      "satellite": "INSAT-3D",
+      "imagery_url": "/api/v2/observation/CYC_2019_02_20190501_060000_bt_row_5240/imagery.png",
+      "illustrative_actual_class": "ESCS+",
+      "illustrative_predicted_class": "ESCS+",
+      "synthetic_scores": {
+        "D": 0.01,
+        "DD": 0.01,
+        "CS": 0.01,
+        "SCS": 0.04,
+        "VSCS": 0.14,
+        "ESCS+": 0.79
+      },
+      "model_status": "DEMO \u2014 SIMULATED DATA (Illustrative Example)"
+    }
+  ]
+}

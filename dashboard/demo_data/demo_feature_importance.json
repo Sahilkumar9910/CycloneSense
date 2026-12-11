@@ -1,0 +1,46 @@
+{
+  "data_scope": "DEMO_SIMULATED_DATA",
+  "label": "DEMO \u2014 SIMULATED DATA",
+  "features": [
+    {
+      "feature": "tir1_radial_contrast_outer_minus_core_k",
+      "importance": 0.142,
+      "group": "Eye & Eyewall Geometry"
+    },
+    {
+      "feature": "diff_wv_minus_tir1_core_r2_mean_k",
+      "importance": 0.118,
+      "group": "Multi-Channel Relationships"
+    },
+    {
+      "feature": "tir1_cold200_largest_comp_frac",
+      "importance": 0.096,
+      "group": "Cloud-Top Distribution"
+    },
+    {
+      "feature": "physical_tir1_grad_mag_core_r2_mean_k_per_km",
+      "importance": 0.084,
+      "group": "Physical Gradient & Variance"
+    },
+    {
+      "feature": "wv_core_r3_quadrant_asymmetry_k",
+      "importance": 0.071,
+      "group": "Spatial Texture"
+    },
+    {
+      "feature": "tir1_eye_minus_eyewall_k",
+      "importance": 0.065,
+      "group": "Eye & Eyewall Geometry"
+    },
+    {
+      "feature": "diff_tir1_minus_tir2_core_r2_mean_k",
+      "importance": 0.058,
+      "group": "Multi-Channel Relationships"
+    },
+    {
+      "feature": "wv_core_r2_mean_k",
+      "importance": 0.049,
+      "group": "Eye & Eyewall Geometry"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CycloneSense — INSAT-3D/3DR Tropical Cyclone Intensity Research Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='8.5' cy='9' r='3.5' fill='%232563EB'/%3E%3Ccircle cx='16' cy='8' r='2.5' fill='%233B82F6'/%3E%3Ccircle cx='12' cy='16' r='3.2' fill='%23111827'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-frame">
+    <div class="app-shell" id="appShell">
+      <!-- Left Fixed Sidebar (~300px) -->
+      <aside class="sidebar" id="sidebar" aria-label="Sidebar Navigation">
+        <div class="sidebar-top">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="8" cy="14" r="3.6" fill="#2563EB"/>
+                <circle cx="13.5" cy="7.5" r="3.2" fill="#3B82F6"/>
+                <circle cx="17" cy="14.5" r="2.6" fill="#60A5FA"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">CycloneSense<sup class="brand-sup">&reg;</sup></span>
+              <span class="brand-sub">INSAT-3D/3DR Bench</span>
+            </div>
+          </div>
+          <button class="sidebar-collapse-btn" id="sidebarCollapseBtn" type="button" title="Toggle sidebar" aria-label="Toggle sidebar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="3"/>
+              <path d="M9 4v16"/>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="side-nav" id="navList" aria-label="Primary Navigation">
+          <button class="nav-btn active" data-module="overview" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+            </span>
+            <span class="nav-label">1. Overview</span>
+            <span class="nav-kbd">#1</span>
+          </button>
+
+          <button class="nav-btn" data-module="explorer" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M3 12h18"/></svg>
+            </span>
+            <span class="nav-label">2. Satellite Explorer</span>
+            <span class="nav-kbd">#2</span>
+          </button>
+
+          <button class="nav-btn" data-module="inference" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <span class="nav-label">3. Intensity Classification</span>
+            <span class="nav-kbd">#3</span>
+          </button>
+
+          <button class="nav-btn" data-module="comparison" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7" rx="1"/><rect x="12" y="6" width="3" height="11" rx="1"/><rect x="17" y="13" width="3" height="4" rx="1"/></svg>
+            </span>
+            <span class="nav-label">4. Model Comparison</span>
+            <span class="nav-kbd">#4</span>
+          </button>
+
+          <button class="nav-btn" data-module="explainability" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/></svg>
+            </span>
+            <span class="nav-label">5. Explainability</span>
+            <span class="nav-kbd">#5</span>
+          </button>
+
+          <button class="nav-btn" data-module="dataset" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+            </span>
+            <span class="nav-label">6. Dataset Explorer</span>
+            <span class="nav-kbd">#6</span>
+          </button>
+
+          <button class="nav-btn" data-module="limitations" type="button">
+            <span class="nav-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+            </span>
+            <span class="nav-label">7. Research Limitations</span>
+            <span class="nav-kbd">#7</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-label">RESEARCH TRACKS</div>
+          <button class="side-link-item" type="button" data-jump="comparison">
+            <span class="track-dot blue"></span>
+            <span class="nav-label">Grouped Cross-Validation</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="inference-demo">
+            <span class="track-dot amber"></span>
+            <span class="nav-label">Classification Demonstration</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="inference-upload">
+            <span class="track-dot emerald"></span>
+            <span class="nav-label">External Satellite Input</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="comparison-protoa">
+            <span class="track-dot rose"></span>
+            <span class="nav-label">Historical Benchmark</span>
+          </button>
+          <button class="side-link-item" type="button" data-jump="limitations">
+            <span class="track-dot cyan"></span>
+            <span class="nav-label">Data Provenance &amp; Calibration</span>
+          </button>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="status-pill">
+            <span class="status-dot" id="healthDot"></span>
+            <span id="healthStatusText">Connecting...</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Workspace -->
+      <div class="main-area">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="mobile-menu-btn" id="mobileNavOpen" type="button" aria-label="Open menu">&#9776;</button>
+            <h2 class="topbar-title" id="headerActiveTitle">Overview</h2>
+            <div class="seg-tabs" role="tablist" aria-label="Quick view switcher">
+              <button class="htab" data-jump="comparison-protoa" type="button">Historical</button>
+              <button class="htab active" data-jump="comparison" type="button">Grouped CV</button>
+              <button class="htab" data-jump="explorer" type="button">Imagery</button>
+            </div>
+          </div>
+          <div class="topbar-right">
+            <button class="icon-circle-btn" id="btnHeaderInfo" type="button" title="Research Limitations &amp; Scope" aria-label="Research Limitations">?</button>
+            <button class="btn-outline" id="btnQuickDemo" type="button">+ Run Demo</button>
+            <button class="btn-dark" id="btnQuickUpload" type="button">Classify .NPZ</button>
+          </div>
+        </header>
+
+        <main class="content-wrap">
+          <section class="module active" id="mod-overview">
+            <div id="overviewContent" class="module-body">
+              <div class="loading-box">Loading CycloneSense overview...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-explorer">
+            <div id="explorerContent" class="module-body">
+              <div class="loading-box">Loading catalogued INSAT-3D/3DR observations...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-inference">
+            <div id="inferenceContent" class="module-body">
+              <div class="loading-box">Loading CycloneSense intensity classification module...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-comparison">
+            <div id="comparisonContent" class="module-body">
+              <div class="loading-box">Loading grouped cross-validation and historical model comparison...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-explainability">
+            <div id="explainabilityContent" class="module-body">
+              <div class="loading-box">Loading feature importance and error analysis...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-dataset">
+            <div id="datasetContent" class="module-body">
+              <div class="loading-box">Loading 228-observation dataset explorer...</div>
+            </div>
+          </section>
+
+          <section class="module" id="mod-limitations">
+            <div id="limitationsContent" class="module-body"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

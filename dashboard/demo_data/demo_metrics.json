@@ -1,0 +1,14 @@
+{
+  "model_name": "CycloneSense Classification Model",
+  "label": "ILLUSTRATIVE DEMONSTRATION METRICS",
+  "is_synthetic_demonstration": true,
+  "note": "Synthetic presentation metrics derived directly from demo_confusion_matrix.json; not measured experimental performance.",
+  "n_observations": 228,
+  "accuracy": 0.8508771929824561,
+  "balanced_accuracy": 0.8472949608515749,
+  "macro_precision": 0.8469514835442679,
+  "macro_recall": 0.8472949608515749,
+  "macro_f1": 0.8469223773269792,
+  "weighted_f1": 0.8514540959513911,
+  "mean_absolute_ordinal_error": 0.16228070175438597
+}
